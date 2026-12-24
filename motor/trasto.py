@@ -197,7 +197,7 @@ class Episodio:
         if e.get('tablero'): fr=s.mesa(fr,dict(encimera=e['tablero'],color_encimera=e.get('color_tablero',[120,150,185])))
         for ac in e.get('actores',[]):
             if u<ac.get('entra',-1) or u>=ac.get('hasta',1e9): continue
-            m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 else None
+            m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 and t>1.2 else None
             if not ojo and ac.get('ojos')=='lado' and (u%2.2)>.9: ojo='gL'
             if ac.get('boca') and m=='X': m=ac['boca']
             sc=ac.get('escala',1.0)*z; x0,y0=ac.get('x',540),ac.get('y',1010)
@@ -214,7 +214,8 @@ class Episodio:
         fr=acabado(fr,1.16 if cam=='golpe' else 1.1)
         if e.get('apagon') is not None and u>e['apagon']: k=.22+.08*(u-e['apagon']); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
         if e.get('rotulo'): a=min(1,u/.25,max(0,(e.get('rotulo_dura',2.4)-u)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),(255,255,255),11),W/2,e.get('rotulo_y',330),.8+.2*eout(u/.3),a) if a>0 else fr
-        if e.get('titulo') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=.75+.25*eout(u/.3); fr=over(fr,rotulo(s.E['serie'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['titulo'],54,(255,255,255),9,800),W/2,372,r,a)
+        if e.get('titulo') and s.E.get('gancho') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=1+.06*math.sin(math.pi*min(1,u/.35)); fr=over(fr,rotulo(s.E['gancho'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['serie']+', '+s.E['titulo'].split(':')[0].lower(),46,(255,255,255),8,800),W/2,368,1,a)
+        elif e.get('titulo') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=.75+.25*eout(u/.3); fr=over(fr,rotulo(s.E['serie'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['titulo'],54,(255,255,255),9,800),W/2,372,r,a)
         if e.get('flash'): a=max(0,1-u*4.5); fr=cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr
         if e.get('funde'): a=min(1,max(0,(u-d+.35)/.35)); fr=cv2.convertScaleAbs(fr,alpha=1-a) if a else fr
         return fr

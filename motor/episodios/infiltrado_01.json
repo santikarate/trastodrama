@@ -5,7 +5,7 @@
   {
    "fondo": "cellar",
    "bx": 0.5,
-   "antes": 0.45,
+   "antes": 0.1,
    "despues": 0.2,
    "actores": [
     {
@@ -14,11 +14,11 @@
      "escala": 0.8,
      "gestos": [
       [
-       0.5,
+       0.15,
        "habla2"
       ],
       [
-       1.9,
+       1.55,
        "plan"
       ]
      ]
@@ -459,5 +459,6 @@
     "escala": 0.6
    }
   ]
- }
+ },
+ "gancho": "¿Quién es la fruta?"
 }

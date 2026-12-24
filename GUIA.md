@@ -36,6 +36,8 @@ Nadie va a revisar el vídeo antes de que salga, así que tiene que entenderse s
 6. Prueba final: cuenta el capítulo en tres frases a alguien que no lo ha visto. Si no se entiende, reescribe.
 Ejemplo a seguir: `amor_maduro_02.json` (empujón, vuelo, tapa, botón, apagón).
 
+**Inicio (los 2 primeros segundos deciden si la gente se queda):** pon en el JSON `"gancho": "¿Pregunta corta?"` (sale en grande en vez del nombre de la serie), `"antes": 0.1` en la primera escena y un gesto desde 0.15. Mira la foto del segundo 0: ojos abiertos y texto ya visible. Ejemplo: `infiltrado_01.json`.
+
 ## 3. Revisar (obligatorio antes de publicar)
 ```
 cd motor
