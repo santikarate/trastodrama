@@ -1,0 +1,469 @@
+{
+ "serie": "Amor Maduro",
+ "titulo": "Capítulo 2: La noche del batido",
+ "escenas": [
+  {
+   "fondo": "altar",
+   "bx": 0.3,
+   "flores": true,
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "antes": 0.45,
+   "actores": [
+    {
+     "id": "lemon",
+     "y": 1060,
+     "pose": "plan",
+     "ojos": "lado",
+     "gestos": [
+      [
+       1.5,
+       "mano_pecho"
+      ],
+      [
+       2.6,
+       "abre"
+      ]
+     ],
+     "escala": 0.86
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "lemon",
+     "texto": "Sí. Fui yo. Yo lo metí en la batidora."
+    }
+   ]
+  },
+  {
+   "fondo": "altar",
+   "bx": 0.3,
+   "flores": true,
+   "camara": "golpe",
+   "sacude": 10,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ],
+    [
+     "suspiro",
+     0.02
+    ]
+   ],
+   "antes": 0.3,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "straw",
+     "y": 1010,
+     "pose": "susto",
+     "boca": "O",
+     "escala": 0.92
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "¡¿A tu propio hijo?!"
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "blur": 2,
+   "bz": 1.0,
+   "by": 0.5,
+   "rotulo": "Hace tres años...",
+   "rotulo_y": 250,
+   "musica": "noche",
+   "antes": 1.5,
+   "despues": 0.15,
+   "encimera": 1530,
+   "color_encimera": [
+    34,
+    52,
+    96
+   ],
+   "camara": "acerca",
+   "actores": [
+    {
+     "id": "placido",
+     "x": 225,
+     "y": 1150,
+     "escala": 0.55,
+     "desde": -260,
+     "tarda": 1.3,
+     "mira": "der",
+     "gestos": [
+      [
+       1.5,
+       "pregunta"
+      ],
+      [
+       2.9,
+       "senala_d"
+      ],
+      [
+       4.5,
+       "mano_pecho"
+      ]
+     ]
+    },
+    {
+     "id": "lemon",
+     "x": 868,
+     "y": 1150,
+     "escala": 0.53,
+     "mira": "izq",
+     "pose": "jarra"
+    },
+    {
+     "id": "blender",
+     "x": 545,
+     "y": 1370,
+     "escala": 0.33,
+     "delante": true
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "placido",
+     "texto": "Mamá, una pregunta. Tú eres un limón... y yo soy un plátano."
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "bx": 0.42,
+   "camara": "acerca",
+   "musica": "noche",
+   "antes": 0.2,
+   "despues": 0.75,
+   "actores": [
+    {
+     "id": "placido",
+     "y": 1080,
+     "escala": 0.88,
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "placido",
+     "texto": "¿Soy adoptado?",
+     "vel": 0.9
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "bx": 0.6,
+   "musica": "misterio",
+   "antes": 0.3,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "lemon",
+     "y": 1050,
+     "pose": "plan",
+     "ojos": "lado",
+     "gestos": [
+      [
+       1.6,
+       "cara"
+      ]
+     ],
+     "escala": 0.86
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "lemon",
+     "texto": "Haces demasiadas preguntas, hijo.",
+     "vel": 0.88
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "bx": 0.5,
+   "camara": "golpe",
+   "sacude": 14,
+   "tinte": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "antes": 0.45,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "blender",
+     "y": 880,
+     "escala": 0.88
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "blender",
+     "texto": "¿Con hielo, o sin hielo?"
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "blur": 2,
+   "bz": 1.12,
+   "by": 0.5,
+   "musica": "accion",
+   "efectos": [
+    [
+     "boton",
+     0.1
+    ],
+    [
+     "batidora",
+     0.3,
+     1.75
+    ],
+    [
+     "plof",
+     2.0
+    ]
+   ],
+   "min": 2.4,
+   "encimera": 1530,
+   "color_encimera": [
+    34,
+    52,
+    96
+   ],
+   "sacude": 9,
+   "sacude_todo": true,
+   "funde": true,
+   "actores": [
+    {
+     "id": "placido",
+     "x": 205,
+     "y": 1140,
+     "escala": 0.56,
+     "pose": "arriba",
+     "boca": "W",
+     "tiembla": 5,
+     "mira": "der"
+    },
+    {
+     "id": "lemon",
+     "x": 880,
+     "y": 1140,
+     "escala": 0.54,
+     "pose": "jarra",
+     "mira": "izq"
+    },
+    {
+     "id": "blender",
+     "x": 548,
+     "y": 1330,
+     "escala": 0.4,
+     "delante": true,
+     "tiembla": 9,
+     "boca": "W"
+    }
+   ]
+  },
+  {
+   "fondo": "altar",
+   "bx": 0.5,
+   "flores": true,
+   "flash": true,
+   "musica": "triste",
+   "antes": 0.5,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "twin",
+     "x": 550,
+     "y": 1090,
+     "pose": "reposo",
+     "gestos": [
+      [
+       0.5,
+       "mano_pecho"
+      ],
+      [
+       2.2,
+       "abre"
+      ]
+     ],
+     "escala": 0.86
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "twin",
+     "texto": "Sobreviví. Pero nunca volví a ser el mismo."
+    }
+   ]
+  },
+  {
+   "fondo": "altar",
+   "bx": 0.55,
+   "flores": true,
+   "musica": "comica",
+   "antes": 0.3,
+   "despues": 0.9,
+   "camara": "aleja",
+   "actores": [
+    {
+     "id": "groom",
+     "x": 262,
+     "y": 1130,
+     "escala": 0.66,
+     "mira": "der",
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.3,
+       "abre"
+      ],
+      [
+       1.6,
+       "reposo"
+      ],
+      [
+       4.1,
+       "susto"
+      ]
+     ]
+    },
+    {
+     "id": "lemon",
+     "x": 812,
+     "y": 1110,
+     "escala": 0.65,
+     "mira": "izq",
+     "pose": "jarra",
+     "gestos": [
+      [
+       1.6,
+       "tu_i"
+      ],
+      [
+       3.0,
+       "abre"
+      ],
+      [
+       4.3,
+       "jarra"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "groom",
+     "texto": "Entonces... ¿yo quién soy?"
+    },
+    {
+     "quien": "lemon",
+     "texto": "Tú eras el plan B. B, de banana.",
+     "espera": 0.1
+    }
+   ]
+  },
+  {
+   "fondo": "altar",
+   "bx": 0.3,
+   "flores": true,
+   "tinte": [
+    1.0,
+    0.68,
+    0.68
+   ],
+   "tinte_flores": [
+    1.0,
+    0.75,
+    0.75
+   ],
+   "musica": "misterio",
+   "efectos": [
+    [
+     "patada",
+     0.25
+    ],
+    [
+     "golpe",
+     0.3
+    ]
+   ],
+   "antes": 0.75,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "straw",
+     "y": 1040,
+     "escala": 0.86,
+     "pose": "barriga",
+     "gestos": [
+      [
+       0.3,
+       "susto"
+      ],
+      [
+       1.1,
+       "barriga"
+      ]
+     ],
+     "salta": 0
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "¡Ay! ¡La semilla ha dado una patada!"
+    }
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "NIÑO PLÁTANO",
+   "NIÑA FRESA"
+  ],
+  "pregunta": "¿Qué será?",
+  "actores": [
+   {
+    "id": "groom",
+    "bx": 0.72,
+    "pose": "nervios",
+    "x": 560,
+    "escala": 0.76,
+    "y": 0
+   },
+   {
+    "id": "straw",
+    "bx": 0.3,
+    "pose": "barriga",
+    "tinte": [
+     1.0,
+     0.68,
+     0.68
+    ],
+    "escala": 0.7
+   }
+  ]
+ }
+}

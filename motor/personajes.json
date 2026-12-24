@@ -1,0 +1,83 @@
+{
+ "lemon": {
+  "voz": {
+   "sid": 2,
+   "tono": 1,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   0.86,
+   -0.45
+  ]
+ },
+ "straw": {
+  "voz": {
+   "sid": 1,
+   "tono": 1,
+   "vel": 1,
+   "fx": ""
+  },
+  "brazos": [
+   0.74,
+   -0.4
+  ]
+ },
+ "groom": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.03,
+   "vel": 1,
+   "fx": ""
+  },
+  "brazos": [
+   0.55,
+   -0.86
+  ]
+ },
+ "twin": {
+  "voz": {
+   "sid": 6,
+   "tono": 1,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   0.6,
+   -0.82
+  ]
+ },
+ "placido": {
+  "voz": {
+   "sid": 5,
+   "tono": 1,
+   "vel": 0.98,
+   "fx": ""
+  },
+  "brazos": [
+   0.6,
+   -0.82
+  ]
+ },
+ "pine": {
+  "voz": {
+   "sid": 7,
+   "tono": 0.95,
+   "vel": 0.88,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.62
+  ]
+ },
+ "blender": {
+  "voz": {
+   "sid": 9,
+   "tono": 0.86,
+   "vel": 0.85,
+   "fx": "acrusher=bits=10:mix=.25,tremolo=f=28:d=.25"
+  },
+  "vaiven": 0.5
+ }
+}
