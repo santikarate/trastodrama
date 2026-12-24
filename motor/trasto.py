@@ -230,6 +230,8 @@ class Episodio:
         r=min(1,.01+eout((u-.7)/.25)); cs=((214,120,10),(150,10,45)); et=C['etiquetas']; a,b=etiqueta(et[0],cs[0]),etiqueta(et[1],cs[1]); fr=over(fr,a,a.shape[1]/2+30,215,r); fr=over(fr,b,W-b.shape[1]/2-30,1800,r)
         if C.get('pregunta'): fr=over(fr,rotulo(C['pregunta'],66,(255,255,255),11),W/2,1095,r)
         if u>1.4: fr=over(fr,rotulo(C.get('texto','CONTINUARÁ...'),108),W/2,985,.7+.3*eout((u-1.4)/.25))
+        sg=C.get('seguir','Síguenos para saber más')
+        if sg and u>1.8: q=etiqueta(sg,(225,20,70)); fr=over(fr,q,W/2,1215,(.7+.3*eout((u-1.8)/.25))*(1+.025*math.sin(u*7)))
         a=max(0,1-u*6); return cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr
     def cuadro(s,f):
         t=f/FPS

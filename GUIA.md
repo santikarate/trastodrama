@@ -38,6 +38,8 @@ Ejemplo a seguir: `amor_maduro_02.json` (empujón, vuelo, tapa, botón, apagón)
 
 **Inicio (los 2 primeros segundos deciden si la gente se queda):** pon en el JSON `"gancho": "¿Pregunta corta?"` (sale en grande en vez del nombre de la serie), `"antes": 0.1` en la primera escena y un gesto desde 0.15. Mira la foto del segundo 0: ojos abiertos y texto ya visible. Ejemplo: `infiltrado_01.json`.
 
+**Final:** la cartela añade sola la frase «Síguenos para saber más» (por decisión del dueño). No la quites; solo se cambia con `"seguir"` dentro de `cartela`. Déjale sitio: escala de los personajes 0.6-0.76, sin tapar ojos.
+
 ## 3. Revisar (obligatorio antes de publicar)
 ```
 cd motor
