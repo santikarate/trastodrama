@@ -61,3 +61,13 @@ python3 trasto.py episodios/X.json ../videos/X.mp4
 
 ## Personajes nuevos
 Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se modelan con Blender (`pip install bpy`) siguiendo `motor/personajes/ren2.py`: cabeza-cuerpo con 5 bocas, parpadeo y mirada, y brazos sueltos (`_upper`, `_fore`). Se exportan a webp en `motor/assets` y se añaden a `motor/personajes.json`. Tarda unos 5 minutos por personaje.
+
+## Publicación mixta (TikTok por Metricool, YouTube e Instagram por API)
+Solo se usa si `estado.json` tiene `"publicacion": "mixta"`. Si no lo tiene, todo sigue por Metricool como arriba.
+- **TikTok**: Metricool, una sola red por capítulo. Máximo 20 publicaciones al mes; si se acaban, ese día el capítulo sale solo en YouTube e Instagram.
+- **YouTube e Instagram**: añade el capítulo a `publicaciones.json` y sube los cambios a main. La acción de GitHub `publicar.yml` lo publica pasadas las 10:00 y apunta el resultado en `publicado.json`. No lo programes también en Metricool en estas dos redes: saldría dos veces.
+
+Formato de cada entrada (fecha en hora de Madrid):
+`{"id": "amor_maduro_03", "fecha": "2026-12-28T10:00", "archivo": "videos/amor_maduro_03.mp4", "youtube": {"titulo": "...", "descripcion": "... #Shorts", "etiquetas": ["..."]}, "instagram": {"texto": "..."}}`
+
+Antes de cada capítulo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `instagram_caduca` queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.

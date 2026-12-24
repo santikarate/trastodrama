@@ -1,0 +1,43 @@
+name: Publicar en YouTube e Instagram
+on:
+  schedule:
+    - cron: "2,32 8-11 * * *"   # UTC; el script decide si ya es la hora de Madrid
+  workflow_dispatch:
+    inputs:
+      comprobar:
+        description: Solo comprobar las claves, sin publicar nada
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet requests || python3 -m pip install --quiet --break-system-packages requests
+      - name: Comprobar claves
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.comprobar }}
+        run: python3 publicador/publicar.py --comprobar
+      - name: Publicar
+        if: ${{ github.event_name == 'schedule' || !inputs.comprobar }}
+        run: python3 publicador/publicar.py
+      - name: Guardar lo publicado
+        if: always()
+        run: |
+          git add publicado.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "trastodrama-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Registro de publicaciones"
+          git pull --rebase
+          git push
