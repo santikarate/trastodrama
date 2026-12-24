@@ -53,9 +53,10 @@ python3 trasto.py episodios/X.json ../videos/X.mp4
 2. Metricool, marca (blogId) **9203958**, zona Europe/Madrid. Antes mira `getScheduledPosts`: no dupliques un capítulo ni dejes dos el mismo día.
 3. `createScheduledPost` con autoPublish true, para el día siguiente a las 10:00, en instagram, tiktok y youtube a la vez. Campos como estos:
    - instagramData {type REEL, showReelOnFeed true, isAiGenerated true}
-   - tiktokData {privacyOption PUBLIC_TO_EVERYONE, title "Serie, capítulo N", isAigc true}
-   - youtubeData {title con gancho + serie y capítulo (menos de 90 caracteres), type short, privacy public, category FILM_ANIMATION, madeForKids false, isAiGeneratedContent true, tags}
+   - tiktokData {privacyOption PUBLIC_TO_EVERYONE, title "Serie, capítulo N", isAigc false}
+   - youtubeData {title con gancho + serie y capítulo (menos de 90 caracteres), type short, privacy public, category FILM_ANIMATION, madeForKids false, isAiGeneratedContent false, tags}
    - text: gancho, pregunta para comentar, "Serie, capítulo N: título. Continuará..." y 5 hashtags (#Trastodrama #microserie #animacion #humor + la serie).
+   - Etiqueta de IA: en Instagram siempre (las voces son sintéticas y lo pide). En TikTok y YouTube no, por decisión del dueño: son dibujos claramente irreales y no es obligatoria. Si un capítulo tuviera imágenes realistas o imitara a una persona real, márcalo en las tres. Nunca digas que no se ha usado IA.
 4. Límite del plan gratuito de Metricool: 20 publicaciones al mes contando cada red. Son 6 capítulos al mes en 3 redes. No lo superes.
 5. Actualiza `estado.json` y `BIBLIA.md` (qué ha pasado y qué queda abierto) y vuelve a subir.
 

@@ -91,7 +91,7 @@ def yt_publicar(p):
                           "tags": y.get("etiquetas", []), "categoryId": "1",
                           "defaultLanguage": "es", "defaultAudioLanguage": "es"},
               "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
-                         "containsSyntheticMedia": True}}
+                         "containsSyntheticMedia": False}}
     r = pedir("POST", "https://www.googleapis.com/upload/youtube/v3/videos",
               params={"uploadType": "resumable", "part": "snippet,status"},
               headers={**cab, "X-Upload-Content-Type": "video/mp4",
