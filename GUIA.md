@@ -53,7 +53,7 @@ python3 trasto.py episodios/X.json ../videos/X.mp4
 ## 4. Subir y programar
 1. `git add -A && git commit && git push` a main. Comprueba que `https://raw.githubusercontent.com/santikarate/trastodrama/main/videos/X.mp4` responde 200.
 2. Metricool, marca (blogId) **9203958**, zona Europe/Madrid. Antes mira `getScheduledPosts`: no dupliques un capítulo ni dejes dos el mismo día.
-3. `createScheduledPost` con autoPublish true, para el día siguiente a las 10:00, en instagram, tiktok y youtube a la vez. Campos como estos:
+3. `createScheduledPost` con autoPublish true, para el día siguiente a las 18:00, en instagram, tiktok y youtube a la vez. Campos como estos:
    - instagramData {type REEL, showReelOnFeed true, isAiGenerated true}
    - tiktokData {privacyOption PUBLIC_TO_EVERYONE, title "Serie, capítulo N", isAigc false}
    - youtubeData {title con gancho + serie y capítulo (menos de 90 caracteres), type short, privacy public, category FILM_ANIMATION, madeForKids false, isAiGeneratedContent false, tags}
@@ -68,9 +68,9 @@ Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se mode
 ## Publicación mixta (TikTok por Metricool, YouTube e Instagram por API)
 Solo se usa si `estado.json` tiene `"publicacion": "mixta"`. Si no lo tiene, todo sigue por Metricool como arriba.
 - **TikTok**: Metricool, una sola red por capítulo. Máximo 20 publicaciones al mes; si se acaban, ese día el capítulo sale solo en YouTube e Instagram.
-- **YouTube e Instagram**: añade el capítulo a `publicaciones.json` y sube los cambios a main. La acción de GitHub `publicar.yml` lo publica pasadas las 10:00 y apunta el resultado en `publicado.json`. No lo programes también en Metricool en estas dos redes: saldría dos veces.
+- **YouTube e Instagram**: añade el capítulo a `publicaciones.json` y sube los cambios a main. La acción de GitHub `publicar.yml` lo publica pasadas las 18:00 y apunta el resultado en `publicado.json`. No lo programes también en Metricool en estas dos redes: saldría dos veces.
 
 Formato de cada entrada (fecha en hora de Madrid):
-`{"id": "amor_maduro_03", "fecha": "2026-12-28T10:00", "archivo": "videos/amor_maduro_03.mp4", "youtube": {"titulo": "...", "descripcion": "... #Shorts", "etiquetas": ["..."]}, "instagram": {"texto": "..."}}`
+`{"id": "amor_maduro_03", "fecha": "2026-12-28T18:00", "archivo": "videos/amor_maduro_03.mp4", "youtube": {"titulo": "...", "descripcion": "... #Shorts", "etiquetas": ["..."]}, "instagram": {"texto": "..."}}`
 
 Antes de cada capítulo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `instagram_caduca` queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.

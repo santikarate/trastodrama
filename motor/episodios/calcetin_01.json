@@ -5,7 +5,7 @@
   {
    "fondo": "laundry",
    "bx": 0.35,
-   "antes": 0.4,
+   "antes": 0.1,
    "despues": 0.15,
    "actores": [
     {
@@ -14,11 +14,11 @@
      "escala": 0.86,
      "gestos": [
       [
-       0.5,
+       0.12,
        "habla1"
       ],
       [
-       1.7,
+       1.35,
        "habla2"
       ]
      ]
@@ -437,5 +437,6 @@
     "escala": 0.62
    }
   ]
- }
+ },
+ "gancho": "¿Dónde está mi hermano?"
 }

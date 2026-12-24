@@ -1,7 +1,7 @@
 name: Publicar en YouTube e Instagram
 on:
   schedule:
-    - cron: "2,32 8-11 * * *"   # UTC; el script decide si ya es la hora de Madrid
+    - cron: "2,32 16-19 * * *"   # UTC; el script decide si ya es la hora de Madrid
   workflow_dispatch:
     inputs:
       comprobar:

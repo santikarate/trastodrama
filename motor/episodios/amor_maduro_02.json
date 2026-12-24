@@ -14,7 +14,7 @@
      0
     ]
    ],
-   "antes": 0.4,
+   "antes": 0.1,
    "despues": 0.15,
    "actores": [
     {
@@ -24,7 +24,7 @@
      "pose": "susto",
      "gestos": [
       [
-       1.1,
+       0.7,
        "abre"
       ]
      ]
@@ -614,5 +614,6 @@
     "escala": 0.68
    }
   ]
- }
+ },
+ "gancho": "¿Hizo batido a su hijo?"
 }
