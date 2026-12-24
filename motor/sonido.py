@@ -61,6 +61,9 @@ def efecto(b,m,k,t,d=1.5):
     elif k=='suspiro': w=n(.35); add(b,ruido(.35,700,3800)*np.sin(np.pi*w/.35)**1.5,t,.5)
     elif k=='batidora':
         w=n(d); r=np.minimum(1,w/.35)*np.minimum(1,(d-w)/.12); fr=np.cumsum(90+150*np.minimum(1,w/.5)+9*np.sin(2*np.pi*7*w))/SR; add(b,((2*(fr%1)-1)*.5+(2*((fr*2.01)%1)-1)*.3+ruido(d,300,5000)*1.6)*r,t,.42)
+    elif k=='apagon': w=n(.7); fr=np.cumsum(230*np.exp(-w*4)+25)/SR; add(b,((2*(fr%1)-1)*.6)*np.exp(-w*3),t,.5); add(b,ruido(.12,800,6000)*np.exp(-n(.12)*50),t,.8)
+    elif k=='vuelo': w=n(.55); fr=np.cumsum(500+700*np.sin(np.pi*w/.55))/SR; add(b,np.sin(2*np.pi*fr)*np.sin(np.pi*w/.55)*.5+ruido(.55,500,5000)*np.sin(np.pi*w/.55)**2,t,.4)
+    elif k=='tapa': w=n(.25); add(b,np.sin(2*np.pi*210*w)*np.exp(-w*26)+ruido(.25,300,3500)*np.exp(-w*40)*1.5,t,.9)
     elif k=='boton': w=n(.09); add(b,np.sin(2*np.pi*900*w)*np.exp(-w*60)+ruido(.09,1500,6000)*np.exp(-w*90),t,.7)
     elif k=='plof': w=n(.35); add(b,np.sin(2*np.pi*(300*w-300*w*w))*np.exp(-w*12)+ruido(.35,200,1500)*np.exp(-w*14)*2,t,.7)
     elif k=='patada': w=n(.4); [add(b,np.sin(2*np.pi*(75*w-40*w*w))*np.exp(-w*11),t+q,1.) for q in(0,.22)]

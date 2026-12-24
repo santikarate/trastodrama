@@ -79,5 +79,79 @@
    "fx": "acrusher=bits=10:mix=.25,tremolo=f=28:d=.25"
   },
   "vaiven": 0.5
+ },
+ "sock": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.06,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.72,
+   -0.4
+  ]
+ },
+ "washer": {
+  "voz": {
+   "sid": 4,
+   "tono": 0.95,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   1.05,
+   -0.55
+  ],
+  "vaiven": 0.4
+ },
+ "tomato": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.08,
+   "vel": 1.08,
+   "fx": ""
+  },
+  "brazos": [
+   0.98,
+   -0.4
+  ]
+ },
+ "broccoli": {
+  "voz": {
+   "sid": 9,
+   "tono": 0.96,
+   "vel": 0.88,
+   "fx": ""
+  },
+  "brazos": [
+   0.72,
+   -0.62
+  ]
+ },
+ "orange": {
+  "voz": {
+   "sid": 7,
+   "tono": 1,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   1.02,
+   -0.85
+  ]
+ },
+ "bat": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.05
+ },
+ "tapa": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0
  }
 }

@@ -1,0 +1,63 @@
+# Trastodrama: cómo hacer y publicar un capítulo
+
+Todo en **castellano de España**. Estilo visual tipo película de animación 3D familiar. Lee también `BIBLIA.md` (tramas, personajes) y `estado.json` (qué toca).
+
+## 1. Preparar
+```
+pip install --break-system-packages -q sherpa-onnx opencv-python-headless pillow numpy
+which ffmpeg || (apt-get update && apt-get install -y ffmpeg)
+```
+Los modelos de voz se descargan solos la primera vez (GitHub, ~770 MB) en `~/modelos`.
+
+## 2. Escribir el guion: `motor/episodios/<serie>_<NN>.json`
+Copia la estructura de `motor/episodios/amor_maduro_02.json`. Claves:
+- `serie`, `titulo` ("Capítulo 3: ..."), `escenas` (8 a 11), `cartela` (final con dos etiquetas para que la gente elija).
+- Escena: `fondo`, `bx` (0 a 1, qué parte del decorado se ve), `blur` (14 por defecto; 2 en plano general con `bz` 1.0 y `by` .5), `flores` (solo altar), `encimera` (y en px, mesa que tapa los pies), `tinte` [B,G,R], `camara` (acerca, aleja, golpe), `sacude`, `rotulo`, `flash`, `funde`, `musica`, `efectos` [[nombre, segundo, duración]], `antes`, `despues`, `min`.
+- Actor: `id`, `x`, `y`, `escala`, `mira` (izq, der), `pose`, `gestos` [[segundo, pose]], `boca` (X, A, E, O, W), `ojos`:"lado", `desde` (x de entrada andando), `tiembla`, `salta`, `delante`.
+- Línea: `quien`, `texto`, `sub` (si el subtítulo ha de ser distinto), `vel`, `espera`, `pausa`.
+- Acciones: `vuelo` [inicio, dura, x final, y final, altura, escala final], `embiste` [segundo, píxeles], `remolino` y `remolino_fin`, `suelo` (y del suelo, dibuja sombra). De escena: `tablero` (y desde donde empieza una mesa detrás de los personajes), `apagon` (segundo).
+- Poses: empuja, cristal, dedo_d, reposo, jarra, habla1, habla2, abre, susto, barriga, senala_d, senala_i, tu_d, tu_i, mano_pecho, plan, arriba, cara, pregunta, nervios.
+- Música: boda, tension, misterio, noche, comica, triste, accion. Efectos: golpe, golpe_alto, golpe_mas, triple, portazo, suspiro, batidora, boton, plof, patada, barrido, vuelo, tapa, apagon, magia, timbre.
+- Primer plano: escala .86, y 1040 a 1090. Dos personajes: escala .65, x 262 y 812. General: escala .55 con `encimera` 1530.
+
+Reglas de guion:
+- 30 a 40 segundos. Gancho en la primera frase, un chiste o giro cada 5 segundos y final a medias (salvo el último capítulo de una serie, que cierra de verdad: `cartela.texto` = "FIN").
+- Frases cortas, menos de 12 palabras. Humor blanco y absurdo; nada de violencia explícita, sexo, insultos, política, religión, marcas ni personas reales. Personajes propios, nunca de otras películas o series.
+- Continúa exactamente donde acabó el anterior y respeta lo que ya se sabe.
+- **Misma historia, mismos personajes y mismo diseño, siempre.**
+
+### Coherencia: lo más importante (petición expresa del dueño del canal)
+Nadie va a revisar el vídeo antes de que salga, así que tiene que entenderse solo. Antes de renderizar, escribe el guion como una conversación seguida y comprueba, uno a uno:
+1. **Cada frase responde a la anterior** o a algo que se acaba de ver. Si se puede quitar una frase sin que se note, quítala. Nada de chistes que no vienen a cuento.
+2. **La acción se ve entera**: causa, gesto y resultado. Si alguien acaba dentro de un sitio, se ve cómo entra; si algo se enciende, se ve quién aprieta el botón. No basta con contarlo.
+3. **Los objetos son coherentes**: vacíos antes de llenarse, mismo tamaño y sitio de un plano a otro. Si el decorado cambia, se dice dónde y cuándo ("Hace tres años...").
+4. **Se explica lo que el espectador va a preguntarse**: por qué lo hizo, cómo se salvó, quién es ese.
+5. **Encaja con los capítulos anteriores** (relee BIBLIA.md) y con la pregunta con la que acabó el último.
+6. Prueba final: cuenta el capítulo en tres frases a alguien que no lo ha visto. Si no se entiende, reescribe.
+Ejemplo a seguir: `amor_maduro_02.json` (empujón, vuelo, tapa, botón, apagón).
+
+## 3. Revisar (obligatorio antes de publicar)
+```
+cd motor
+python3 trasto.py episodios/X.json --fotos          # mira /tmp/fotos.jpg entero
+python3 trasto.py episodios/X.json ../videos/X.mp4
+```
+- Cada voz se transcribe sola: el número de delante ha de ser 0.90 o más. Si no, reescribe la frase.
+- Saca fotos seguidas (cada 0,3 s) de las escenas de acción y mira que se entienda sin sonido.
+- Mira las fotos: caras sin tapar por subtítulos, manos o etiquetas; nadie flotando ni cortado; ortografía y tildes.
+- El vídeo ha de ser 1080x1920, con sonido y de 25 a 48 s.
+- Si algo falla y no se arregla en dos intentos, **no publiques**: avisa y explica qué pasa.
+
+## 4. Subir y programar
+1. `git add -A && git commit && git push` a main. Comprueba que `https://raw.githubusercontent.com/santikarate/trastodrama/main/videos/X.mp4` responde 200.
+2. Metricool, marca (blogId) **9203958**, zona Europe/Madrid. Antes mira `getScheduledPosts`: no dupliques un capítulo ni dejes dos el mismo día.
+3. `createScheduledPost` con autoPublish true, para el día siguiente a las 10:00, en instagram, tiktok y youtube a la vez. Campos como estos:
+   - instagramData {type REEL, showReelOnFeed true, isAiGenerated true}
+   - tiktokData {privacyOption PUBLIC_TO_EVERYONE, title "Serie, capítulo N", isAigc true}
+   - youtubeData {title con gancho + serie y capítulo (menos de 90 caracteres), type short, privacy public, category FILM_ANIMATION, madeForKids false, isAiGeneratedContent true, tags}
+   - text: gancho, pregunta para comentar, "Serie, capítulo N: título. Continuará..." y 5 hashtags (#Trastodrama #microserie #animacion #humor + la serie).
+4. Límite del plan gratuito de Metricool: 20 publicaciones al mes contando cada red. Son 6 capítulos al mes en 3 redes. No lo superes.
+5. Actualiza `estado.json` y `BIBLIA.md` (qué ha pasado y qué queda abierto) y vuelve a subir.
+
+## Personajes nuevos
+Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se modelan con Blender (`pip install bpy`) siguiendo `motor/personajes/ren2.py`: cabeza-cuerpo con 5 bocas, parpadeo y mirada, y brazos sueltos (`_upper`, `_fore`). Se exportan a webp en `motor/assets` y se añaden a `motor/personajes.json`. Tarda unos 5 minutos por personaje.

@@ -14,30 +14,26 @@
      0
     ]
    ],
-   "antes": 0.45,
+   "antes": 0.4,
+   "despues": 0.15,
    "actores": [
     {
-     "id": "lemon",
+     "id": "straw",
      "y": 1060,
-     "pose": "plan",
-     "ojos": "lado",
+     "escala": 0.86,
+     "pose": "susto",
      "gestos": [
       [
-       1.5,
-       "mano_pecho"
-      ],
-      [
-       2.6,
+       1.1,
        "abre"
       ]
-     ],
-     "escala": 0.86
+     ]
     }
    ],
    "lineas": [
     {
-     "quien": "lemon",
-     "texto": "Sí. Fui yo. Yo lo metí en la batidora."
+     "quien": "straw",
+     "texto": "Suegra... ¿hizo batido a su propio hijo?"
     }
    ]
   },
@@ -45,97 +41,122 @@
    "fondo": "altar",
    "bx": 0.3,
    "flores": true,
-   "camara": "golpe",
-   "sacude": 10,
-   "efectos": [
-    [
-     "golpe_alto",
-     0
-    ],
-    [
-     "suspiro",
-     0.02
-    ]
-   ],
+   "musica": "tension",
    "antes": 0.3,
-   "despues": 0.25,
+   "despues": 0.2,
    "actores": [
     {
-     "id": "straw",
-     "y": 1010,
-     "pose": "susto",
-     "boca": "O",
-     "escala": 0.92
+     "id": "lemon",
+     "y": 1050,
+     "escala": 0.86,
+     "pose": "plan",
+     "ojos": "lado",
+     "gestos": [
+      [
+       0.3,
+       "mano_pecho"
+      ],
+      [
+       1.7,
+       "abre"
+      ]
+     ]
     }
    ],
    "lineas": [
     {
-     "quien": "straw",
-     "texto": "¡¿A tu propio hijo?!"
+     "quien": "lemon",
+     "texto": "Tuve que hacerlo. Lo había descubierto todo."
     }
    ]
   },
   {
    "fondo": "cocina",
-   "blur": 2,
-   "bz": 1.0,
-   "by": 0.5,
+   "blur": 3,
+   "bz": 1.05,
+   "by": 0.47,
+   "tablero": 1330,
    "rotulo": "Hace tres años...",
    "rotulo_y": 250,
+   "rotulo_dura": 2.6,
    "musica": "noche",
-   "antes": 1.5,
-   "despues": 0.15,
-   "encimera": 1530,
-   "color_encimera": [
-    34,
-    52,
-    96
+   "antes": 1.35,
+   "despues": 0.1,
+   "min": 2.6,
+   "actores": [
+    {
+     "id": "bat",
+     "x": 850,
+     "y": 1100,
+     "escala": 0.7,
+     "suelo": 1590
+    },
+    {
+     "id": "placido",
+     "x": 445,
+     "y": 1290,
+     "escala": 0.37,
+     "suelo": 1615,
+     "desde": -150,
+     "tarda": 1.25,
+     "mira": "izq"
+    },
+    {
+     "id": "lemon",
+     "x": 165,
+     "y": 1395,
+     "escala": 0.4,
+     "suelo": 1625,
+     "mira": "der",
+     "pose": "jarra"
+    }
    ],
-   "camara": "acerca",
+   "lineas": [
+    {
+     "quien": "placido",
+     "texto": "Mamá..."
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "bx": 0.5,
+   "musica": "noche",
+   "antes": 0.1,
+   "despues": 0.1,
+   "tablero": 1480,
+   "blur": 12,
    "actores": [
     {
      "id": "placido",
-     "x": 225,
-     "y": 1150,
-     "escala": 0.55,
-     "desde": -260,
-     "tarda": 1.3,
+     "x": 285,
+     "y": 1110,
+     "escala": 0.66,
      "mira": "der",
      "gestos": [
       [
-       1.5,
-       "pregunta"
+       0.1,
+       "tu_d"
       ],
       [
-       2.9,
-       "senala_d"
-      ],
-      [
-       4.5,
+       1.7,
        "mano_pecho"
       ]
      ]
     },
     {
      "id": "lemon",
-     "x": 868,
+     "x": 800,
      "y": 1150,
-     "escala": 0.53,
+     "escala": 0.64,
      "mira": "izq",
      "pose": "jarra"
-    },
-    {
-     "id": "blender",
-     "x": 545,
-     "y": 1370,
-     "escala": 0.33,
-     "delante": true
     }
    ],
    "lineas": [
     {
      "quien": "placido",
-     "texto": "Mamá, una pregunta. Tú eres un limón... y yo soy un plátano."
+     "texto": "Tú eres un limón. Y yo soy un plátano."
     }
    ]
   },
@@ -143,14 +164,13 @@
    "fondo": "cocina",
    "bx": 0.42,
    "camara": "acerca",
-   "musica": "noche",
-   "antes": 0.2,
+   "antes": 0.25,
    "despues": 0.75,
    "actores": [
     {
      "id": "placido",
      "y": 1080,
-     "escala": 0.88,
+     "escala": 0.9,
      "pose": "abre"
     }
    ],
@@ -166,121 +186,259 @@
    "fondo": "cocina",
    "bx": 0.6,
    "musica": "misterio",
-   "antes": 0.3,
-   "despues": 0.2,
+   "antes": 0.35,
+   "despues": 0.3,
    "actores": [
     {
      "id": "lemon",
      "y": 1050,
-     "pose": "plan",
+     "escala": 0.86,
+     "pose": "cara",
      "ojos": "lado",
      "gestos": [
       [
-       1.6,
-       "cara"
+       1.0,
+       "plan"
       ]
-     ],
-     "escala": 0.86
+     ]
     }
    ],
    "lineas": [
     {
      "quien": "lemon",
-     "texto": "Haces demasiadas preguntas, hijo.",
+     "texto": "Ay, hijo. Haces demasiadas preguntas.",
      "vel": 0.88
     }
    ]
   },
   {
    "fondo": "cocina",
-   "bx": 0.5,
-   "camara": "golpe",
-   "sacude": 14,
-   "tinte": [
-    0.55,
-    0.5,
-    1.0
-   ],
+   "blur": 3,
+   "bz": 1.05,
+   "by": 0.47,
+   "tablero": 1330,
+   "camara": "quieta",
+   "musica": "accion",
    "efectos": [
     [
-     "golpe_mas",
-     0
+     "barrido",
+     0.25
+    ],
+    [
+     "vuelo",
+     0.45
+    ],
+    [
+     "plof",
+     1.12
+    ],
+    [
+     "tapa",
+     1.75
     ]
    ],
-   "antes": 0.45,
-   "despues": 0.2,
+   "antes": 0.5,
+   "min": 2.15,
    "actores": [
     {
-     "id": "blender",
-     "y": 880,
-     "escala": 0.88
+     "id": "placido",
+     "x": 435,
+     "y": 1290,
+     "escala": 0.37,
+     "mira": "izq",
+     "boca": "W",
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.4,
+       "arriba"
+      ],
+      [
+       1.3,
+       "cristal"
+      ]
+     ],
+     "vuelo": [
+      0.42,
+      0.72,
+      852,
+      875,
+      540,
+      0.315
+     ]
+    },
+    {
+     "id": "bat",
+     "x": 850,
+     "y": 1100,
+     "escala": 0.7,
+     "suelo": 1590
+    },
+    {
+     "id": "tapa",
+     "x": 850,
+     "y": 60,
+     "escala": 0.7,
+     "vuelo": [
+      1.35,
+      0.4,
+      850,
+      1100,
+      0,
+      0.7
+     ]
+    },
+    {
+     "id": "lemon",
+     "x": 165,
+     "y": 1395,
+     "escala": 0.4,
+     "suelo": 1625,
+     "mira": "der",
+     "pose": "jarra",
+     "gestos": [
+      [
+       0.22,
+       "empuja"
+      ],
+      [
+       1.2,
+       "jarra"
+      ]
+     ],
+     "embiste": [
+      0.22,
+      170
+     ]
     }
    ],
    "lineas": [
     {
-     "quien": "blender",
-     "texto": "¿Con hielo, o sin hielo?"
+     "quien": "placido",
+     "texto": "¡Mamá, no!"
     }
    ]
   },
   {
    "fondo": "cocina",
-   "blur": 2,
-   "bz": 1.12,
-   "by": 0.5,
+   "bx": 0.62,
+   "blur": 12,
+   "bz": 1.5,
+   "musica": "comica",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "placido",
+     "x": 520,
+     "y": 965,
+     "escala": 0.47,
+     "pose": "cristal"
+    },
+    {
+     "id": "bat",
+     "x": 512,
+     "y": 1405,
+     "escala": 1.13
+    },
+    {
+     "id": "tapa",
+     "x": 512,
+     "y": 1405,
+     "escala": 1.13
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "placido",
+     "texto": "¡Pero si era solo una pregunta!"
+    }
+   ]
+  },
+  {
+   "fondo": "cocina",
+   "blur": 3,
+   "bz": 1.05,
+   "by": 0.47,
+   "tablero": 1330,
+   "camara": "quieta",
    "musica": "accion",
    "efectos": [
     [
      "boton",
-     0.1
+     0.55
     ],
     [
      "batidora",
-     0.3,
-     1.75
+     0.65,
+     1.35
     ],
     [
-     "plof",
+     "apagon",
      2.0
     ]
    ],
-   "min": 2.4,
-   "encimera": 1530,
-   "color_encimera": [
-    34,
-    52,
-    96
-   ],
-   "sacude": 9,
-   "sacude_todo": true,
-   "funde": true,
+   "min": 3.6,
+   "antes": 2.45,
+   "despues": 0.25,
+   "apagon": 2.0,
+   "sacude": 0,
    "actores": [
     {
      "id": "placido",
-     "x": 205,
-     "y": 1140,
-     "escala": 0.56,
-     "pose": "arriba",
+     "x": 852,
+     "y": 875,
+     "escala": 0.315,
      "boca": "W",
-     "tiembla": 5,
-     "mira": "der"
+     "pose": "cristal",
+     "remolino": 0.7,
+     "remolino_fin": 2.0
+    },
+    {
+     "id": "bat",
+     "x": 850,
+     "y": 1100,
+     "escala": 0.7,
+     "suelo": 1590
+    },
+    {
+     "id": "tapa",
+     "x": 850,
+     "y": 1100,
+     "escala": 0.7
     },
     {
      "id": "lemon",
-     "x": 880,
-     "y": 1140,
-     "escala": 0.54,
+     "x": 365,
+     "y": 1375,
+     "escala": 0.42,
+     "suelo": 1625,
+     "mira": "der",
      "pose": "jarra",
-     "mira": "izq"
-    },
+     "gestos": [
+      [
+       0.15,
+       "dedo_d"
+      ],
+      [
+       0.9,
+       "jarra"
+      ],
+      [
+       2.2,
+       "abre"
+      ]
+     ],
+     "embiste": [
+      0.3,
+      90
+     ]
+    }
+   ],
+   "lineas": [
     {
-     "id": "blender",
-     "x": 548,
-     "y": 1330,
-     "escala": 0.4,
-     "delante": true,
-     "tiembla": 9,
-     "boca": "W"
+     "quien": "lemon",
+     "texto": "Vaya. Se ha ido la luz."
     }
    ]
   },
@@ -290,31 +448,31 @@
    "flores": true,
    "flash": true,
    "musica": "triste",
-   "antes": 0.5,
-   "despues": 0.3,
+   "antes": 0.45,
+   "despues": 0.25,
    "actores": [
     {
      "id": "twin",
      "x": 550,
      "y": 1090,
+     "escala": 0.86,
      "pose": "reposo",
      "gestos": [
       [
-       0.5,
+       0.45,
        "mano_pecho"
       ],
       [
-       2.2,
-       "abre"
+       2.4,
+       "pregunta"
       ]
-     ],
-     "escala": 0.86
+     ]
     }
    ],
    "lineas": [
     {
      "quien": "twin",
-     "texto": "Sobreviví. Pero nunca volví a ser el mismo."
+     "texto": "Aquel apagón me salvó. Y escapé por la ventana."
     }
    ]
   },
@@ -323,8 +481,8 @@
    "bx": 0.55,
    "flores": true,
    "musica": "comica",
-   "antes": 0.3,
-   "despues": 0.9,
+   "antes": 0.25,
+   "despues": 0.75,
    "camara": "aleja",
    "actores": [
     {
@@ -336,15 +494,15 @@
      "pose": "nervios",
      "gestos": [
       [
-       0.3,
+       0.25,
        "abre"
       ],
       [
-       1.6,
+       1.7,
        "reposo"
       ],
       [
-       4.1,
+       3.1,
        "susto"
       ]
      ]
@@ -358,15 +516,11 @@
      "pose": "jarra",
      "gestos": [
       [
-       1.6,
+       1.75,
        "tu_i"
       ],
       [
-       3.0,
-       "abre"
-      ],
-      [
-       4.3,
+       3.1,
        "jarra"
       ]
      ]
@@ -375,11 +529,11 @@
    "lineas": [
     {
      "quien": "groom",
-     "texto": "Entonces... ¿yo quién soy?"
+     "texto": "Entonces, ¿yo quién soy?"
     },
     {
      "quien": "lemon",
-     "texto": "Tú eras el plan B. B, de banana.",
+     "texto": "Un plátano del súper. Nadie notó la diferencia.",
      "espera": 0.1
     }
    ]
@@ -427,7 +581,7 @@
        "barriga"
       ]
      ],
-     "salta": 0
+     "salta": 0.25
     }
    ],
    "lineas": [
@@ -440,29 +594,24 @@
  ],
  "cartela": {
   "etiquetas": [
-   "NIÑO PLÁTANO",
-   "NIÑA FRESA"
+   "EL DEL SÚPER",
+   "PLÁCIDO"
   ],
-  "pregunta": "¿Qué será?",
+  "pregunta": "¿Quién es el padre?",
   "actores": [
    {
     "id": "groom",
     "bx": 0.72,
     "pose": "nervios",
     "x": 560,
-    "escala": 0.76,
-    "y": 0
+    "escala": 0.76
    },
    {
-    "id": "straw",
-    "bx": 0.3,
-    "pose": "barriga",
-    "tinte": [
-     1.0,
-     0.68,
-     0.68
-    ],
-    "escala": 0.7
+    "id": "twin",
+    "bx": 0.5,
+    "pose": "reposo",
+    "x": 560,
+    "escala": 0.68
    }
   ]
  }

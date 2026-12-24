@@ -47,7 +47,7 @@ def cuerpo(dst,sp,cx,cy,sc,yaw,pitch,lean,sq,bri=1):
     dst[y0:y1,x0:x1]=blend(dst[y0:y1,x0:x1],q); return dst
 # poses: (brazo izq, antebrazo izq, brazo der, antebrazo der). 0 = abajo, 90 = hacia fuera, 180 = arriba, negativo = hacia dentro
 POSE=dict(reposo=(18,-8,18,-8),jarra=(58,-48,58,-48),habla1=(40,140,24,30),habla2=(24,30,42,145),abre=(62,118,62,118),susto=(62,168,62,168),
- barriga=(34,-78,34,-78),senala_d=(30,-30,78,96),senala_i=(78,96,30,-30),mano_pecho=(20,0,34,-118),plan=(34,-112,34,-112),arriba=(112,165,112,165),cara=(48,186,48,186),pregunta=(20,-10,48,150),tu_i=(48,64,34,-60),tu_d=(34,-60,48,64),nervios=(40,-120,40,-120))
+ barriga=(34,-78,34,-78),senala_d=(30,-30,78,96),senala_i=(78,96,30,-30),mano_pecho=(20,0,34,-118),plan=(34,-112,34,-112),arriba=(112,165,112,165),cara=(48,186,48,186),pregunta=(20,-10,48,150),empuja=(30,-100,84,92),cristal=(38,172,38,172),dedo_d=(34,-60,70,100),tu_i=(48,64,34,-60),tu_d=(34,-60,48,64),nervios=(40,-120,40,-120))
 def ease(x): x=min(1,max(0,x)); return x*x*(3-2*x)
 def eout(x): x=min(1,max(0,x)); return 1-(1-x)**4
 def muelle(x): return 1 if x>1.2 else 1-math.exp(-7*max(0,x))*math.cos(11*max(0,x))
@@ -55,14 +55,25 @@ def pose_en(ac,t,voz):
     ks=ac['_k']; i=max([j for j,(a,_) in enumerate(ks) if a<=t] or [0]); p=np.array(POSE[ks[i][1]],float)
     if i: q=np.array(POSE[ks[i-1][1]],float); p=q+(p-q)*muelle(t-ks[i][0])
     f=ac['_f']; m=np.array([math.sin(t*2.3+f)*3,math.sin(t*3.1+f)*6,math.sin(t*2.1+f+2)*3,math.sin(t*2.9+f+1)*6]); b=voz*np.array([5,16,5,16])*np.array([1,math.sin(t*9+f),1,math.cos(t*8+f)]); return p+m+b
+def sombra(fr,x,y,rx,ry,al=.55):
+    x0,x1,y0,y1=max(0,int(x-rx*1.5)),min(W,int(x+rx*1.5)),max(0,int(y-ry*1.6)),min(H,int(y+ry*1.6))
+    if x1<=x0 or y1<=y0: return fr
+    d=((GX[y0:y1,x0:x1]-x)/rx)**2+((GY[y0:y1,x0:x1]-y)/ry)**2; k=1-al*np.exp(-d*2.2); fr[y0:y1,x0:x1]=(fr[y0:y1,x0:x1]*k[:,:,None]).astype('u1'); return fr
 def personaje(fr,ac,t,en,m,ojo,x,y,sc,bri=1):
     p=ac['id']; P=PJ[p]; f=ac['_f']; an=ac.get('camina')
     yaw=26*ac['_g']; lean=ac.get('inclina',0)+(P.get('vaiven',1.6))*math.sin(t*1.9+f)+en*1.2*math.sin(t*7+f); dy=-en*16*sc
     if an: ph=t*9; dy-=abs(math.sin(ph))*26*sc; lean+=4*math.sin(ph)
     if ac.get('tiembla'): x+=ac['tiembla']*math.sin(t*61+f); y+=ac['tiembla']*.6*math.cos(t*53+f)
+    v=ac.get('vuelo')
+    if v:   # [inicio, dura, x fin, y fin, altura, escala fin]
+        k=min(1,max(0,(t-ac['_a0']-v[0])/v[1])); x+=(v[2]-ac['x'])*k; y+=(v[3]-ac['y'])*k*k-v[4]*4*k*(1-k); sc*=1+(v[5]/ac['escala']-1)*k; lean+=-34*math.sin(math.pi*k)
+        if k>=1: b=t-ac['_a0']-v[0]-v[1]; dy-=40*sc*abs(math.sin(b*14))*math.exp(-b*6)
+    if ac.get('embiste'): b=(t-ac['_a0']-ac['embiste'][0])/.45; x+=ac['embiste'][1]*(math.sin(math.pi*b) if 0<b<1 else 0)
+    if ac.get('remolino') is not None and ac['remolino']<t-ac['_a0']<ac.get('remolino_fin',99): q=t*34; x+=46*sc*math.sin(q); lean+=20*math.sin(q*.7); yaw=60*math.sin(q)
     if ac.get('salta') is not None:
         u=t-ac['_a0']-ac['salta']
         if 0<u<.5: dy-=130*sc*math.sin(math.pi*u/.5)
+    if ac.get('suelo'): fr=sombra(fr,x,ac['suelo'],P.get('ancho',.75)*PX*sc,34*sc/.4)
     sq=(1+.007*math.sin(t*2.6+f))*(1+.022*en); cy=y+dy
     fr=cuerpo(fr,cabeza(p,m,ojo),x,cy,sc,yaw,-en*11,lean,sq,bri)
     if P.get('brazos'):
@@ -183,6 +194,7 @@ class Episodio:
         if cam=='golpe': z=.84+.2*eout(u/.28)+.03*k
         am=e.get('sacude',0)*(max(0,1-u*2.2) if not e.get('sacude_todo') else 1); sh=(am*math.sin(f*2.9),am*math.cos(f*3.7))
         bz=e.get('bz',1.5 if e.get('blur',14) else 1.0); fr=fondo(F,e.get('bx',.5),e.get('by',.44 if bz>1.2 else .5),bz*(1+(z-1)*.5),e.get('blur',14),tint)
+        if e.get('tablero'): fr=s.mesa(fr,dict(encimera=e['tablero'],color_encimera=e.get('color_tablero',[120,150,185])))
         for ac in e.get('actores',[]):
             m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 else None
             if not ojo and ac.get('ojos')=='lado' and (u%2.2)>.9: ojo='gL'
@@ -190,11 +202,16 @@ class Episodio:
             sc=ac.get('escala',1.0)*z; x0,y0=ac.get('x',540),ac.get('y',1010)
             if ac.get('desde') is not None: x0=ac['desde']+(x0-ac['desde'])*ease(u/ac.get('tarda',1.2)); ac['camina']=u<ac.get('tarda',1.2)
             if ac.get('delante') and e.get('encimera'): fr=s.mesa(fr,e)
+            if ac.get('suelo'): ac['suelo']=ac.setdefault('_s0',ac['suelo']); ac['suelo']=960+(ac['_s0']-960)*z+sh[1]
             fr=personaje(fr,ac,t,en,m,ojo,540+(x0-540)*z+sh[0],960+(y0-960)*z+sh[1],sc,ac.get('luz',1))
+            if ac.get('remolino') is not None and ac['remolino']<u<ac.get('remolino_fin',99):
+                a=int(540+(ac.get('x')-540)*z); b=int(960+(ac.get('y')-960)*z); w,h=int(420*sc/.5),int(520*sc/.5); q=fr[max(0,b-h):b+h,max(0,a-w):a+w]; q[:]=cv2.blur(q,(75,5))
+                for j in range(7): yy_=b+int((j-3)*h/4.2+14*math.sin(t*20+j)); cv2.ellipse(fr,(a,yy_),(int(w*(.52+.05*j)),26),0,(t*900+j*70)%360,(t*900+j*70)%360+110,(225,240,255),7,cv2.LINE_AA)
         if e.get('flores'):
             q=flores(tuple(e['tinte_flores']) if e.get('tinte_flores') else None); g=1.75*z; fr=capa(fr,q,np.float64([[g,0,W/2-g*q.shape[1]/2+e.get('fx',0)+6*math.sin(t*.9)],[0,g,H-e.get('fy',430)*z-g*190]]))
         if e.get('encimera') and not any(q.get('delante') for q in e['actores']): fr=s.mesa(fr,e)
         fr=acabado(fr,1.16 if cam=='golpe' else 1.1)
+        if e.get('apagon') is not None and u>e['apagon']: k=.22+.08*(u-e['apagon']); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
         if e.get('rotulo'): a=min(1,u/.25,max(0,(e.get('rotulo_dura',2.4)-u)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),(255,255,255),11),W/2,e.get('rotulo_y',330),.8+.2*eout(u/.3),a) if a>0 else fr
         if e.get('titulo') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=.75+.25*eout(u/.3); fr=over(fr,rotulo(s.E['serie'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['titulo'],54,(255,255,255),9,800),W/2,372,r,a)
         if e.get('flash'): a=max(0,1-u*4.5); fr=cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr

@@ -1,0 +1,30 @@
+{
+ "publicados_o_programados": [
+  {
+   "serie": "Amor Maduro",
+   "capitulo": 1,
+   "archivo": "videos/amor_maduro_01_v2.mp4",
+   "fecha": "2026-12-24 10:00"
+  },
+  {
+   "serie": "Amor Maduro",
+   "capitulo": 2,
+   "archivo": "videos/amor_maduro_02_v2.mp4",
+   "fecha": "2026-12-25 10:00"
+  }
+ ],
+ "orden_siguiente": [
+  "El calcetín perdido 1",
+  "Amor Maduro 3",
+  "El infiltrado 1",
+  "El calcetín perdido 2",
+  "Amor Maduro 4",
+  "El infiltrado 2",
+  "El calcetín perdido 3",
+  "Amor Maduro 5",
+  "El infiltrado 3 (FIN)",
+  "El calcetín perdido 4 (FIN)",
+  "Amor Maduro 6 (FIN)"
+ ],
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta."
+}
