@@ -13,13 +13,16 @@ Personajes: **Rosaura** `straw`, fresa novia, embarazada de una semilla. **Plác
 
 ## 2. El calcetín perdido (misterio y aventura, 4 capítulos, con final)
 Personajes: **Raya** `sock`, calcetín a rayas valiente y miedoso a la vez. **La Lavadora** `washer`, seca y con respuestas cortantes. Decorado `laundry`.
-- Cap 1 (previsto): anoche entraron dos calcetines en la lavadora y solo salió uno. "Llevas veintitrés desaparecidos este año." "Veinticuatro. Contigo." Se lo traga. Dentro hay una puerta.
-- Cap 2 a 4: qué hay detrás de la puerta, dónde van todos los calcetines y si encuentra a su hermano. Final cerrado.
+- Dibujos: `sock`, `washer`, `washer_abierta` (misma lavadora con la puerta abierta, sin boca). Decorados `laundry` y `tambor` (dentro de la lavadora, con una puertecita de madera iluminada al fondo).
+- Cap 1, Solo ha salido uno: anoche entraron dos calcetines y solo salió Raya. La Lavadora "no cuenta calcetines", pero él sí: este año faltan veintitrés. "Veinticuatro, con tu hermano." Le reta a entrar y mirarlo. Raya salta dentro por su hermano. En el fondo del tambor hay una puerta. Alguien llama tres veces desde el otro lado.
+- Cap 2 (previsto): Raya abre. Quién llamaba y qué lugar es ese.
+- Cap 3 y 4 (previstos): dónde van todos los calcetines, por qué no vuelven y si su hermano quiere volver. Final cerrado y emotivo.
 
 ## 3. El infiltrado (espías y humor, 3 capítulos, con final)
 Personajes: **Tomás** `tomato`, tomate nervioso con pajarita verde. **El Jefe Brócoli** `broccoli`, capo de las verduras, cadena de oro. Decorado `cellar`.
-- Cap 1 (previsto): "Entre nosotros hay una fruta." Tomás jura que es verdura "de toda la vida". Le llama Doña Limón al móvil. Pregunta: ¿el tomate es FRUTA o VERDURA?
-- Cap 2 y 3: la prueba de la ensalada, y para quién trabaja en realidad. Final cerrado.
+- Cap 1, Una fruta entre nosotros: el Jefe Brócoli anuncia que hay una fruta infiltrada, redonda, roja y con semillas. Tomás culpa al pimiento ("no es redondo, Tomás") y presume de salir en todas las ensaladas ("también sale la manzana"). Esta noche hará la prueba del postre: lo mezclan con yogur y, si está rico, es fruta. "Estoy perdido. Con yogur estoy buenísimo."
+- Cap 2 (previsto): la prueba del postre, que se ve de principio a fin. Tomás intenta hacer trampa.
+- Cap 3 (previsto, FINAL): se descubre qué escondía el Jefe Brócoli y qué pasa con Tomás. Final cerrado.
 
 ## 4. Ideas para más adelante
 - Crimen en la macedonia: detective Naranjo `orange`, decorado `office`. En la batidora solo quedaba un bigote.

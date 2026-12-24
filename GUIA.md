@@ -15,9 +15,9 @@ Copia la estructura de `motor/episodios/amor_maduro_02.json`. Claves:
 - Escena: `fondo`, `bx` (0 a 1, qué parte del decorado se ve), `blur` (14 por defecto; 2 en plano general con `bz` 1.0 y `by` .5), `flores` (solo altar), `encimera` (y en px, mesa que tapa los pies), `tinte` [B,G,R], `camara` (acerca, aleja, golpe), `sacude`, `rotulo`, `flash`, `funde`, `musica`, `efectos` [[nombre, segundo, duración]], `antes`, `despues`, `min`.
 - Actor: `id`, `x`, `y`, `escala`, `mira` (izq, der), `pose`, `gestos` [[segundo, pose]], `boca` (X, A, E, O, W), `ojos`:"lado", `desde` (x de entrada andando), `tiembla`, `salta`, `delante`.
 - Línea: `quien`, `texto`, `sub` (si el subtítulo ha de ser distinto), `vel`, `espera`, `pausa`.
-- Acciones: `vuelo` [inicio, dura, x final, y final, altura, escala final], `embiste` [segundo, píxeles], `remolino` y `remolino_fin`, `suelo` (y del suelo, dibuja sombra). De escena: `tablero` (y desde donde empieza una mesa detrás de los personajes), `apagon` (segundo).
+- Acciones: `vuelo` [inicio, dura, x final, y final, altura, escala final], `embiste` [segundo, píxeles], `remolino` y `remolino_fin`, `suelo` (y del suelo, dibuja sombra). `entra` y `hasta` (segundos en que aparece y desaparece un actor, útil para cambiar un objeto cerrado por uno abierto). De escena: `tablero` (y desde donde empieza una mesa detrás de los personajes), `apagon` (segundo).
 - Poses: empuja, cristal, dedo_d, reposo, jarra, habla1, habla2, abre, susto, barriga, senala_d, senala_i, tu_d, tu_i, mano_pecho, plan, arriba, cara, pregunta, nervios.
-- Música: boda, tension, misterio, noche, comica, triste, accion. Efectos: golpe, golpe_alto, golpe_mas, triple, portazo, suspiro, batidora, boton, plof, patada, barrido, vuelo, tapa, apagon, magia, timbre.
+- Música: boda, tension, misterio, noche, comica, triste, accion. Efectos: golpe, golpe_alto, golpe_mas, triple, portazo, suspiro, batidora, boton, plof, patada, barrido, vuelo, tapa, apagon, toc, glup, magia, timbre.
 - Primer plano: escala .86, y 1040 a 1090. Dos personajes: escala .65, x 262 y 812. General: escala .55 con `encimera` 1530.
 
 Reglas de guion:

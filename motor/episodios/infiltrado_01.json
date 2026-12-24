@@ -1,0 +1,463 @@
+{
+ "serie": "El infiltrado",
+ "titulo": "Capítulo 1: Una fruta entre nosotros",
+ "escenas": [
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.45,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.5,
+       "habla2"
+      ],
+      [
+       1.9,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Verduras, tenemos un problema. Entre nosotros hay una fruta."
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.42,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "y": 1070,
+     "escala": 0.82,
+     "pose": "nervios",
+     "tiembla": 2.5,
+     "ojos": "lado"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "musica": "comica",
+   "min": 1.5,
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ],
+    [
+     "glup",
+     0.75
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.3,
+       "habla2"
+      ],
+      [
+       2.1,
+       "habla1"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Es redonda, es roja y tiene semillas."
+    }
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.42,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "y": 1070,
+     "escala": 0.82,
+     "gestos": [
+      [
+       0.2,
+       "senala_i"
+      ],
+      [
+       1.3,
+       "senala_d"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¡El pimiento! ¡Seguro que es el pimiento!"
+    }
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.25,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 275,
+     "y": 1190,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "abre",
+     "gestos": [
+      [
+       1.9,
+       "nervios"
+      ]
+     ]
+    },
+    {
+     "id": "broccoli",
+     "x": 790,
+     "y": 1130,
+     "escala": 0.62,
+     "mira": "izq",
+     "pose": "jarra",
+     "gestos": [
+      [
+       2.6,
+       "tu_i"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "El pimiento no es redondo, Tomás.",
+     "pausa": 0.4
+    },
+    {
+     "quien": "broccoli",
+     "texto": "¿Y tú qué eres?"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.42,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "y": 1070,
+     "escala": 0.82,
+     "gestos": [
+      [
+       0.2,
+       "mano_pecho"
+      ],
+      [
+       1.4,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¿Yo? Verdura. ¡Si salgo en todas las ensaladas!"
+    }
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.4,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "jarra"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "También sale la manzana."
+    }
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.42,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "y": 1070,
+     "escala": 0.82,
+     "pose": "susto",
+     "boca": "O"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "sacude": 8,
+   "min": 1.0,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 275,
+     "y": 1190,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "nervios",
+     "gestos": [
+      [
+       2.6,
+       "abre"
+      ]
+     ]
+    },
+    {
+     "id": "broccoli",
+     "x": 790,
+     "y": 1130,
+     "escala": 0.62,
+     "mira": "izq",
+     "gestos": [
+      [
+       0.2,
+       "tu_i"
+      ],
+      [
+       2.3,
+       "jarra"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Esta noche harás la prueba del postre."
+    },
+    {
+     "quien": "tomato",
+     "texto": "¿La prueba del postre?",
+     "espera": 0.1
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.5,
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.8,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Te mezclamos con yogur. Si estás rico... eres fruta."
+    }
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "bx": 0.42,
+   "antes": 0.6,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "tomato",
+     "y": 1070,
+     "escala": 0.82,
+     "pose": "cara",
+     "gestos": [
+      [
+       1.8,
+       "nervios"
+      ]
+     ]
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Estoy perdido. Con yogur estoy buenísimo."
+    }
+   ],
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "tinte": [
+    1.3,
+    0.8,
+    0.7
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "ES FRUTA",
+   "ES VERDURA"
+  ],
+  "pregunta": "El tomate, ¿qué es?",
+  "actores": [
+   {
+    "id": "tomato",
+    "fondo": "cellar",
+    "pose": "nervios",
+    "escala": 0.66
+   },
+   {
+    "id": "broccoli",
+    "fondo": "cellar",
+    "pose": "jarra",
+    "escala": 0.6
+   }
+  ]
+ }
+}

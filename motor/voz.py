@@ -16,7 +16,7 @@ def motores():
     _R=s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',language='es',num_threads=2)
 def norm(t):
     t=''.join(c for c in unicodedata.normalize('NFD',t.lower()) if unicodedata.category(c)!='Mn')
-    for a,b in(('tres','3'),('dos','2'),('cinco','5'),('diez','10')): t=re.sub(rf'\b{a}\b',b,t)
+    for a,b in(('veintitres','23'),('veinticuatro','24'),('veinticinco','25'),('tres','3'),('dos','2'),('cinco','5'),('diez','10')): t=re.sub(rf'\b{a}\b',b,t)
     return ' '.join(re.sub('[^a-z0-9 ]',' ',t).split())
 def oye(x,sr):
     y=np.interp(np.arange(0,len(x),sr/16000),np.arange(len(x)),x); st=_R.create_stream(); st.accept_waveform(16000,np.r_[y,np.zeros(16000)].astype('f4')); _R.decode_stream(st); return st.result.text

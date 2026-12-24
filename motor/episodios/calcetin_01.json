@@ -1,0 +1,441 @@
+{
+ "serie": "El calcetín perdido",
+ "titulo": "Capítulo 1: Solo ha salido uno",
+ "escenas": [
+  {
+   "fondo": "laundry",
+   "bx": 0.35,
+   "antes": 0.4,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "sock",
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.5,
+       "habla1"
+      ],
+      [
+       1.7,
+       "habla2"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Anoche entramos dos calcetines en la lavadora."
+    }
+   ],
+   "titulo": true,
+   "musica": "misterio",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "laundry",
+   "blur": 3,
+   "bz": 1.0,
+   "by": 0.5,
+   "musica": "misterio",
+   "antes": 0.3,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "washer",
+     "x": 765,
+     "y": 1105,
+     "escala": 0.72,
+     "suelo": 1595
+    },
+    {
+     "id": "sock",
+     "x": 235,
+     "y": 1345,
+     "escala": 0.46,
+     "suelo": 1625,
+     "mira": "der",
+     "gestos": [
+      [
+       0.2,
+       "mano_pecho"
+      ],
+      [
+       2.5,
+       "tu_d"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Esta mañana solo he salido yo.",
+     "pausa": 0.35
+    },
+    {
+     "quien": "sock",
+     "texto": "Lavadora, ¿dónde está mi hermano?"
+    }
+   ]
+  },
+  {
+   "fondo": "laundry",
+   "bx": 0.6,
+   "antes": 0.35,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "washer",
+     "y": 1010,
+     "escala": 0.84
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "washer",
+     "texto": "Yo lavo. No cuento calcetines."
+    }
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "laundry",
+   "bx": 0.35,
+   "antes": 0.22,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "sock",
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "jarra"
+      ],
+      [
+       1.2,
+       "habla1"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Pues yo sí. Este año han desaparecido veintitrés."
+    }
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "laundry",
+   "bx": 0.6,
+   "antes": 0.35,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "washer",
+     "y": 1010,
+     "escala": 0.84
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "washer",
+     "texto": "Veinticuatro, con tu hermano."
+    }
+   ],
+   "camara": "golpe",
+   "sacude": 8,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "laundry",
+   "bx": 0.35,
+   "antes": 0.2,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "sock",
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "susto"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡¿Y dónde están?!"
+    }
+   ],
+   "camara": "golpe",
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "laundry",
+   "bx": 0.6,
+   "antes": 0.3,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "washer",
+     "y": 1010,
+     "escala": 0.84
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "washer",
+     "texto": "Si tanto te interesa, entra y míralo tú."
+    }
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "laundry",
+   "blur": 3,
+   "bz": 1.0,
+   "by": 0.5,
+   "musica": "tension",
+   "camara": "quieta",
+   "efectos": [
+    [
+     "tapa",
+     0.3
+    ],
+    [
+     "barrido",
+     2.75
+    ],
+    [
+     "vuelo",
+     2.9
+    ],
+    [
+     "portazo",
+     3.75
+    ]
+   ],
+   "antes": 0.75,
+   "min": 4.4,
+   "actores": [
+    {
+     "id": "washer",
+     "x": 765,
+     "y": 1105,
+     "escala": 0.72,
+     "suelo": 1595,
+     "hasta": 0.3
+    },
+    {
+     "id": "washer_abierta",
+     "x": 765,
+     "y": 1105,
+     "escala": 0.72,
+     "suelo": 1595,
+     "entra": 0.3,
+     "hasta": 3.75
+    },
+    {
+     "id": "washer",
+     "x": 765,
+     "y": 1105,
+     "escala": 0.72,
+     "suelo": 1595,
+     "entra": 3.75
+    },
+    {
+     "id": "sock",
+     "x": 235,
+     "y": 1345,
+     "escala": 0.46,
+     "suelo": 1625,
+     "mira": "der",
+     "gestos": [
+      [
+       0.35,
+       "susto"
+      ],
+      [
+       0.8,
+       "mano_pecho"
+      ],
+      [
+       2.8,
+       "arriba"
+      ]
+     ],
+     "vuelo": [
+      2.85,
+      0.8,
+      765,
+      1318,
+      330,
+      0.05
+     ],
+     "hasta": 3.65
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Por mi hermano, lo que haga falta."
+    }
+   ]
+  },
+  {
+   "fondo": "tambor",
+   "blur": 2,
+   "bz": 1.0,
+   "by": 0.5,
+   "rotulo": "Dentro de la lavadora",
+   "rotulo_y": 250,
+   "rotulo_t": 70,
+   "rotulo_dura": 2.2,
+   "musica": "noche",
+   "antes": 0.8,
+   "despues": 0.3,
+   "camara": "acerca",
+   "actores": [
+    {
+     "id": "sock",
+     "x": 285,
+     "y": 1330,
+     "escala": 0.5,
+     "suelo": 1640,
+     "mira": "der",
+     "desde": -140,
+     "tarda": 0.8,
+     "gestos": [
+      [
+       0.8,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¿Hermano? ¿Estás aquí?"
+    }
+   ]
+  },
+  {
+   "fondo": "tambor",
+   "bx": 0.5,
+   "by": 0.55,
+   "bz": 1.2,
+   "blur": 4,
+   "musica": "noche",
+   "antes": 0.3,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 300,
+     "y": 1240,
+     "escala": 0.62,
+     "mira": "der",
+     "gestos": [
+      [
+       0.2,
+       "cara"
+      ],
+      [
+       1.4,
+       "tu_d"
+      ]
+     ],
+     "suelo": 1650
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Un momento... ¿qué hace una puerta dentro de una lavadora?"
+    }
+   ]
+  },
+  {
+   "fondo": "tambor",
+   "blur": 2,
+   "bz": 1.25,
+   "by": 0.56,
+   "camara": "acerca",
+   "min": 2.0,
+   "sacude": 5,
+   "sacude_todo": false,
+   "efectos": [
+    [
+     "toc",
+     0.35
+    ],
+    [
+     "golpe_mas",
+     1.25
+    ]
+   ],
+   "actores": [
+    {
+     "id": "sock",
+     "x": 265,
+     "y": 1350,
+     "escala": 0.5,
+     "suelo": 1660,
+     "mira": "der",
+     "pose": "reposo",
+     "gestos": [
+      [
+       0.45,
+       "susto"
+      ]
+     ],
+     "boca": "O",
+     "salta": 0.4
+    }
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "YO LA ABRO",
+   "NI LOCO"
+  ],
+  "pregunta": "¿Tú la abrirías?",
+  "actores": [
+   {
+    "id": "sock",
+    "fondo": "laundry",
+    "bx": 0.35,
+    "pose": "cara",
+    "escala": 0.7
+   },
+   {
+    "id": "washer",
+    "fondo": "laundry",
+    "bx": 0.6,
+    "escala": 0.62
+   }
+  ]
+ }
+}

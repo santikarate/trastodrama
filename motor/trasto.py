@@ -196,6 +196,7 @@ class Episodio:
         bz=e.get('bz',1.5 if e.get('blur',14) else 1.0); fr=fondo(F,e.get('bx',.5),e.get('by',.44 if bz>1.2 else .5),bz*(1+(z-1)*.5),e.get('blur',14),tint)
         if e.get('tablero'): fr=s.mesa(fr,dict(encimera=e['tablero'],color_encimera=e.get('color_tablero',[120,150,185])))
         for ac in e.get('actores',[]):
+            if u<ac.get('entra',-1) or u>=ac.get('hasta',1e9): continue
             m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 else None
             if not ojo and ac.get('ojos')=='lado' and (u%2.2)>.9: ojo='gL'
             if ac.get('boca') and m=='X': m=ac['boca']

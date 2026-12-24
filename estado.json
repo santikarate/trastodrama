@@ -11,18 +11,28 @@
    "capitulo": 2,
    "archivo": "videos/amor_maduro_02_v2.mp4",
    "fecha": "2026-12-25 10:00"
+  },
+  {
+   "serie": "El calcetín perdido",
+   "capitulo": 1,
+   "archivo": "videos/calcetin_01.mp4",
+   "fecha": "2026-12-26 10:00"
+  },
+  {
+   "serie": "El infiltrado",
+   "capitulo": 1,
+   "archivo": "videos/infiltrado_01.mp4",
+   "fecha": "2026-12-27 10:00"
   }
  ],
  "orden_siguiente": [
-  "El calcetín perdido 1",
   "Amor Maduro 3",
-  "El infiltrado 1",
   "El calcetín perdido 2",
-  "Amor Maduro 4",
   "El infiltrado 2",
+  "Amor Maduro 4",
   "El calcetín perdido 3",
-  "Amor Maduro 5",
   "El infiltrado 3 (FIN)",
+  "Amor Maduro 5",
   "El calcetín perdido 4 (FIN)",
   "Amor Maduro 6 (FIN)"
  ],
