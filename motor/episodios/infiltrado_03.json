@@ -1,0 +1,535 @@
+{
+ "serie": "El infiltrado",
+ "titulo": "Capítulo 3: El secreto del jefe",
+ "gancho": "¿Qué esconde el jefe?",
+ "escenas": [
+  {
+   "fondo": "cellar",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "gestos": [
+      [
+       0.15,
+       "tu_d"
+      ]
+     ]
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "nervios",
+     "tiembla": 2
+    },
+    {
+     "id": "guinda",
+     "x": 565,
+     "y": 1555,
+     "escala": 0.22,
+     "delante": true
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Jefe, se le ha caído una guinda de la cabeza."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "jarra",
+     "ojos": "lado",
+     "tiembla": 1.5
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "No es una guinda. Es un lunar."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.82,
+     "gestos": [
+      [
+       0.1,
+       "cara"
+      ],
+      [
+       1.0,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Pues huele a pistacho."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.6,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.5,
+       "mano_pecho"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Está bien. No soy un brócoli.",
+     "vel": 0.85
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "triste"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.35,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Soy una magdalena de pistacho."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "sacude": 9,
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.82,
+     "pose": "susto"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¡¿Usted es un postre?!"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.8,
+       "mano_pecho"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Por eso inventé la prueba. Para que nadie sospechara de mí."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "triste"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.4,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.82,
+     "gestos": [
+      [
+       0.3,
+       "mano_pecho"
+      ],
+      [
+       2.2,
+       "nervios"
+      ]
+     ],
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Pues yo también tengo un secreto. Soy fruta."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.45,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Ya lo sé. Vi cómo echabas la sal."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "gestos": [
+      [
+       0.15,
+       "abre"
+      ],
+      [
+       1.9,
+       "reposo"
+      ]
+     ]
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "reposo",
+     "gestos": [
+      [
+       2.0,
+       "mano_pecho"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¿Y por qué no dijo nada?",
+     "pausa": 0.45
+    },
+    {
+     "quien": "broccoli",
+     "texto": "Porque estaba cansado de esconderme solo.",
+     "vel": 0.85
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "triste"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 1.0,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "abre"
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "jarra"
+    },
+    {
+     "id": "guinda",
+     "x": 820,
+     "y": 600,
+     "escala": 0.2,
+     "pegado": [
+      "broccoli",
+      10,
+      -715
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¡Bienvenidos al club! Aquí entra todo el mundo."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "rotulo": "Desde aquella noche...",
+   "rotulo_t": 70,
+   "rotulo_y": 250,
+   "rotulo_dura": 2.4,
+   "flash": true,
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     0.2
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.7,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "reposo",
+     "gestos": [
+      [
+       2.0,
+       "pregunta"
+      ]
+     ]
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "reposo",
+     "gestos": [
+      [
+       0.15,
+       "tu_i"
+      ],
+      [
+       1.6,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "guinda",
+     "x": 820,
+     "y": 600,
+     "escala": 0.2,
+     "pegado": [
+      "broccoli",
+      10,
+      -715
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "¿La piña también?",
+     "pausa": 0.45
+    },
+    {
+     "quien": "tomato",
+     "texto": "Depende. ¿Viene con pizza?"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  }
+ ],
+ "cartela": {
+  "texto": "FIN",
+  "etiquetas": [
+   "SOY FRUTA",
+   "SOY POSTRE"
+  ],
+  "pregunta": "¿Y tú qué escondes?",
+  "actores": [
+   {
+    "id": "tomato",
+    "fondo": "cellar",
+    "pose": "abre",
+    "escala": 0.62
+   },
+   {
+    "id": "broccoli",
+    "fondo": "cellar",
+    "pose": "mano_pecho",
+    "escala": 0.6
+   }
+  ]
+ }
+}

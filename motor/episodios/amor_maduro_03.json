@@ -1,0 +1,514 @@
+{
+ "serie": "Amor Maduro",
+ "titulo": "Capítulo 3: La ecografía",
+ "gancho": "¿Quién es el padre?",
+ "escenas": [
+  {
+   "fondo": "consulta",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "straw",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.86,
+     "pose": "barriga",
+     "gestos": [
+      [
+       1.3,
+       "mano_pecho"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "Doctora, necesito saber quién es el padre."
+    }
+   ],
+   "bx": 0.4,
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.4,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Tranquila. Lo veremos en la ecografía."
+    }
+   ],
+   "bx": 0.6,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.35,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "straw",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "plan"
+      ],
+      [
+       1.1,
+       "tu_d"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "Un momento. ¿Usted no era el cura?"
+    }
+   ],
+   "bx": 0.4,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "pose": "jarra",
+     "gestos": [
+      [
+       1.5,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Por las mañanas. Por las tardes soy médico."
+    }
+   ],
+   "bx": 0.6,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "groom",
+     "x": 262,
+     "y": 1130,
+     "escala": 0.66,
+     "mira": "der",
+     "gestos": [
+      [
+       0.2,
+       "mano_pecho"
+      ],
+      [
+       1.7,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "twin",
+     "x": 812,
+     "y": 1140,
+     "escala": 0.65,
+     "mira": "izq",
+     "pose": "reposo",
+     "gestos": [
+      [
+       1.9,
+       "tu_i"
+      ],
+      [
+       3.1,
+       "reposo"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "groom",
+     "texto": "Si sale guapo, es mío.",
+     "pausa": 0.35
+    },
+    {
+     "quien": "twin",
+     "texto": "Somos idénticos."
+    }
+   ],
+   "bx": 0.5,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "eco",
+     "x": 760,
+     "y": 1215,
+     "escala": 0.56,
+     "hasta": 2.35
+    },
+    {
+     "id": "eco_on",
+     "x": 760,
+     "y": 1215,
+     "escala": 0.56,
+     "entra": 2.35
+    },
+    {
+     "id": "pine",
+     "x": 255,
+     "y": 1180,
+     "escala": 0.58,
+     "mira": "der",
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.75,
+       "senala_d"
+      ],
+      [
+       2.6,
+       "abre"
+      ]
+     ],
+     "embiste": [
+      2.0,
+      120
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Silencio. Voy a encender la pantalla."
+    }
+   ],
+   "bx": 0.5,
+   "blur": 8,
+   "tablero": 1470,
+   "color_tablero": [
+    205,
+    190,
+    165
+   ],
+   "min": 3.0,
+   "camara": "quieta",
+   "musica": "misterio",
+   "efectos": [
+    [
+     "boton",
+     2.3
+    ],
+    [
+     "magia",
+     2.4
+    ]
+   ]
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "eco_on",
+     "x": 540,
+     "y": 1090,
+     "escala": 0.9
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "¡Ay! ¡Qué pequeñita es!"
+    }
+   ],
+   "bx": 0.5,
+   "musica": "triste"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "eco_on",
+     "x": 540,
+     "y": 1090,
+     "escala": 0.98
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Un momento. Tiene algo en la cara. Acerco la imagen."
+    }
+   ],
+   "bx": 0.5,
+   "musica": "misterio",
+   "efectos": [
+    [
+     "boton",
+     3.6
+    ]
+   ]
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.9,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "eco_big",
+     "x": 540,
+     "y": 1090,
+     "escala": 0.96
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Es un bigote."
+    }
+   ],
+   "bx": 0.5,
+   "camara": "golpe",
+   "sacude": 9,
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "straw",
+     "x": 262,
+     "y": 1140,
+     "escala": 0.62,
+     "mira": "der",
+     "gestos": [
+      [
+       0.1,
+       "susto"
+      ],
+      [
+       0.8,
+       "tu_d"
+      ],
+      [
+       2.2,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "groom",
+     "x": 812,
+     "y": 1130,
+     "escala": 0.65,
+     "mira": "izq",
+     "pose": "susto",
+     "gestos": [
+      [
+       2.3,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "straw",
+     "texto": "¡El padre eres tú!",
+     "pausa": 0.3
+    },
+    {
+     "quien": "groom",
+     "texto": "Imposible. Mi bigote era postizo."
+    }
+   ],
+   "bx": 0.45,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "twin",
+     "x": 550,
+     "y": 1090,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "abre"
+      ],
+      [
+       1.3,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "twin",
+     "texto": "A mí no me miréis. Yo llevo parche."
+    }
+   ],
+   "bx": 0.6,
+   "musica": "comica"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "plan"
+      ]
+     ],
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "¿Y quién tiene bigote en esta familia?"
+    }
+   ],
+   "bx": 0.6,
+   "musica": "misterio"
+  },
+  {
+   "fondo": "consulta",
+   "antes": 0.8,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "lemon",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.86,
+     "pose": "nervios",
+     "ojos": "lado",
+     "gestos": [
+      [
+       0.9,
+       "abre"
+      ],
+      [
+       2.2,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "lemon",
+     "texto": "¿Por qué me miráis todos? ¡Me lo depilé el martes!"
+    }
+   ],
+   "bx": 0.45,
+   "camara": "golpe",
+   "sacude": 7,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ],
+   "musica": "comica"
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "DE LA SUEGRA",
+   "DE OTRO"
+  ],
+  "pregunta": "¿De quién es el bigote?",
+  "actores": [
+   {
+    "id": "lemon",
+    "fondo": "consulta",
+    "pose": "nervios",
+    "escala": 0.7
+   },
+   {
+    "id": "pine",
+    "fondo": "consulta",
+    "bx": 0.6,
+    "pose": "plan",
+    "escala": 0.58
+   }
+  ]
+ }
+}

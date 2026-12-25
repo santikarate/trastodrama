@@ -157,5 +157,90 @@
   },
   "vaiven": 0.25,
   "ancho": 1.1
+ },
+ "sock_rey": {
+  "voz": {
+   "sid": 5,
+   "tono": 0.93,
+   "vel": 0.94,
+   "fx": ""
+  },
+  "brazos": [
+   0.72,
+   -0.4
+  ]
+ },
+ "sock_verde": {
+  "voz": {
+   "sid": 3,
+   "tono": 1,
+   "vel": 1,
+   "fx": ""
+  },
+  "brazos": [
+   0.72,
+   -0.4
+  ]
+ },
+ "guinda": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 0.6
+ },
+ "bol": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.2
+ },
+ "bol_d": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.2
+ },
+ "salero": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 0.5
+ },
+ "cuchara": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0
+ },
+ "eco": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "eco_on": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "eco_big": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "cuchara_l": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0
  }
 }

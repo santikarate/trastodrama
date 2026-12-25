@@ -23,17 +23,44 @@
    "capitulo": 1,
    "archivo": "videos/infiltrado_01_v2.mp4",
    "fecha": "2026-12-24 18:00"
+  },
+  {
+   "serie": "El infiltrado",
+   "capitulo": 2,
+   "archivo": "videos/infiltrado_02.mp4",
+   "fecha": "2026-12-27 18:00"
+  },
+  {
+   "serie": "Amor Maduro",
+   "capitulo": 3,
+   "archivo": "videos/amor_maduro_03.mp4",
+   "fecha": "2026-12-28 18:00"
+  },
+  {
+   "serie": "El calcetín perdido",
+   "capitulo": 2,
+   "archivo": "videos/calcetin_02.mp4",
+   "fecha": "2026-12-29 18:00"
+  },
+  {
+   "serie": "El infiltrado",
+   "capitulo": 3,
+   "archivo": "videos/infiltrado_03.mp4",
+   "fecha": "2027-01-01 18:00"
+  },
+  {
+   "serie": "El calcetín perdido",
+   "capitulo": 3,
+   "archivo": "videos/calcetin_03.mp4",
+   "fecha": "2027-01-02 18:00"
   }
  ],
  "orden_siguiente": [
-  "Amor Maduro 3",
-  "El calcetín perdido 2",
-  "El infiltrado 2",
   "Amor Maduro 4",
-  "El calcetín perdido 3",
-  "El infiltrado 3 (FIN)",
-  "Amor Maduro 5",
   "El calcetín perdido 4 (FIN)",
+  "Serie nueva, capítulo 1 (ideas en BIBLIA.md)",
+  "Amor Maduro 5",
+  "Serie nueva, capítulo 2",
   "Amor Maduro 6 (FIN)"
  ],
  "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta."

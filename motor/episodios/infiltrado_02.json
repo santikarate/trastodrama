@@ -1,0 +1,983 @@
+{
+ "serie": "El infiltrado",
+ "titulo": "Capítulo 2: La prueba del postre",
+ "gancho": "¿Tomate con yogur?",
+ "escenas": [
+  {
+   "fondo": "cellar",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "nervios",
+     "tiembla": 2
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "gestos": [
+      [
+       0.15,
+       "tu_i"
+      ],
+      [
+       1.7,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "bol",
+     "x": 565,
+     "y": 1600,
+     "escala": 0.42,
+     "delante": true
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Tomás, ha llegado la prueba del postre."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.7,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Si con yogur estás rico, eres una fruta."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "nervios"
+    },
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "gestos": [
+      [
+       0.15,
+       "habla2"
+      ],
+      [
+       1.7,
+       "reposo"
+      ]
+     ],
+     "anda": true,
+     "mueve": [
+      [
+       1.75,
+       820,
+       1130
+      ],
+      [
+       2.75,
+       1420,
+       1130
+      ]
+     ]
+    },
+    {
+     "id": "bol",
+     "x": 565,
+     "y": 1600,
+     "escala": 0.42,
+     "delante": true
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Voy a por la cuchara."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 2.75,
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.82,
+     "gestos": [
+      [
+       0.15,
+       "cara"
+      ],
+      [
+       1.35,
+       "plan"
+      ]
+     ],
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Piensa, Tomás... ¡La sal! Nadie pone sal en un postre."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.95,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "reposo",
+     "gestos": [
+      [
+       0.15,
+       "tu_d"
+      ],
+      [
+       2.75,
+       "reposo"
+      ]
+     ]
+    },
+    {
+     "id": "bol",
+     "x": 565,
+     "y": 1600,
+     "escala": 0.42,
+     "delante": true
+    },
+    {
+     "id": "salero",
+     "x": 395,
+     "y": 1330,
+     "escala": 0.3,
+     "mueve": [
+      [
+       0.25,
+       395,
+       1330
+      ],
+      [
+       0.75,
+       565,
+       1080
+      ]
+     ],
+     "giro": [
+      [
+       0.6,
+       0
+      ],
+      [
+       0.95,
+       155
+      ],
+      [
+       1.3,
+       140
+      ],
+      [
+       1.45,
+       168
+      ],
+      [
+       1.65,
+       140
+      ],
+      [
+       1.8,
+       168
+      ],
+      [
+       2.0,
+       140
+      ],
+      [
+       2.15,
+       165
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Un poquito. Y otro. Y todo."
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 3.1,
+   "sal": [
+    1.0,
+    3.0,
+    560,
+    1175,
+    1530
+   ],
+   "camara": "quieta",
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.85,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 820,
+     "y": 1130,
+     "escala": 0.6,
+     "mira": "izq",
+     "anda": true,
+     "mueve": [
+      [
+       0,
+       1420,
+       1130
+      ],
+      [
+       0.8,
+       820,
+       1130
+      ]
+     ],
+     "pose": "jarra",
+     "gestos": [
+      [
+       0.8,
+       "tu_i"
+      ],
+      [
+       1.6,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "bol",
+     "x": 565,
+     "y": 1600,
+     "escala": 0.42,
+     "delante": true
+    },
+    {
+     "id": "tomato",
+     "x": 250,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "nervios",
+     "gestos": [
+      [
+       1.55,
+       "arriba"
+      ]
+     ],
+     "vuelo": [
+      1.55,
+      0.6,
+      565,
+      1350,
+      170,
+      0.42
+     ],
+     "bocas": [
+      [
+       1.5,
+       "W"
+      ],
+      [
+       2.3,
+       "E"
+      ]
+     ]
+    },
+    {
+     "id": "bol_d",
+     "x": 565,
+     "y": 1600,
+     "escala": 0.42
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "¡Al bol!"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 2.6,
+   "efectos": [
+    [
+     "vuelo",
+     1.55
+    ],
+    [
+     "plof",
+     2.1
+    ]
+   ],
+   "musica": "accion",
+   "camara": "quieta",
+   "_split": 1
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "bol",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    },
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1015,
+     "escala": 0.68,
+     "pose": "nervios",
+     "tiembla": 1.5,
+     "ojos": "lado",
+     "bocas": [
+      [
+       1.9,
+       "E"
+      ]
+     ]
+    },
+    {
+     "id": "bol_d",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    },
+    {
+     "id": "cuchara_l",
+     "x": 900,
+     "y": 300,
+     "escala": 0.72,
+     "mueve": [
+      [
+       1.5,
+       900,
+       250
+      ],
+      [
+       2.05,
+       880,
+       1010
+      ],
+      [
+       2.35,
+       840,
+       1060
+      ],
+      [
+       2.8,
+       980,
+       300
+      ],
+      [
+       3.1,
+       1100,
+       -300
+      ]
+     ],
+     "giro": [
+      [
+       1.5,
+       18
+      ],
+      [
+       2.05,
+       20
+      ],
+      [
+       2.35,
+       45
+      ],
+      [
+       2.8,
+       60
+      ]
+     ],
+     "hasta": 2.3
+    },
+    {
+     "id": "cuchara",
+     "x": 900,
+     "y": 300,
+     "escala": 0.72,
+     "mueve": [
+      [
+       1.5,
+       900,
+       250
+      ],
+      [
+       2.05,
+       880,
+       1010
+      ],
+      [
+       2.35,
+       840,
+       1060
+      ],
+      [
+       2.8,
+       980,
+       300
+      ],
+      [
+       3.1,
+       1100,
+       -300
+      ]
+     ],
+     "giro": [
+      [
+       1.5,
+       18
+      ],
+      [
+       2.05,
+       20
+      ],
+      [
+       2.35,
+       45
+      ],
+      [
+       2.8,
+       60
+      ]
+     ],
+     "entra": 2.3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Qué fresquito está esto..."
+    }
+   ],
+   "encimera": null,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 3.0,
+   "tablero": 1480,
+   "color_tablero": [
+    24,
+    40,
+    76
+   ],
+   "musica": "misterio",
+   "efectos": [
+    [
+     "barrido",
+     2.3
+    ]
+   ],
+   "camara": "quieta"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "reposo",
+     "gestos": [
+      [
+       0.1,
+       "pregunta"
+      ]
+     ],
+     "ojos": "lado",
+     "bocas": [
+      [
+       0.35,
+       "O"
+      ],
+      [
+       0.95,
+       "X"
+      ],
+      [
+       1.25,
+       "E"
+      ],
+      [
+       1.5,
+       "X"
+      ],
+      [
+       1.75,
+       "E"
+      ],
+      [
+       2.0,
+       "X"
+      ]
+     ]
+    },
+    {
+     "id": "cuchara",
+     "x": 1000,
+     "y": 900,
+     "escala": 0.62,
+     "mueve": [
+      [
+       0,
+       1250,
+       1250
+      ],
+      [
+       0.5,
+       835,
+       1325
+      ],
+      [
+       1.0,
+       835,
+       1325
+      ],
+      [
+       1.4,
+       1400,
+       1250
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       95
+      ],
+      [
+       0.5,
+       100
+      ]
+     ]
+    }
+   ],
+   "lineas": [],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 2.7,
+   "efectos": [
+    [
+     "glup",
+     1.0
+    ]
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.1,
+       "susto"
+      ],
+      [
+       1.2,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "¡Está salado! ¡Esto no es un postre!"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "sacude": 8,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "bol",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    },
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1015,
+     "escala": 0.68,
+     "pose": "arriba",
+     "salta": 0.25
+    },
+    {
+     "id": "bol_d",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¡Entonces soy verdura!"
+    }
+   ],
+   "encimera": null,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "tablero": 1480,
+   "color_tablero": [
+    24,
+    40,
+    76
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.35,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "bol",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    },
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1015,
+     "escala": 0.68,
+     "pose": "plan",
+     "ojos": "lado"
+    },
+    {
+     "id": "bol_d",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.72
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "Oiga, jefe. ¿Y usted cómo sabe a qué sabe un postre?"
+    }
+   ],
+   "encimera": null,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "tablero": 1480,
+   "color_tablero": [
+    24,
+    40,
+    76
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 1.95,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "broccoli",
+     "x": 540,
+     "y": 1135,
+     "escala": 0.8,
+     "pose": "nervios",
+     "tiembla": 2.5
+    },
+    {
+     "id": "guinda",
+     "x": 700,
+     "y": 650,
+     "escala": 0.2,
+     "mueve": [
+      [
+       0.7,
+       700,
+       650
+      ],
+      [
+       1.05,
+       790,
+       1560
+      ],
+      [
+       1.2,
+       820,
+       1440
+      ],
+      [
+       1.36,
+       850,
+       1560
+      ],
+      [
+       1.46,
+       865,
+       1510
+      ],
+      [
+       1.56,
+       880,
+       1560
+      ]
+     ],
+     "giro": [
+      [
+       0.7,
+       0
+      ],
+      [
+       1.6,
+       300
+      ],
+      [
+       1.9,
+       365
+      ]
+     ],
+     "entra": 0.7,
+     "delante": true
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "broccoli",
+     "texto": "Me lo han contado.",
+     "vel": 1.05
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "min": 3.3,
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ],
+    [
+     "toc",
+     1.02
+    ]
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "cellar",
+   "antes": 0.25,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "tomato",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.82,
+     "pose": "tu_d",
+     "gestos": [
+      [
+       1.2,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tomato",
+     "texto": "¿Eso que se le ha caído es una guinda?"
+    }
+   ],
+   "encimera": 1470,
+   "color_encimera": [
+    26,
+    44,
+    84
+   ],
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "musica": "tension"
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "ES UN GOLOSO",
+   "ES UN ESPÍA"
+  ],
+  "pregunta": "¿Qué esconde el jefe?",
+  "actores": [
+   {
+    "id": "broccoli",
+    "fondo": "cellar",
+    "pose": "nervios",
+    "escala": 0.6
+   },
+   {
+    "id": "tomato",
+    "fondo": "cellar",
+    "pose": "plan",
+    "escala": 0.62
+   }
+  ]
+ }
+}

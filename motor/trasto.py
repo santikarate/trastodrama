@@ -64,6 +64,15 @@ def personaje(fr,ac,t,en,m,ojo,x,y,sc,bri=1):
     yaw=26*ac['_g']; lean=ac.get('inclina',0)+(P.get('vaiven',1.6))*math.sin(t*1.9+f)+en*1.2*math.sin(t*7+f); dy=-en*16*sc
     if an: ph=t*9; dy-=abs(math.sin(ph))*26*sc; lean+=4*math.sin(ph)
     if ac.get('tiembla'): x+=ac['tiembla']*math.sin(t*61+f); y+=ac['tiembla']*.6*math.cos(t*53+f)
+    mv=ac.get('mueve')   # [[segundo,x,y,escala opcional],...]
+    if mv:
+        u=t-ac['_a0']; i=max([j for j,k in enumerate(mv) if k[0]<=u] or [0]); a=mv[i]; b=mv[min(i+1,len(mv)-1)]; k=ease((u-a[0])/max(.001,b[0]-a[0])) if u>a[0] else 0
+        z=ac.get('_z',1); mx,my=a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k; e0=ac.get('escala',1.); sa,sb=(a[3] if len(a)>3 else e0),(b[3] if len(b)>3 else e0); x+=(mx-ac['x'])*z; y+=(my-ac['y'])*z; sc*=(sa+(sb-sa)*k)/e0
+        if ac.get('anda') and 0<k<1: dy-=abs(math.sin(t*9))*26*sc; lean+=4*math.sin(t*9)
+    if ac.get('giro'):   # [[segundo,grados],...] gira sobre su centro
+        g=ac['giro']; u=t-ac['_a0']; i=max([j for j,k in enumerate(g) if k[0]<=u] or [0]); a=g[i]; b=g[min(i+1,len(g)-1)]; k=ease((u-a[0])/max(.001,b[0]-a[0])) if u>a[0] else 0; an=a[1]+(b[1]-a[1])*k; lean+=an; Lq=1.2*PX*sc; x-=math.sin(rad(an))*Lq; y-=(1-math.cos(rad(an)))*Lq
+    if ac.get('_host'):   # pegado a otro personaje
+        hx,hy,hl,hs=ac['_host']['_tr']; q=rad(hl); ddx,ddy=ac['pegado'][1]*hs,ac['pegado'][2]*hs-1.2*PX*hs; x=hx+math.cos(q)*ddx-math.sin(q)*ddy; y=hy+1.2*PX*hs+math.sin(q)*ddx+math.cos(q)*ddy; lean+=hl
     v=ac.get('vuelo')
     if v:   # [inicio, dura, x fin, y fin, altura, escala fin]
         k=min(1,max(0,(t-ac['_a0']-v[0])/v[1])); x+=(v[2]-ac['x'])*k; y+=(v[3]-ac['y'])*k*k-v[4]*4*k*(1-k); sc*=1+(v[5]/ac['escala']-1)*k; lean+=-34*math.sin(math.pi*k)
@@ -75,6 +84,7 @@ def personaje(fr,ac,t,en,m,ojo,x,y,sc,bri=1):
         if 0<u<.5: dy-=130*sc*math.sin(math.pi*u/.5)
     if ac.get('suelo'): fr=sombra(fr,x,ac['suelo'],P.get('ancho',.75)*PX*sc,34*sc/.4)
     sq=(1+.007*math.sin(t*2.6+f))*(1+.022*en); cy=y+dy
+    ac['_tr']=(x,cy,lean,sc)
     fr=cuerpo(fr,cabeza(p,m,ojo),x,cy,sc,yaw,-en*11,lean,sq,bri)
     if P.get('brazos'):
         po=pose_en(ac,t,en); sx,sz=P['brazos']; L=P.get('largo',(.54,.0)); piv=(810,457.7); bx,by=x,cy+1.2*PX*sc; a=rad(lean)
@@ -200,6 +210,9 @@ class Episodio:
             m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 and t>1.2 else None
             if not ojo and ac.get('ojos')=='lado' and (u%2.2)>.9: ojo='gL'
             if ac.get('boca') and m=='X': m=ac['boca']
+            if ac.get('bocas') and m=='X': m=([k[1] for k in ac['bocas'] if k[0]<=u] or ['X'])[-1]   # [[segundo,boca],...]
+            ac['_z']=z
+            if ac.get('pegado'): ac['_host']=[q for q in e['actores'] if q['id']==ac['pegado'][0]][0]
             sc=ac.get('escala',1.0)*z; x0,y0=ac.get('x',540),ac.get('y',1010)
             if ac.get('desde') is not None: x0=ac['desde']+(x0-ac['desde'])*ease(u/ac.get('tarda',1.2)); ac['camina']=u<ac.get('tarda',1.2)
             if ac.get('delante') and e.get('encimera'): fr=s.mesa(fr,e)
@@ -210,7 +223,14 @@ class Episodio:
                 for j in range(7): yy_=b+int((j-3)*h/4.2+14*math.sin(t*20+j)); cv2.ellipse(fr,(a,yy_),(int(w*(.52+.05*j)),26),0,(t*900+j*70)%360,(t*900+j*70)%360+110,(225,240,255),7,cv2.LINE_AA)
         if e.get('flores'):
             q=flores(tuple(e['tinte_flores']) if e.get('tinte_flores') else None); g=1.75*z; fr=capa(fr,q,np.float64([[g,0,W/2-g*q.shape[1]/2+e.get('fx',0)+6*math.sin(t*.9)],[0,g,H-e.get('fy',430)*z-g*190]]))
-        if e.get('encimera') and not any(q.get('delante') for q in e['actores']): fr=s.mesa(fr,e)
+        if e.get('encimera') and not any(q.get('delante') and q.get('entra',-1)<=u<q.get('hasta',1e9) for q in e['actores']): fr=s.mesa(fr,e)
+        if e.get('sal'):   # [inicio, fin, x, y arriba, y abajo] granos que caen
+            a,b,sx,y0,y1=e['sal']
+            for i in range(int((b-a)*70)):
+                q=u-a-i/70
+                if 0<q<.5: yy_=y0+900*q*q*2.2+120*q
+                else: continue
+                if yy_<y1: cv2.circle(fr,(int(540+(sx+((i*37)%41-20)*(1+q)-540)*z),int(960+(yy_-960)*z)),4+(i%3),(255,255,255),-1,cv2.LINE_AA)
         fr=acabado(fr,1.16 if cam=='golpe' else 1.1)
         if e.get('apagon') is not None and u>e['apagon']: k=.22+.08*(u-e['apagon']); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
         if e.get('rotulo'): a=min(1,u/.25,max(0,(e.get('rotulo_dura',2.4)-u)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),(255,255,255),11),W/2,e.get('rotulo_y',330),.8+.2*eout(u/.3),a) if a>0 else fr

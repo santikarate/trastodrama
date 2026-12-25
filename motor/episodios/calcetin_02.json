@@ -1,0 +1,575 @@
+{
+ "serie": "El calcetín perdido",
+ "titulo": "Capítulo 2: La contraseña",
+ "gancho": "¿Quién llama?",
+ "escenas": [
+  {
+   "fondo": "tambor",
+   "antes": 0.75,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 265,
+     "y": 1350,
+     "escala": 0.5,
+     "suelo": 1660,
+     "mira": "der",
+     "pose": "susto",
+     "boca": "O",
+     "salta": 0.2
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Alguien está llamando a esa puerta."
+    }
+   ],
+   "blur": 2,
+   "bz": 1.25,
+   "by": 0.56,
+   "titulo": true,
+   "efectos": [
+    [
+     "toc",
+     0.02
+    ],
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "musica": "misterio"
+  },
+  {
+   "fondo": "tambor",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "nervios"
+      ],
+      [
+       1.7,
+       "arriba"
+      ]
+     ],
+     "tiembla": 2
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Tranquilo, Raya. Eres un calcetín valiente."
+    }
+   ],
+   "bx": 0.5,
+   "by": 0.5,
+   "bz": 1.3,
+   "blur": 12,
+   "musica": "comica"
+  },
+  {
+   "fondo": "tambor",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 265,
+     "y": 1350,
+     "escala": 0.5,
+     "mira": "der",
+     "anda": true,
+     "mueve": [
+      [
+       0,
+       265,
+       1350,
+       0.5
+      ],
+      [
+       1.5,
+       400,
+       1230,
+       0.27
+      ]
+     ],
+     "pose": "reposo",
+     "gestos": [
+      [
+       1.5,
+       "tu_d"
+      ]
+     ]
+    }
+   ],
+   "lineas": [],
+   "min": 2.0,
+   "blur": 2,
+   "bz": 1.0,
+   "by": 0.5,
+   "camara": "acerca",
+   "efectos": [
+    [
+     "toc",
+     0.5
+    ]
+   ],
+   "musica": "noche"
+  },
+  {
+   "fondo": "tambor2",
+   "antes": 0.7,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 545,
+     "y": 985,
+     "escala": 0.2,
+     "pose": "jarra"
+    },
+    {
+     "id": "sock",
+     "x": 270,
+     "y": 1240,
+     "escala": 0.27,
+     "mira": "der",
+     "pose": "mano_pecho",
+     "boca": "O"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "¡Contraseña!"
+    }
+   ],
+   "blur": 0,
+   "bz": 1.35,
+   "by": 0.52,
+   "flash": true,
+   "camara": "acerca",
+   "sacude": 6,
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "tambor2",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.2,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "No me la sé."
+    }
+   ],
+   "bx": 0.3,
+   "by": 0.4,
+   "bz": 1.4,
+   "blur": 14,
+   "musica": "comica"
+  },
+  {
+   "fondo": "tambor2",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "jarra",
+     "gestos": [
+      [
+       0.9,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "Correcto. No se la sabe nadie."
+    }
+   ],
+   "bx": 0.42,
+   "by": 0.52,
+   "bz": 1.9,
+   "blur": 16,
+   "musica": "comica"
+  },
+  {
+   "fondo": "tambor2",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 262,
+     "y": 1130,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "reposo",
+     "gestos": [
+      [
+       1.8,
+       "mano_pecho"
+      ]
+     ]
+    },
+    {
+     "id": "sock_verde",
+     "x": 812,
+     "y": 1130,
+     "escala": 0.62,
+     "mira": "izq",
+     "pose": "tu_i",
+     "gestos": [
+      [
+       1.6,
+       "reposo"
+      ],
+      [
+       4.0,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "¿Vienes sin pareja?",
+     "pausa": 0.3
+    },
+    {
+     "quien": "sock",
+     "texto": "Sí. He perdido a mi hermano.",
+     "pausa": 0.3
+    },
+    {
+     "quien": "sock_verde",
+     "texto": "Entonces pasa. Este es tu sitio."
+    }
+   ],
+   "bx": 0.5,
+   "by": 0.5,
+   "bz": 1.9,
+   "blur": 16,
+   "musica": "triste"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 1.2,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 180,
+     "y": 1450,
+     "escala": 0.36,
+     "suelo": 1665,
+     "mira": "der",
+     "desde": -160,
+     "tarda": 1.0,
+     "gestos": [
+      [
+       1.1,
+       "arriba"
+      ]
+     ]
+    },
+    {
+     "id": "sock_verde",
+     "x": 880,
+     "y": 1450,
+     "escala": 0.36,
+     "suelo": 1665,
+     "mira": "izq",
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡Pero si estáis todos!"
+    }
+   ],
+   "rotulo": "Calcetilandia",
+   "rotulo_y": 250,
+   "rotulo_dura": 2.6,
+   "flash": true,
+   "blur": 0,
+   "bz": 1.0,
+   "by": 0.5,
+   "musica": "boda",
+   "efectos": [
+    [
+     "magia",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.8,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "Todos los que la lavadora separó. Aquí nadie necesita pareja."
+    }
+   ],
+   "bx": 0.6,
+   "musica": "comica"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "mano_pecho"
+      ],
+      [
+       1.7,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Mi hermano se llama Rayo. Es igual que yo."
+    }
+   ],
+   "bx": 0.35,
+   "musica": "triste"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "susto",
+     "gestos": [
+      [
+       1.2,
+       "senala_d"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "¿Rayo? ¡Rayo es el rey!"
+    }
+   ],
+   "bx": 0.6,
+   "camara": "golpe",
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.75,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "sock_rey",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "pose": "jarra",
+     "gestos": [
+      [
+       0.8,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_rey",
+     "texto": "Hola, Raya."
+    }
+   ],
+   "bx": 0.5,
+   "camara": "golpe",
+   "sacude": 8,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ],
+   "musica": "boda"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 262,
+     "y": 1150,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "arriba",
+     "gestos": [
+      [
+       2.6,
+       "reposo"
+      ]
+     ]
+    },
+    {
+     "id": "sock_rey",
+     "x": 812,
+     "y": 1150,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "reposo",
+     "gestos": [
+      [
+       2.8,
+       "nervios"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡Hermano! ¡He venido a llevarte a casa!",
+     "pausa": 0.5
+    },
+    {
+     "quien": "sock_rey",
+     "texto": "Es que... no quiero volver.",
+     "vel": 0.88
+    }
+   ],
+   "bx": 0.5,
+   "musica": "triste"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "susto",
+     "boca": "O"
+    }
+   ],
+   "lineas": [],
+   "bx": 0.35,
+   "camara": "golpe",
+   "sacude": 8,
+   "min": 1.0,
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "YO VUELVO",
+   "YO ME QUEDO"
+  ],
+  "pregunta": "¿Tú volverías?",
+  "actores": [
+   {
+    "id": "sock",
+    "fondo": "calcetilandia",
+    "pose": "cara",
+    "escala": 0.68
+   },
+   {
+    "id": "sock_rey",
+    "fondo": "calcetilandia",
+    "pose": "jarra",
+    "escala": 0.45
+   }
+  ]
+ }
+}
