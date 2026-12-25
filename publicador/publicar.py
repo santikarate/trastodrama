@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Publica en YouTube e Instagram lo que toque de publicaciones.json.
+"""Publica en YouTube e Instagram lo que haya en publicaciones.json, para varios canales.
 
-  python3 publicador/publicar.py             publica lo pendiente cuya hora ha llegado
-  python3 publicador/publicar.py --comprobar solo comprueba claves y cuentas, no publica
+  python3 publicador/publicar.py              hace lo que toque ahora
+  python3 publicador/publicar.py --comprobar  solo comprueba claves y cuentas, no publica
+
+- YouTube: sube el video en cuanto esta en la cola y deja que YouTube lo publique a su hora.
+- Instagram: su API no programa, asi que se espera a la hora exacta y se publica entonces.
+- TikTok no pasa por aqui: su API solo publica en privado sin auditoria.
 
 Las claves llegan por variables de entorno (secrets de GitHub). Nunca van al repositorio.
-TikTok no pasa por aqui: va por Metricool.
 """
 import json, os, sys, time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
@@ -16,17 +19,28 @@ import requests
 RAIZ = Path(__file__).resolve().parent.parent
 COLA = RAIZ / "publicaciones.json"
 HECHO = RAIZ / "publicado.json"
-RAW = "https://raw.githubusercontent.com/santikarate/trastodrama/main/"
-CANAL_YT = "UC9WD5-JDG0eyWk5tXEd9lqg"
-USUARIO_IG = "trastodrama"
+CANALES = json.loads((Path(__file__).resolve().parent / "canales.json").read_text("utf-8"))
+REPO = "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "santikarate/trastodrama")
 IG = "https://graph.instagram.com"
 YT = "https://www.googleapis.com/youtube/v3"
 ZONA = ZoneInfo("Europe/Madrid")
-MARGEN = timedelta(hours=20)   # pasado este retraso no se publica solo
+MARGEN = timedelta(hours=20)     # pasado este retraso no se publica solo
+ANTELACION = timedelta(minutes=15)  # menos que esto: YouTube se publica directamente
+ESPERA = timedelta(minutes=75)   # cuanto puede esperar una vuelta a que llegue la hora de Instagram
+PREPARAR = timedelta(minutes=12) # cuanto antes se manda el video a Instagram para que lo procese
+YT_AL_DIA = 5                    # subidas por canal cada 24 h, para no chocar con el limite de YouTube
 
 
 class Fallo(Exception):
     pass
+
+
+class LimiteDiario(Fallo):
+    pass
+
+
+def ahora():
+    return datetime.now(ZONA)
 
 
 def pedir(metodo, url, **kw):
@@ -37,12 +51,18 @@ def pedir(metodo, url, **kw):
     except requests.RequestException as e:
         raise Fallo("red: " + type(e).__name__) from None
     if r.status_code >= 400:
+        msg, motivo = "", ""
         try:
             err = r.json().get("error", {})
-            msg = err.get("message") if isinstance(err, dict) else str(err)
+            if isinstance(err, dict):
+                msg = err.get("message") or ""
+                motivo = ((err.get("errors") or [{}])[0] or {}).get("reason", "")
+            else:
+                msg = str(err)
         except ValueError:
-            msg = ""
-        raise Fallo(f"HTTP {r.status_code}: {str(msg)[:300]}")
+            pass
+        tipo = LimiteDiario if motivo in ("uploadLimitExceeded", "quotaExceeded", "rateLimitExceeded") else Fallo
+        raise tipo(f"HTTP {r.status_code}: {str(msg)[:300]}")
     return r
 
 
@@ -53,23 +73,36 @@ def clave(nombre):
     return v
 
 
+def archivo(p, red):
+    """Cada red puede llevar su propia version del video."""
+    return p[red].get("archivo") or p["archivo"]
+
+
+def url_publica(ruta):
+    """Los de cola/ estan en la rama cola-videos (sin historial); el resto, en main."""
+    if ruta.startswith("cola/"):
+        return f"{REPO}/cola-videos/{ruta[5:]}"
+    return f"{REPO}/main/{ruta}"
+
+
 # ---------- YouTube ----------
-def yt_entrar():
+def yt_entrar(canal):
+    c = CANALES[canal]["youtube"]
     r = pedir("POST", "https://oauth2.googleapis.com/token", data={
         "client_id": clave("YT_CLIENT_ID"), "client_secret": clave("YT_CLIENT_SECRET"),
-        "refresh_token": clave("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"})
+        "refresh_token": clave(c["clave"]), "grant_type": "refresh_token"})
     cab = {"Authorization": "Bearer " + r.json()["access_token"]}
     items = pedir("GET", YT + "/channels", headers=cab,
                   params={"part": "id,contentDetails", "mine": "true"}).json().get("items", [])
-    if not items or items[0]["id"] != CANAL_YT:
-        raise Fallo("la clave de YouTube no es del canal trastodrama; no se publica")
+    if not items or items[0]["id"] != c["canal"]:
+        raise Fallo(f"la clave de YouTube no es del canal {canal}; no se publica")
     return cab, items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
 def yt_buscar(cab, lista, titulo):
     try:
         d = pedir("GET", YT + "/playlistItems", headers=cab,
-                  params={"part": "snippet", "playlistId": lista, "maxResults": 25}).json()
+                  params={"part": "snippet", "playlistId": lista, "maxResults": 50}).json()
     except Fallo as e:
         if "HTTP 404" in str(e):   # canal sin videos todavia
             return None
@@ -80,37 +113,49 @@ def yt_buscar(cab, lista, titulo):
     return None
 
 
-def yt_publicar(p):
-    cab, lista = yt_entrar()
+def yt_publicar(p, canal, cuando):
+    cab, lista = yt_entrar(canal)
     y = p["youtube"]
     ya = yt_buscar(cab, lista, y["titulo"])
     if ya:
         return ya
-    f = RAIZ / p["archivo"]
+    f = RAIZ / archivo(p, "youtube")
+    if not f.exists():
+        raise Fallo("no encuentro el video " + archivo(p, "youtube"))
+    estado = {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+              "containsSyntheticMedia": bool(y.get("realista_ia", False))}
+    programado = cuando - ahora() > ANTELACION
+    if programado:
+        estado["privacyStatus"] = "private"
+        estado["publishAt"] = cuando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cuerpo = {"snippet": {"title": y["titulo"], "description": y["descripcion"],
-                          "tags": y.get("etiquetas", []), "categoryId": "1",
+                          "tags": y.get("etiquetas", []),
+                          "categoryId": y.get("categoria") or CANALES[canal]["youtube"]["categoria"],
                           "defaultLanguage": "es", "defaultAudioLanguage": "es"},
-              "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
-                         "containsSyntheticMedia": False}}
+              "status": estado}
     r = pedir("POST", "https://www.googleapis.com/upload/youtube/v3/videos",
               params={"uploadType": "resumable", "part": "snippet,status"},
               headers={**cab, "X-Upload-Content-Type": "video/mp4",
                        "X-Upload-Content-Length": str(f.stat().st_size)}, json=cuerpo)
     with open(f, "rb") as fh:
-        r = pedir("PUT", r.headers["Location"], data=fh, timeout=600,
+        r = pedir("PUT", r.headers["Location"], data=fh, timeout=900,
                   headers={**cab, "Content-Type": "video/mp4"})
     d = r.json()
-    if d.get("status", {}).get("privacyStatus") != "public":
+    s = d.get("status", {})
+    if programado and not s.get("publishAt"):
+        print("  aviso: YouTube no ha aceptado la fecha; se queda en privado")
+    if not programado and s.get("privacyStatus") != "public":
         print("  aviso: YouTube no lo ha dejado en publico")
     return d["id"]
 
 
 # ---------- Instagram ----------
-def ig_entrar():
-    cab = {"Authorization": "Bearer " + clave("IG_TOKEN")}
+def ig_entrar(canal):
+    c = CANALES[canal]["instagram"]
+    cab = {"Authorization": "Bearer " + clave(c["clave"])}
     d = pedir("GET", IG + "/me", headers=cab, params={"fields": "user_id,username"}).json()
-    if d.get("username") != USUARIO_IG:
-        raise Fallo("la clave de Instagram no es de la cuenta trastodrama; no se publica")
+    if d.get("username") != c["usuario"]:
+        raise Fallo(f"la clave de Instagram no es de la cuenta {c['usuario']}; no se publica")
     return cab, d.get("user_id") or d["id"]
 
 
@@ -123,15 +168,20 @@ def ig_buscar(cab, uid, texto):
     return None
 
 
-def ig_publicar(p):
-    cab, uid = ig_entrar()
-    texto = p["instagram"]["texto"]
-    ya = ig_buscar(cab, uid, texto)
+def ig_publicar(p, canal, cuando):
+    cab, uid = ig_entrar(canal)
+    i = p["instagram"]
+    ya = ig_buscar(cab, uid, i["texto"])
     if ya:
         return ya
-    cid = pedir("POST", f"{IG}/{uid}/media", headers=cab, data={
-        "media_type": "REELS", "video_url": RAW + p["archivo"], "caption": texto,
-        "share_to_feed": "true", "is_ai_generated": "true"}).json()["id"]
+    falta = (cuando - PREPARAR - ahora()).total_seconds()
+    if falta > 0:
+        time.sleep(falta)
+    datos = {"media_type": "REELS", "video_url": url_publica(archivo(p, "instagram")),
+             "caption": i["texto"], "share_to_feed": "true"}
+    if i.get("etiqueta_ia", CANALES[canal]["instagram"]["etiqueta_ia"]):
+        datos["is_ai_generated"] = "true"
+    cid = pedir("POST", f"{IG}/{uid}/media", headers=cab, data=datos).json()["id"]
     for _ in range(40):
         time.sleep(15)
         est = pedir("GET", f"{IG}/{cid}", headers=cab,
@@ -142,27 +192,27 @@ def ig_publicar(p):
             raise Fallo("Instagram no ha podido procesar el video: " + est)
     else:
         raise Fallo("Instagram sigue procesando el video; se reintenta en la siguiente vuelta")
+    falta = (cuando - ahora()).total_seconds()
+    if falta > 0:
+        time.sleep(falta)
     return pedir("POST", f"{IG}/{uid}/media_publish", headers=cab,
                  data={"creation_id": cid}).json()["id"]
 
 
-def ig_renovar(hecho):
+def ig_renovar(hecho, canal):
     """Alarga la clave de Instagram (60 dias). Si la nueva es distinta, hay que cambiar el secret."""
-    ahora = datetime.now(ZONA)
-    ult = hecho.get("instagram_renovado")
-    if ult and ahora - datetime.fromisoformat(ult) < timedelta(days=7):
+    reg = hecho.setdefault("instagram", {}).setdefault(canal, {})
+    t = ahora()
+    if reg.get("renovado") and t - datetime.fromisoformat(reg["renovado"]) < timedelta(days=7):
         return
-    tok = clave("IG_TOKEN")
+    tok = clave(CANALES[canal]["instagram"]["clave"])
     d = pedir("GET", IG + "/refresh_access_token",
               params={"grant_type": "ig_refresh_token", "access_token": tok}).json()
-    hecho["instagram_renovado"] = ahora.isoformat(timespec="seconds")
+    reg["renovado"] = t.isoformat(timespec="seconds")
     if d.get("access_token") == tok:
-        hecho["instagram_caduca"] = (ahora + timedelta(seconds=int(d["expires_in"]))).date().isoformat()
+        reg["caduca"] = (t + timedelta(seconds=int(d["expires_in"]))).date().isoformat()
     else:
-        print("  aviso: Instagram ha dado una clave distinta; la guardada sigue con su caducidad original")
-
-
-REDES = {"youtube": yt_publicar, "instagram": ig_publicar}
+        print(f"  aviso: Instagram ha dado una clave distinta para {canal}; la guardada sigue con su caducidad original")
 
 
 def leer(ruta, defecto):
@@ -175,45 +225,85 @@ def guardar(hecho):
 
 def comprobar():
     ok = True
-    for nombre, f in (("YouTube", yt_entrar), ("Instagram", ig_entrar)):
-        try:
-            f()
-            print(f"{nombre}: correcto")
-        except Fallo as e:
-            ok = False
-            print(f"{nombre}: {e}")
+    for canal in CANALES:
+        for nombre, f in (("YouTube", yt_entrar), ("Instagram", ig_entrar)):
+            try:
+                f(canal)
+                print(f"{canal} / {nombre}: correcto")
+            except Fallo as e:
+                ok = False
+                print(f"{canal} / {nombre}: {e}")
     return ok
 
 
-def main(ahora=None):
-    ahora = ahora or datetime.now(ZONA)
-    hecho = leer(HECHO, {"videos": {}})
-    ok = True
-    for p in leer(COLA, []):
-        cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=ZONA)
-        if ahora < cuando:
+def subidas_hoy(hecho, canal):
+    hace = ahora() - timedelta(hours=24)
+    return sum(1 for v in hecho["videos"].values()
+               if v.get("canal") == canal and v.get("youtube_subido")
+               and datetime.fromisoformat(v["youtube_subido"]) > hace)
+
+
+def main():
+    hecho = leer(HECHO, {})
+    hecho.setdefault("videos", {})
+    ok, llenos = True, set()
+    cola = sorted(leer(COLA, []), key=lambda p: p["fecha"])
+    for p in cola:
+        p["_canal"] = p.get("canal", "trastodrama")
+        p["_cuando"] = datetime.fromisoformat(p["fecha"]).replace(tzinfo=ZONA)
+        if p["_canal"] not in CANALES:
+            print(f"{p['id']}: canal desconocido {p['_canal']}")
+            return False
+
+    def hacer(p, red, f):
+        reg = hecho["videos"].setdefault(p["id"], {"canal": p["_canal"]})
+        if ahora() - p["_cuando"] > MARGEN:
+            print(f"{p['id']}: ha pasado demasiado tiempo, no se publica en {red}")
+            return True
+        reg[red] = f(p, p["_canal"], p["_cuando"])
+        if red == "youtube":
+            reg["youtube_subido"] = ahora().isoformat(timespec="seconds")
+        guardar(hecho)
+        print(f"{p['id']}: hecho en {red} ({reg[red]}), sale {p['fecha']}")
+        return True
+
+    def pendiente(p, red):
+        return red in p and red not in hecho["videos"].get(p["id"], {})
+
+    # 1) YouTube: se sube ya y YouTube lo publica a su hora
+    for p in cola:
+        c = p["_canal"]
+        if not pendiente(p, "youtube") or c in llenos:
             continue
-        reg = hecho["videos"].setdefault(p["id"], {})
-        faltan = [r for r in REDES if r in p and r not in reg]
-        if not faltan:
+        if subidas_hoy(hecho, c) >= YT_AL_DIA:
+            llenos.add(c)
+            print(f"{c}: ya van {YT_AL_DIA} subidas a YouTube en 24 h; el resto, en la siguiente vuelta")
             continue
-        if ahora - cuando > MARGEN:
-            print(f"{p['id']}: ha pasado demasiado tiempo, no se publica {faltan}")
-            continue
-        for red in faltan:
+        try:
+            hacer(p, "youtube", yt_publicar)
+        except LimiteDiario as e:
+            llenos.add(c)
+            print(f"{c}: YouTube no deja subir mas por hoy ({e}); se reintenta solo")
+        except Fallo as e:
+            ok = False
+            print(f"{p['id']}: fallo en youtube: {e}")
+
+    # 2) Instagram: lo que toca ahora o en la proxima hora larga
+    for p in cola:
+        if pendiente(p, "instagram") and p["_cuando"] - ahora() <= ESPERA:
             try:
-                reg[red] = REDES[red](p)
-                guardar(hecho)
-                print(f"{p['id']}: publicado en {red} ({reg[red]})")
+                hacer(p, "instagram", ig_publicar)
             except Fallo as e:
                 ok = False
-                print(f"{p['id']}: fallo en {red}: {e}")
-    if os.environ.get("IG_TOKEN"):
-        try:
-            ig_renovar(hecho)
-            guardar(hecho)
-        except Fallo as e:
-            print("Instagram, renovar clave:", e)
+                print(f"{p['id']}: fallo en instagram: {e}")
+
+    for canal, c in CANALES.items():
+        if os.environ.get(c["instagram"]["clave"]):
+            try:
+                ig_renovar(hecho, canal)
+                guardar(hecho)
+            except Fallo as e:
+                print(f"{canal}: renovar clave de Instagram: {e}")
     return ok
 
 

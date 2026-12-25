@@ -1,7 +1,10 @@
 name: Publicar en YouTube e Instagram
 on:
+  push:
+    branches: [main]
+    paths: [publicaciones.json]
   schedule:
-    - cron: "2,32 16-19 * * *"   # UTC; el script decide si ya es la hora de Madrid
+    - cron: "7 * * * *"   # cada hora; el script decide si hay algo que hacer
   workflow_dispatch:
     inputs:
       comprobar:
@@ -16,27 +19,38 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_REFRESH_TOKEN_RAROMUNDI: ${{ secrets.YT_REFRESH_TOKEN_RAROMUNDI }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_TOKEN_RAROMUNDI: ${{ secrets.IG_TOKEN_RAROMUNDI }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Traer los videos en cola
+        run: |
+          rm -rf cola
+          if git ls-remote --exit-code --heads origin cola-videos >/dev/null; then
+            git fetch --depth 1 origin cola-videos
+            mkdir cola && git archive FETCH_HEAD | tar -x -C cola
+          fi
       - run: python3 -m pip install --quiet requests || python3 -m pip install --quiet --break-system-packages requests
       - name: Comprobar claves
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.comprobar }}
         run: python3 publicador/publicar.py --comprobar
       - name: Publicar
-        if: ${{ github.event_name == 'schedule' || !inputs.comprobar }}
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.comprobar }}
         run: python3 publicador/publicar.py
       - name: Guardar lo publicado
         if: always()
         run: |
           git add publicado.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
-          git config user.name "trastodrama-publicador"
+          git config user.name "publicador"
           git config user.email "actions@users.noreply.github.com"
           git commit -m "Registro de publicaciones"
           git pull --rebase

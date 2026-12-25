@@ -1,0 +1,10 @@
+{
+ "trastodrama": {
+  "youtube": {"canal": "UC9WD5-JDG0eyWk5tXEd9lqg", "clave": "YT_REFRESH_TOKEN", "categoria": "1"},
+  "instagram": {"usuario": "trastodrama", "clave": "IG_TOKEN", "etiqueta_ia": true}
+ },
+ "raromundi": {
+  "youtube": {"canal": "UCuRCOcKE37Ztaol9zvj2oBw", "clave": "YT_REFRESH_TOKEN_RAROMUNDI", "categoria": "27"},
+  "instagram": {"usuario": "raromundi", "clave": "IG_TOKEN_RAROMUNDI", "etiqueta_ia": true}
+ }
+}

@@ -67,12 +67,19 @@ python3 trasto.py episodios/X.json ../videos/X.mp4
 ## Personajes nuevos
 Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se modelan con Blender (`pip install bpy`) siguiendo `motor/personajes/ren2.py`: cabeza-cuerpo con 5 bocas, parpadeo y mirada, y brazos sueltos (`_upper`, `_fore`). Se exportan a webp en `motor/assets` y se añaden a `motor/personajes.json`. Tarda unos 5 minutos por personaje.
 
-## Publicación mixta (TikTok por Metricool, YouTube e Instagram por API)
-Solo se usa si `estado.json` tiene `"publicacion": "mixta"`. Si no lo tiene, todo sigue por Metricool como arriba.
-- **TikTok**: Metricool, una sola red por capítulo. Máximo 20 publicaciones al mes; si se acaban, ese día el capítulo sale solo en YouTube e Instagram.
-- **YouTube e Instagram**: añade el capítulo a `publicaciones.json` y sube los cambios a main. La acción de GitHub `publicar.yml` lo publica pasadas las 18:00 y apunta el resultado en `publicado.json`. No lo programes también en Metricool en estas dos redes: saldría dos veces.
+## Publicación propia (YouTube e Instagram por API, varios canales)
+En Trastodrama solo se usa si `estado.json` tiene `"publicacion": "mixta"`; si no lo tiene, todo sigue por Metricool como arriba. En Raromundi se usa siempre para los vídeos nuevos, cuando sus claves estén puestas.
+- **TikTok** no pasa por aquí. En Trastodrama, Metricool (una sola red por capítulo, máximo 20 publicaciones al mes). En Raromundi, lo que decida el dueño.
+- **YouTube**: se sube en cuanto entra en la cola y YouTube lo publica a su hora (máximo 5 subidas por canal cada 24 h).
+- **Instagram**: su API no programa; la acción de GitHub `publicar.yml` espera a la hora y publica. Puede retrasarse si GitHub va lento.
+- No programes el mismo vídeo también en Metricool, YouTube Studio o Meta Business Suite: saldría dos veces.
 
-Formato de cada entrada (fecha en hora de Madrid):
-`{"id": "amor_maduro_03", "fecha": "2026-12-28T18:00", "archivo": "videos/amor_maduro_03.mp4", "youtube": {"titulo": "...", "descripcion": "... #Shorts", "etiquetas": ["..."]}, "instagram": {"texto": "..."}}`
+Los canales están en `publicador/canales.json`. Para añadir uno: su id de YouTube, su usuario de Instagram, los nombres de sus secrets, y esos mismos secrets en el `env` de `publicar.yml`.
 
-Antes de cada capítulo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `instagram_caduca` queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.
+Formato de cada entrada de `publicaciones.json` (fecha en hora de Madrid; sin `canal` es trastodrama):
+`{"id": "raro_ejemplo", "canal": "raromundi", "fecha": "2027-01-10T18:00", "youtube": {"archivo": "cola/ejemplo_yt.mp4", "titulo": "...", "descripcion": "... #shorts", "etiquetas": ["..."]}, "instagram": {"archivo": "cola/ejemplo.mp4", "texto": "..."}}`
+Si las dos redes usan el mismo vídeo, basta un `"archivo"` común fuera de ellas.
+
+Dónde va el vídeo: `videos/...` está en main. `cola/...` está en la rama `cola-videos`, que se rehace entera cada vez (un solo commit, sin historial) para que el repositorio no crezca. Al rehacerla deja dentro todos los vídeos que aún no hayan salido. Sube primero los vídeos y después `publicaciones.json`: ese cambio es el que pone en marcha la publicación.
+
+Antes de cada vídeo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `caduca` de Instagram queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.
