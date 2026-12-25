@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: [publicaciones.json]
   schedule:
-    - cron: "7 * * * *"   # cada hora; el script decide si hay algo que hacer
+    - cron: "7,37 * * * *"   # GitHub se salta vueltas; el script decide si hay algo que hacer
   workflow_dispatch:
     inputs:
       comprobar:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 350
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

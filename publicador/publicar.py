@@ -10,7 +10,7 @@
 
 Las claves llegan por variables de entorno (secrets de GitHub). Nunca van al repositorio.
 """
-import json, os, sys, time
+import json, os, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -26,7 +26,7 @@ YT = "https://www.googleapis.com/youtube/v3"
 ZONA = ZoneInfo("Europe/Madrid")
 MARGEN = timedelta(hours=20)     # pasado este retraso no se publica solo
 ANTELACION = timedelta(minutes=15)  # menos que esto: YouTube se publica directamente
-ESPERA = timedelta(minutes=75)   # cuanto puede esperar una vuelta a que llegue la hora de Instagram
+ESPERA = timedelta(hours=5)      # GitHub se salta vueltas o las retrasa horas: la que salga antes de la hora se queda esperando
 PREPARAR = timedelta(minutes=12) # cuanto antes se manda el video a Instagram para que lo procese
 YT_AL_DIA = 5                    # subidas por canal cada 24 h, para no chocar con el limite de YouTube
 
@@ -76,6 +76,20 @@ def clave(nombre):
 def archivo(p, red):
     """Cada red puede llevar su propia version del video."""
     return p[red].get("archivo") or p["archivo"]
+
+
+def vigente(p):
+    """Una vuelta puede esperar horas: antes de publicar mira que nadie haya cambiado o quitado el video de la cola."""
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "main"], cwd=RAIZ, check=True,
+                       capture_output=True, timeout=120)
+        txt = subprocess.run(["git", "show", "FETCH_HEAD:publicaciones.json"], cwd=RAIZ, check=True,
+                             capture_output=True, timeout=60).stdout.decode("utf-8")
+        cola = json.loads(txt)
+    except (subprocess.SubprocessError, OSError, ValueError) as e:
+        raise Fallo("no se ha podido releer la cola: " + type(e).__name__) from None
+    if {k: v for k, v in p.items() if not k.startswith("_")} not in cola:
+        raise Fallo("la cola ha cambiado mientras esperaba; lo decide la siguiente vuelta")
 
 
 def url_publica(ruta):
@@ -177,6 +191,7 @@ def ig_publicar(p, canal, cuando):
     falta = (cuando - PREPARAR - ahora()).total_seconds()
     if falta > 0:
         time.sleep(falta)
+        vigente(p)
     datos = {"media_type": "REELS", "video_url": url_publica(archivo(p, "instagram")),
              "caption": i["texto"], "share_to_feed": "true"}
     if i.get("etiqueta_ia", CANALES[canal]["instagram"]["etiqueta_ia"]):
@@ -195,6 +210,7 @@ def ig_publicar(p, canal, cuando):
     falta = (cuando - ahora()).total_seconds()
     if falta > 0:
         time.sleep(falta)
+        vigente(p)
     return pedir("POST", f"{IG}/{uid}/media_publish", headers=cab,
                  data={"creation_id": cid}).json()["id"]
 
@@ -244,6 +260,7 @@ def subidas_hoy(hecho, canal):
 
 
 def main():
+    inicio = ahora()
     hecho = leer(HECHO, {})
     hecho.setdefault("videos", {})
     ok, llenos = True, set()
@@ -288,9 +305,9 @@ def main():
             ok = False
             print(f"{p['id']}: fallo en youtube: {e}")
 
-    # 2) Instagram: lo que toca ahora o en la proxima hora larga
+    # 2) Instagram: lo que toca ahora o en las proximas horas (contadas desde que empezo esta vuelta)
     for p in cola:
-        if pendiente(p, "instagram") and p["_cuando"] - ahora() <= ESPERA:
+        if pendiente(p, "instagram") and p["_cuando"] - inicio <= ESPERA:
             try:
                 hacer(p, "instagram", ig_publicar)
             except Fallo as e:

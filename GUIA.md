@@ -71,7 +71,7 @@ Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se mode
 En Trastodrama solo se usa si `estado.json` tiene `"publicacion": "mixta"`; si no lo tiene, todo sigue por Metricool como arriba. En Raromundi se usa siempre para los vídeos nuevos, cuando sus claves estén puestas.
 - **TikTok** no pasa por aquí. En Trastodrama, Metricool (una sola red por capítulo, máximo 20 publicaciones al mes). En Raromundi, lo que decida el dueño.
 - **YouTube**: se sube en cuanto entra en la cola y YouTube lo publica a su hora (máximo 5 subidas por canal cada 24 h).
-- **Instagram**: su API no programa; la acción de GitHub `publicar.yml` espera a la hora y publica. Puede retrasarse si GitHub va lento.
+- **Instagram**: su API no programa; la acción de GitHub `publicar.yml` que arranque dentro de las 5 horas anteriores se queda esperando y publica a la hora. GitHub se salta o retrasa horas muchas vueltas (visto el 24-12-2026), así que aún puede salir tarde. Si cambias o quitas un vídeo mientras espera, lo detecta y no lo publica.
 - No programes el mismo vídeo también en Metricool, YouTube Studio o Meta Business Suite: saldría dos veces.
 
 Los canales están en `publicador/canales.json`. Para añadir uno: su id de YouTube, su usuario de Instagram, los nombres de sus secrets, y esos mismos secrets en el `env` de `publicar.yml`.
