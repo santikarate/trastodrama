@@ -111,7 +111,8 @@ def yt_entrar(canal):
     if not items:
         raise Fallo("la cuenta autorizada no tiene canal de YouTube; no se publica")
     if items[0]["id"] != c["canal"]:
-        raise Fallo(f"la clave de YouTube es de otro canal, no de {canal}; no se publica")
+        cual = next((k for k, v in CANALES.items() if v["youtube"]["canal"] == items[0]["id"]), "otro canal")
+        raise Fallo(f"la clave de YouTube es de {cual}, no de {canal}; no se publica")
     return cab, items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
