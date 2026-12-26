@@ -243,6 +243,9 @@ def comprobar():
     ok = True
     for canal in CANALES:
         for nombre, f in (("YouTube", yt_entrar), ("Instagram", ig_entrar)):
+            if not os.environ.get(CANALES[canal][nombre.lower()]["clave"], "").strip():
+                print(f"{canal} / {nombre}: sin conectar todavia")
+                continue
             try:
                 f(canal)
                 print(f"{canal} / {nombre}: correcto")
