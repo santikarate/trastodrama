@@ -77,6 +77,8 @@ En Trastodrama solo se usa si `estado.json` tiene `"publicacion": "mixta"`; si n
 - **Instagram**: su API no programa; la acción de GitHub `publicar.yml` que arranque dentro de las 5 horas anteriores se queda esperando y publica a la hora. GitHub se salta o retrasa horas muchas vueltas (visto el 24-12-2026), así que aún puede salir tarde. Si cambias o quitas un vídeo mientras espera, lo detecta y no lo publica.
 - No programes el mismo vídeo también en Metricool, YouTube Studio o Meta Business Suite: saldría dos veces.
 
+Estado (27-12-2026): YouTube conectado y comprobado en los dos canales, que cuelgan de la misma cuenta de Google. Instagram, sin conectar todavía. Para comprobarlo sin publicar: Actions > Publicar en YouTube e Instagram > Run workflow, con la casilla de comprobar marcada.
+
 Los canales están en `publicador/canales.json`. Para añadir uno: su id de YouTube, su usuario de Instagram, los nombres de sus secrets, y esos mismos secrets en el `env` de `publicar.yml`.
 
 Formato de cada entrada de `publicaciones.json` (fecha en hora de Madrid; sin `canal` es trastodrama):
