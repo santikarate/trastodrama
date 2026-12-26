@@ -108,8 +108,10 @@ def yt_entrar(canal):
     cab = {"Authorization": "Bearer " + r.json()["access_token"]}
     items = pedir("GET", YT + "/channels", headers=cab,
                   params={"part": "id,contentDetails", "mine": "true"}).json().get("items", [])
-    if not items or items[0]["id"] != c["canal"]:
-        raise Fallo(f"la clave de YouTube no es del canal {canal}; no se publica")
+    if not items:
+        raise Fallo("la cuenta autorizada no tiene canal de YouTube; no se publica")
+    if items[0]["id"] != c["canal"]:
+        raise Fallo(f"la clave de YouTube es de otro canal, no de {canal}; no se publica")
     return cab, items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
