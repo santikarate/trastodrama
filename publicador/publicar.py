@@ -239,8 +239,25 @@ def guardar(hecho):
     HECHO.write_text(json.dumps(hecho, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 
+def yt_app():
+    """Pide un token con una clave falsa: Google contesta invalid_grant si la app y su secreto son buenos."""
+    try:
+        pedir("POST", "https://oauth2.googleapis.com/token", data={
+            "client_id": clave("YT_CLIENT_ID"), "client_secret": clave("YT_CLIENT_SECRET"),
+            "refresh_token": "prueba", "grant_type": "refresh_token"})
+    except Fallo as e:
+        if "invalid_grant" not in str(e):
+            raise
+
+
 def comprobar():
     ok = True
+    try:
+        yt_app()
+        print("app de Google: ID y secreto correctos")
+    except Fallo as e:
+        ok = False
+        print(f"app de Google: {e}")
     for canal in CANALES:
         for nombre, f in (("YouTube", yt_entrar), ("Instagram", ig_entrar)):
             if not os.environ.get(CANALES[canal][nombre.lower()]["clave"], "").strip():
