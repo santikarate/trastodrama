@@ -59,6 +59,18 @@
    "capitulo": 0,
    "archivo": "videos/suelto_yogur.mp4",
    "fecha": "2026-12-28 10:00"
+  },
+  {
+   "serie": "Suelto: El cargador",
+   "capitulo": 0,
+   "archivo": "videos/suelto_cargador.mp4",
+   "fecha": "2027-01-04 10:00"
+  },
+  {
+   "serie": "Suelto: La vela celosa",
+   "capitulo": 0,
+   "archivo": "videos/suelto_vela_celosa.mp4",
+   "fecha": "2027-01-11 10:00"
   }
  ],
  "orden_siguiente": [
@@ -71,15 +83,6 @@
  ],
  "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}.",
  "publicacion": "mixta",
- "sueltos_pendientes": [
-  {
-   "titulo": "El cargador",
-   "archivo": "videos/suelto_cargador.mp4"
-  },
-  {
-   "titulo": "La vela celosa",
-   "archivo": "videos/suelto_vela_celosa.mp4"
-  }
- ],
+ "sueltos_pendientes": [],
  "votos": {}
 }

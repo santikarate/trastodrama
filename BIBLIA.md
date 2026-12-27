@@ -32,5 +32,5 @@ Personajes: **Tomás** `tomato`, tomate nervioso con pajarita verde. **El Jefe B
 
 ## 5. Vídeos sueltos (sin continuidad con las series)
 - El yogur (28-12-2026): caduca hoy, sus compañeros de nevera se despiden y el huevo quiere su sitio. Una mano lo salva... para comérselo. "Mañana hay tortilla." "¿Qué es una tortilla?"
-- El cargador (hecho, sin publicar): el móvil al 1 % le era infiel con la batería de los viajes y el cable del coche. El cargador, con su hermana, la tablet.
-- La vela celosa (hecho, sin publicar): la bombilla le quita la mesilla y la vela provoca un apagón. "¿Eso es un fusible?" "Es un pendiente."
+- El cargador (programado, 4-1-2027 10:00): el móvil al 1 % le era infiel con la batería de los viajes y el cable del coche. El cargador, con su hermana, la tablet.
+- La vela celosa (programado, 11-1-2027 10:00): la bombilla le quita la mesilla y la vela provoca un apagón. "¿Eso es un fusible?" "Es un pendiente."

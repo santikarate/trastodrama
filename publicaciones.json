@@ -103,5 +103,43 @@
     "raromundi"
    ]
   }
+ },
+ {
+  "id": "suelto_cargador",
+  "canal": "trastodrama",
+  "fecha": "2027-01-04T10:00",
+  "youtube": {
+   "archivo": "videos/suelto_cargador.mp4",
+   "titulo": "Al móvil le queda un 1 %... y un secreto 🔋💔",
+   "descripcion": "El cargador llega corriendo a salvarlo. Y resulta que no era el único.\n\n¿Tú hasta cuánto dejas bajar el móvil? 👇\n\nSíguenos para saber más.\n\n#Trastodrama #animacion #humor #movil #shorts",
+   "etiquetas": [
+    "movil",
+    "cargador",
+    "bateria",
+    "animacion",
+    "humor",
+    "trastodrama",
+    "cortos animados"
+   ]
+  }
+ },
+ {
+  "id": "suelto_vela_celosa",
+  "canal": "trastodrama",
+  "fecha": "2027-01-11T10:00",
+  "youtube": {
+   "archivo": "videos/suelto_vela_celosa.mp4",
+   "titulo": "La vela que no soportaba a la bombilla 🕯️💡",
+   "descripcion": "Le han quitado su sitio en la mesilla. Y justo esa noche... se va la luz.\n\n¿Tú eres celoso o lo disimulas? 👇\n\nSíguenos para saber más.\n\n#Trastodrama #animacion #humor #celos #shorts",
+   "etiquetas": [
+    "vela",
+    "bombilla",
+    "celos",
+    "animacion",
+    "humor",
+    "trastodrama",
+    "cortos animados"
+   ]
+  }
  }
 ]
