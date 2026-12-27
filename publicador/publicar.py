@@ -339,7 +339,7 @@ def main():
         c = p["_canal"]
         if not pendiente(p, "youtube") or c in llenos:
             continue
-        if subidas_hoy(hecho, c) >= YT_AL_DIA:
+        if subidas_hoy(hecho, c) >= YT_AL_DIA and not p.get("sin_limite"):  # excepcion pedida por el dueno para un video
             llenos.add(c)
             print(f"{c}: ya van {YT_AL_DIA} subidas a YouTube en 24 h; el resto, en la siguiente vuelta")
             continue

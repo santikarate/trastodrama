@@ -253,6 +253,7 @@
  },
  {
   "id": "suelto_despertador",
+  "sin_limite": true,
   "canal": "trastodrama",
   "fecha": "2026-12-27T19:05",
   "youtube": {
