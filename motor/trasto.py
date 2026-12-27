@@ -84,6 +84,7 @@ def personaje(fr,ac,t,en,m,ojo,x,y,sc,bri=1):
         if 0<u<.5: dy-=130*sc*math.sin(math.pi*u/.5)
     if ac.get('suelo'): fr=sombra(fr,x,ac['suelo'],P.get('ancho',.75)*PX*sc,34*sc/.4)
     sq=(1+.007*math.sin(t*2.6+f))*(1+.022*en); cy=y+dy
+    if P.get('llama'): sq=1+.05*math.sin(t*11)+.03*math.sin(t*23.7); lean+=3*math.sin(t*5.3)+1.5*math.sin(t*13)
     ac['_tr']=(x,cy,lean,sc)
     fr=cuerpo(fr,cabeza(p,m,ojo),x,cy,sc,yaw,-en*11,lean,sq,bri)
     if P.get('brazos'):
@@ -198,6 +199,15 @@ class Episodio:
     def energia(s,f,p): return sum(s.habla(f+i,p)[1]*w for i,w in((-3,.1),(-2,.2),(-1,.25),(0,.25),(1,.2)))
     def mesa(s,fr,e):
         y=e['encimera']; c=np.array(e.get('color_encimera',[70,62,120]),float); g=np.clip((GY[y:]-y)/(H-y),0,1); n=.94+.06*np.sin(GX[y:]*.006+3*np.sin(GY[y:]*.05)); fr[y:]=np.minimum(255,c*((1.25-.75*g)*n)[:,:,None]).astype('u1'); cv2.rectangle(fr,(0,y),(W,y+16),tuple(int(v) for v in np.minimum(255,c*1.9)),-1); return fr
+    def luces(s,fr,e,u,t,z):
+        """ambiente: luz general (1 = normal). brillo: [[x,y,radio,fuerza,desde,hasta],...] luz calida que tiembla"""
+        q=8; a=e.get('ambiente',1); g=np.full((H//q,W//q,3),(a*1.15,a,a*.92),'f4')
+        for b in e.get('brillo',[]):
+            d,h=(b[4:]+[-1,1e9][len(b)-4:])[:2]
+            if not d<=u<h: continue
+            k=b[3]*min(1,(u-d)/.35 if d>0 else 1)*(1+.05*math.sin(t*11)+.03*math.sin(t*23.7)); x,y=540+(b[0]-540)*z,960+(b[1]-960)*z
+            g+=(k*np.exp(-((GX[::q,::q]-x)**2+(GY[::q,::q]-y)**2)/(b[2]*z)**2))[:,:,None]*np.float32([.50,.82,1.12])
+        g=cv2.resize(np.clip(g*128,0,255).astype('u1'),(W,H),interpolation=cv2.INTER_LINEAR); return cv2.multiply(fr,g,scale=1/128)
     def escena(s,e,f,t):
         u=t-e['_a']; d=e['_b']-e['_a']; F=e.get('fondo','altar'); tint=tuple(e['tinte']) if e.get('tinte') else None; cam=e.get('camara','acerca'); k=ease(u/d)
         z=1+(.07*k if cam=='acerca' else .07*(1-k) if cam=='aleja' else 0); sh=(0,0)
@@ -209,6 +219,7 @@ class Episodio:
             if u<ac.get('entra',-1) or u>=ac.get('hasta',1e9): continue
             m,_=s.habla(f,ac['id']); en=s.energia(f,ac['id']); b=(t+ac['_f']*1.7)%3.4; ojo='blink' if b<.13 and t>1.2 else None
             if not ojo and ac.get('ojos')=='lado' and (u%2.2)>.9: ojo='gL'
+            if ac.get('ojos')=='cerrados': ojo='blink'
             if ac.get('boca') and m=='X': m=ac['boca']
             if ac.get('bocas') and m=='X': m=([k[1] for k in ac['bocas'] if k[0]<=u] or ['X'])[-1]   # [[segundo,boca],...]
             ac['_z']=z
@@ -231,23 +242,32 @@ class Episodio:
                 if 0<q<.5: yy_=y0+900*q*q*2.2+120*q
                 else: continue
                 if yy_<y1: cv2.circle(fr,(int(540+(sx+((i*37)%41-20)*(1+q)-540)*z),int(960+(yy_-960)*z)),4+(i%3),(255,255,255),-1,cv2.LINE_AA)
+        if e.get('ambiente') is not None or e.get('brillo'): fr=s.luces(fr,e,u,t,z)
         fr=acabado(fr,1.16 if cam=='golpe' else 1.1)
-        if e.get('apagon') is not None and u>e['apagon']: k=.22+.08*(u-e['apagon']); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
+        if e.get('apagon') is not None and u>e['apagon']: k=min(.36,.22+.08*(u-e['apagon'])); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
         if e.get('rotulo'): a=min(1,u/.25,max(0,(e.get('rotulo_dura',2.4)-u)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),(255,255,255),11),W/2,e.get('rotulo_y',330),.8+.2*eout(u/.3),a) if a>0 else fr
-        if e.get('titulo') and s.E.get('gancho') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=1+.06*math.sin(math.pi*min(1,u/.35)); fr=over(fr,rotulo(s.E['gancho'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['serie']+', '+s.E['titulo'].split(':')[0].lower(),46,(255,255,255),8,800),W/2,368,1,a)
+        if e.get('titulo') and s.E.get('gancho') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=1+.06*math.sin(math.pi*min(1,u/.35)); fr=over(fr,rotulo(s.E['gancho'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E.get('bajo_gancho') or s.E['serie']+', '+s.E['titulo'].split(':')[0].lower(),46,(255,255,255),8,800),W/2,368,1,a)
         elif e.get('titulo') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=.75+.25*eout(u/.3); fr=over(fr,rotulo(s.E['serie'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['titulo'],54,(255,255,255),9,800),W/2,372,r,a)
         if e.get('flash'): a=max(0,1-u*4.5); fr=cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr
         if e.get('funde'): a=min(1,max(0,(u-d+.35)/.35)); fr=cv2.convertScaleAbs(fr,alpha=1-a) if a else fr
         return fr
     def cartela(s,f,t):
         C=s.E['cartela']; u=t-s.fin; out=[]
+        if C.get('sobre'):   # final sobre la ultima escena, sin cartela partida
+            fr=s.escena(s.E['escenas'][-1],f,t); k=lambda a:eout((u-a)/.3)
+            for a,x,sz,y in((.3,C.get('texto','FIN'),130,125),(.9,C.get('pregunta'),62,240)):
+                for j,z_ in enumerate((x or '').split('\n')):
+                    if z_ and u>a: fr=over(fr,rotulo(z_,sz,(255,214,60) if sz>100 else (255,255,255),11),W/2,y+j*78,.8+.2*k(a),min(1,(u-a)/.25))
+            if u>1.6: fr=over(fr,etiqueta(C.get('seguir','Síguenos para saber más'),(225,20,70)),W/2,1500,(.7+.3*k(1.6))*(1+.02*math.sin(u*6)))
+            return fr
         for k,ac in enumerate(C['actores']):
             ac.setdefault('_f',k*2.); ac.setdefault('_g',0); ac.setdefault('_k',[(0,ac.get('pose','reposo'))]); b=(t+k*1.7)%3.4
             tn=tuple(ac['tinte']) if ac.get('tinte') else None; q=fondo(ac.get('fondo','altar'),ac.get('bx',.5),.44,1.5,16,tn); q=personaje(q,ac,t,0,ac.get('boca','X'),'blink' if b<.13 else None,ac.get('x',540),(660,1600)[k],ac.get('escala',.84)*(1+.02*u)); out.append(acabado(q))
         fr=out[0]
         if len(out)>1:
             y=lambda x:960+(x-540)*.12; M=np.zeros((H,W),'u1'); cv2.fillPoly(M,[np.array([[0,int(y(0))],[W,int(y(W))],[W,H],[0,H]])],255); fr=cv2.copyTo(out[1],M,fr); cv2.line(fr,(0,int(y(0))),(W,int(y(W))),(255,255,255),14,cv2.LINE_AA)
-        r=min(1,.01+eout((u-.7)/.25)); cs=((214,120,10),(150,10,45)); et=C['etiquetas']; a,b=etiqueta(et[0],cs[0]),etiqueta(et[1],cs[1]); fr=over(fr,a,a.shape[1]/2+30,215,r); fr=over(fr,b,W-b.shape[1]/2-30,1800,r)
+        r=min(1,.01+eout((u-.7)/.25)); cs=((214,120,10),(150,10,45)); et=C.get('etiquetas')
+        if et: a,b=etiqueta(et[0],cs[0]),etiqueta(et[1],cs[1]); fr=over(fr,a,a.shape[1]/2+30,215,r); fr=over(fr,b,W-b.shape[1]/2-30,1800,r)
         if C.get('pregunta'): fr=over(fr,rotulo(C['pregunta'],66,(255,255,255),11),W/2,1095,r)
         if u>1.4: fr=over(fr,rotulo(C.get('texto','CONTINUARÁ...'),108),W/2,985,.7+.3*eout((u-1.4)/.25))
         sg=C.get('seguir','Síguenos para saber más')

@@ -242,5 +242,220 @@
    "sid": 9
   },
   "vaiven": 0
+ },
+ "vela2": {
+  "voz": {
+   "sid": 4,
+   "tono": 1.04,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "vaiven": 0.6,
+  "ancho": 1.0
+ },
+ "nina": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.17,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.44,
+   -0.86
+  ],
+  "piel": "nina"
+ },
+ "nina_f": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.17,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.44,
+   -0.86
+  ],
+  "piel": "nina"
+ },
+ "bombilla": {
+  "voz": {
+   "sid": 3,
+   "tono": 0.96,
+   "vel": 1.05,
+   "fx": "tremolo=f=30:d=.18"
+  },
+  "ancho": 0.5
+ },
+ "llama": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "llama": 1
+ },
+ "manta": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0
+ },
+ "mesilla": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0
+ },
+ "yogurt": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.1,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.9,
+   -0.45
+  ],
+  "piel": "yogurt"
+ },
+ "yogurt_f": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.1,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.9,
+   -0.45
+  ],
+  "piel": "yogurt"
+ },
+ "leche": {
+  "voz": {
+   "sid": 0,
+   "tono": 0.95,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.6
+  ]
+ },
+ "huevo": {
+  "voz": {
+   "sid": 6,
+   "tono": 1.25,
+   "vel": 1.05,
+   "fx": ""
+  },
+  "brazos": [
+   0.88,
+   -0.5
+  ]
+ },
+ "mano": {
+  "vaiven": 0,
+  "voz": {
+   "sid": 7,
+   "tono": 0.94,
+   "vel": 0.95,
+   "fx": ""
+  }
+ },
+ "fusible": {
+  "vaiven": 0,
+  "voz": {
+   "sid": 9
+  }
+ },
+ "phone": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.0,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.9,
+   -0.55
+  ],
+  "ancho": 0.9
+ },
+ "cargador": {
+  "voz": {
+   "sid": 5,
+   "tono": 0.96,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.4
+  ],
+  "ancho": 0.9
+ },
+ "bateria": {
+  "voz": {
+   "sid": 3,
+   "tono": 1.0,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.86,
+   -0.6
+  ],
+  "ancho": 0.8
+ },
+ "tablet": {
+  "voz": {
+   "sid": 4,
+   "tono": 1.02,
+   "vel": 1,
+   "fx": ""
+  },
+  "brazos": [
+   1.28,
+   -0.6
+  ],
+  "ancho": 1.2
+ },
+ "vela2c": {
+  "voz": {
+   "sid": 4,
+   "tono": 1.04,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "vaiven": 0.6,
+  "ancho": 1.0
+ },
+ "vela2p": {
+  "voz": {
+   "sid": 4,
+   "tono": 1.04,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "vaiven": 0.6,
+  "ancho": 1.0
+ },
+ "cargador_f": {
+  "voz": {
+   "sid": 5,
+   "tono": 0.96,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.4
+  ],
+  "ancho": 0.9,
+  "piel": "cargador"
  }
 }

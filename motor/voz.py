@@ -31,7 +31,7 @@ def linea(texto,sid,salida,vel=1.0,tono=1.0,fx='',maxs=None,tomas=4):
         h=oye(x,a.sample_rate); q=difflib.SequenceMatcher(None,norm(h),norm(texto)).ratio()
         if not mejor or q>mejor[0]: mejor=(q,h,x,a.sample_rate)
         if q>.985 or k>=tomas-1: break
-    q,h,x,sr=mejor; t='/tmp/_l.wav'
+    q,h,x,sr=mejor; t=salida+'.tmp.wav'
     with wave.open(t,'wb') as w: w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(x/abs(x).max()*.9,-1,1)*32767).astype('<i2').tobytes())
     f=([f'rubberband=pitch={tono}:formant=shifted'] if tono!=1 else [])+['highpass=70','equalizer=f=3200:t=q:w=1.2:g=2','acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120']+([fx] if fx else [])+['aresample=48000']
     subprocess.run(['ffmpeg','-y','-v','error','-i',t,'-af',','.join(f),'-ac','1',salida],check=True)

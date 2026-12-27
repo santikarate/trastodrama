@@ -1,0 +1,450 @@
+{
+ "serie": "La vela",
+ "titulo": "La vela",
+ "gancho": "¿Quién es esa?",
+ "bajo_gancho": "Celos en la mesilla",
+ "escenas": [
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "ambiente": 0.85,
+   "brillo": [
+    [
+     300,
+     700,
+     500,
+     0.35
+    ],
+    [
+     800,
+     930,
+     420,
+     0.25
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "vela2c",
+     "texto": "¿Qué hace esa en mi mesilla?"
+    },
+    {
+     "quien": "bombilla",
+     "texto": "Ahora es mi mesilla."
+    }
+   ],
+   "actores": [
+    {
+     "id": "mesilla",
+     "x": 540,
+     "y": 1810,
+     "escala": 1.15
+    },
+    {
+     "id": "vela2c",
+     "x": 300,
+     "y": 990,
+     "escala": 0.62,
+     "mira": "der"
+    },
+    {
+     "id": "llama",
+     "x": 300,
+     "y": 990,
+     "escala": 0.62,
+     "pegado": [
+      "vela2c",
+      22,
+      -833
+     ]
+    },
+    {
+     "id": "bombilla",
+     "x": 800,
+     "y": 1010,
+     "escala": 0.6
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "comica",
+   "antes": 0.2,
+   "despues": 0.25,
+   "ambiente": 0.9,
+   "lineas": [
+    {
+     "quien": "nina",
+     "texto": "No eres tú, Vela. Es que... goteas."
+    }
+   ],
+   "actores": [
+    {
+     "id": "nina",
+     "x": 540,
+     "y": 900,
+     "escala": 0.86,
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.2,
+       "abre"
+      ],
+      [
+       1.6,
+       "nervios"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "triste",
+   "camara": "golpe",
+   "sacude": 10,
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ],
+    [
+     "plof",
+     0.3
+    ]
+   ],
+   "antes": 0.35,
+   "despues": 0.45,
+   "ambiente": 0.8,
+   "brillo": [
+    [
+     560,
+     560,
+     640,
+     0.5
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "vela2c",
+     "texto": "¡Me estaba derritiendo por ti!"
+    }
+   ],
+   "actores": [
+    {
+     "id": "vela2c",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95
+    },
+    {
+     "id": "llama",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95,
+     "pegado": [
+      "vela2c",
+      22,
+      -833
+     ]
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "misterio",
+   "efectos": [
+    [
+     "boton",
+     2.0
+    ],
+    [
+     "apagon",
+     2.05
+    ]
+   ],
+   "apagon": 2.05,
+   "min": 2.9,
+   "rotulo": "Esa noche...",
+   "rotulo_y": 300,
+   "rotulo_dura": 1.9,
+   "antes": 0.35,
+   "despues": 0.8,
+   "ambiente": 0.7,
+   "brillo": [
+    [
+     560,
+     560,
+     640,
+     0.5
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "vela2p",
+     "texto": "Buenas noches, bombilla.",
+     "vel": 0.9
+    }
+   ],
+   "actores": [
+    {
+     "id": "vela2p",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95
+    },
+    {
+     "id": "llama",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95,
+     "pegado": [
+      "vela2p",
+      22,
+      -833
+     ]
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "misterio",
+   "antes": 0.3,
+   "despues": 0.2,
+   "ambiente": 0.36,
+   "lineas": [
+    {
+     "quien": "nina",
+     "texto": "¡Se ha ido la luz! Vela... ¿Estás despierta?"
+    }
+   ],
+   "actores": [
+    {
+     "id": "nina",
+     "x": 700,
+     "y": 880,
+     "escala": 0.74,
+     "pose": "susto",
+     "mira": "izq",
+     "tiembla": 2
+    },
+    {
+     "id": "manta",
+     "x": 780,
+     "y": 1285,
+     "escala": 1.0
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     0.05
+    ]
+   ],
+   "antes": 0.4,
+   "despues": 0.3,
+   "ambiente": 0.45,
+   "brillo": [
+    [
+     560,
+     560,
+     760,
+     0.85,
+     0.05
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "vela2p",
+     "texto": "Vaya, vaya. Ahora sí me necesitas.",
+     "vel": 0.95
+    }
+   ],
+   "actores": [
+    {
+     "id": "vela2p",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95
+    },
+    {
+     "id": "llama",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95,
+     "pegado": [
+      "vela2p",
+      22,
+      -833
+     ]
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "misterio",
+   "camara": "quieta",
+   "efectos": [
+    [
+     "golpe_alto",
+     0.1
+    ]
+   ],
+   "antes": 0.4,
+   "despues": 0.35,
+   "ambiente": 0.55,
+   "brillo": [
+    [
+     270,
+     650,
+     760,
+     0.85
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "nina",
+     "texto": "Vela... ¿Eso es un fusible?"
+    }
+   ],
+   "actores": [
+    {
+     "id": "mesilla",
+     "x": 250,
+     "y": 1720,
+     "escala": 0.8
+    },
+    {
+     "id": "vela2p",
+     "x": 265,
+     "y": 975,
+     "escala": 0.6,
+     "mira": "der"
+    },
+    {
+     "id": "llama",
+     "x": 265,
+     "y": 975,
+     "escala": 0.6,
+     "pegado": [
+      "vela2p",
+      22,
+      -833
+     ]
+    },
+    {
+     "id": "fusible",
+     "x": 462,
+     "y": 985,
+     "escala": 0.19,
+     "inclina": 0
+    },
+    {
+     "id": "nina",
+     "x": 840,
+     "y": 900,
+     "escala": 0.66,
+     "mira": "izq",
+     "gestos": [
+      [
+       0.3,
+       "tu_i"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "fondo": "bedroom",
+   "bx": 0.5,
+   "blur": 9,
+   "bz": 1.2,
+   "musica": "comica",
+   "antes": 0.55,
+   "despues": 0.5,
+   "ambiente": 0.55,
+   "brillo": [
+    [
+     560,
+     560,
+     760,
+     0.8
+    ]
+   ],
+   "lineas": [
+    {
+     "quien": "vela2p",
+     "texto": "Es un pendiente.",
+     "vel": 0.88
+    }
+   ],
+   "actores": [
+    {
+     "id": "vela2p",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95,
+     "ojos": "lado"
+    },
+    {
+     "id": "llama",
+     "x": 540,
+     "y": 960,
+     "escala": 0.95,
+     "pegado": [
+      "vela2p",
+      22,
+      -833
+     ]
+    },
+    {
+     "id": "fusible",
+     "x": 858,
+     "y": 985,
+     "escala": 0.3,
+     "inclina": 0
+    }
+   ]
+  }
+ ],
+ "cartela": {
+  "sobre": true,
+  "texto": "FIN",
+  "pregunta": "Mándaselo a quien dice\nque no es celoso",
+  "musica": "suave",
+  "dura": 3.6
+ }
+}

@@ -27,5 +27,10 @@ Personajes: **Tomás** `tomato`, tomate nervioso con pajarita verde. **El Jefe B
 
 ## 4. Ideas para más adelante
 - Crimen en la macedonia: detective Naranjo `orange`, decorado `office`. En la batidora solo quedaba un bigote.
-- 2 % de batería: un móvil a punto de apagarse ve algo que no debía. Suspense, 3 capítulos.
-- El táper del fondo: terror cómico en la nevera. Un yogur que caduca mañana y un táper que nadie se atreve a abrir.
+- (Usado en el suelto El cargador; no repetir) 2 % de batería: un móvil a punto de apagarse ve algo que no debía. Suspense, 3 capítulos.
+- (El yogur ya salió en un suelto) El táper del fondo: terror cómico en la nevera. Un yogur que caduca mañana y un táper que nadie se atreve a abrir.
+
+## 5. Vídeos sueltos (sin continuidad con las series)
+- El yogur (28-12-2026): caduca hoy, sus compañeros de nevera se despiden y el huevo quiere su sitio. Una mano lo salva... para comérselo. "Mañana hay tortilla." "¿Qué es una tortilla?"
+- El cargador (hecho, sin publicar): el móvil al 1 % le era infiel con la batería de los viajes y el cable del coche. El cargador, con su hermana, la tablet.
+- La vela celosa (hecho, sin publicar): la bombilla le quita la mesilla y la vela provoca un apagón. "¿Eso es un fusible?" "Es un pendiente."

@@ -5,7 +5,7 @@ def add(b,x,t,g=1):
     i=int(t*SR)
     if i<0 or i>=len(b): return
     x=x[:len(b)-i]; b[i:i+len(x)]+=x*g
-def env(n,a,r): e=np.ones(n);a=int(a*SR);r=int(r*SR); e[:a]=np.linspace(0,1,a); e[-r:]*=np.linspace(1,0,r)**1.5; return e
+def env(n,a,r): e=np.ones(n);a=min(n,int(a*SR));r=min(n,int(r*SR)); e[:a]=np.linspace(0,1,a); e[-r:]*=np.linspace(1,0,r)**1.5; return e
 f=lambda m:440*2**((m-69)/12)
 def lp(x,k): 
     F=np.fft.rfft(x); q=np.fft.rfftfreq(len(x),1/SR); return np.fft.irfft(F/(1+(q/k)**4),len(x))
@@ -71,6 +71,9 @@ def efecto(b,m,k,t,d=1.5):
     elif k=='patada': w=n(.4); [add(b,np.sin(2*np.pi*(75*w-40*w*w))*np.exp(-w*11),t+q,1.) for q in(0,.22)]
     elif k=='barrido': w=n(.5); add(b,ruido(.5,400,7000)*np.sin(np.pi*w/.5)**2,t,.45)
     elif k=='magia': [add(b,caja(z,1.),t+i*.07,.14) for i,z in enumerate((72,76,79,84,88))]
+    elif k=='trueno': w=n(2.4); add(b,lp(rng.standard_normal(len(w)),220)*np.exp(-w*1.6)*(1+.6*np.sin(2*np.pi*3.3*w))*np.minimum(1,w/.03)*3.2,t,.8)
+    elif k=='lluvia': w=n(d); add(b,ruido(d,900,7000)*np.minimum(1,w/.4)*np.minimum(1,(d-w)/.4),t,.16)
+    elif k=='cajon': w=n(.5); add(b,ruido(.5,120,1400)*np.sin(np.pi*w/.5)**.6*(1+.4*np.sin(2*np.pi*31*w)),t,.8)
     elif k=='timbre': [add(b,caja(z,1.2),t+i*.35,.25) for i,z in enumerate((76,72))]
 def mezcla(ep,salida):
     N=int(SR*ep.T); M,FX,V=np.zeros(N),np.zeros(N),np.zeros(N)
@@ -79,7 +82,10 @@ def mezcla(ep,salida):
         for x in e.get('efectos',[]): efecto(FX,M,x[0],e['_a']+x[1],x[2] if len(x)>2 else 1.5)
         for l in e.get('lineas',[]):
             w=wave.open(l['_w']); x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768; add(V,x/np.sqrt((x**2)[abs(x)>.02].mean())*.16,l['_t'])
-    golpe(M,ep.fin,(45,57,60,64,69),1.,1.2); golpe(M,ep.fin+.7,(44,56,60,63,68),1.,1.2); golpe(M,ep.fin+1.4,AC['fin'],2.5,1.4)
+    if ep.E.get('cartela',{}).get('musica')=='suave':
+        for i,z in enumerate((60,64,67,72,76,79,84)): add(M,piano(z,2.6),ep.fin+i*.16,.2)
+        [add(M,strings(z,ep.T-ep.fin,.5,1.2,1500),ep.fin,.06) for z in(48,55,60,64)]
+    else: golpe(M,ep.fin,(45,57,60,64,69),1.,1.2); golpe(M,ep.fin+.7,(44,56,60,63,68),1.,1.2); golpe(M,ep.fin+1.4,AC['fin'],2.5,1.4)
     n=int(1.4*SR); ir=rng.standard_normal((2,n))*np.exp(-np.arange(n)/SR*4.6); ir/=np.sqrt((ir**2).sum(1,keepdims=True)); L=N+n; cv=lambda x,h:np.fft.irfft(np.fft.rfft(x,L)*np.fft.rfft(h,L),L)[:N]
     duck=1/(1+np.clip(lp(abs(V),4)*3,0,1)*2.4); o=np.array([V*1.3+.07*cv(V,ir[c])+(M*.8+.35*cv(M,ir[c]))*duck*.56+FX*.55+.18*cv(FX,ir[c]) for c in(0,1)]).T
     o=np.tanh(o*1.1); o[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))[:,None]
