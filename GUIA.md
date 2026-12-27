@@ -98,4 +98,6 @@ Dónde va el vídeo: `videos/...` está en main. `cola/...` está en la rama `co
 
 Vídeos largos: GitHub no admite ficheros de más de 100 MB. Se parten con `split -b 90M -d -a 2 video.mp4 video.mp4.p` y se suben los trozos (`video.mp4.p00`, `video.mp4.p01`...) a `cola-videos`; en `publicaciones.json` se pone el nombre sin trozo y `"bytes"` con el tamaño exacto, y el publicador los junta. `"miniatura": "miniaturas/x.jpg"` (en main, menos de 2 MB) pone la miniatura; YouTube solo lo permite si el canal está verificado por teléfono (youtube.com/verify), y mientras no lo esté se reintenta en cada vuelta.
 
+Fallo visto el 27-12-2026: Metricool no subió El infiltrado 2 a YouTube ("Quota exceeded... Video Uploads per minute", límite de Metricool, no del vídeo); en TikTok sí salió. Se subió con este publicador (`infiltrado_02`). Después de cada hora de publicación mira el estado de YouTube en `getScheduledPosts`; si pone ERROR y no está en el canal, ponlo en `publicaciones.json` con el mismo título.
+
 Antes de cada vídeo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `caduca` de Instagram queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.
