@@ -182,5 +182,73 @@
     "humor"
    ]
   }
+ },
+ {
+  "id": "amor_maduro_03",
+  "canal": "trastodrama",
+  "fecha": "2026-12-28T18:00",
+  "youtube": {
+   "archivo": "videos/amor_maduro_03.mp4",
+   "titulo": "¡La ecografía tiene bigote! 🍓 Amor Maduro, capítulo 3",
+   "descripcion": "La ecografía de la semilla ha salido... con BIGOTE 🍓👨🏻\n¿De quién es: de la suegra o de otro? 👇\n\nAmor Maduro, capítulo 3: La ecografía. Continuará...\n\n#AmorMaduro #Trastodrama #microserie #animacion #shorts",
+   "etiquetas": [
+    "Amor Maduro",
+    "Trastodrama",
+    "microserie",
+    "animación",
+    "humor"
+   ]
+  }
+ },
+ {
+  "id": "calcetin_02",
+  "canal": "trastodrama",
+  "fecha": "2026-12-29T18:00",
+  "youtube": {
+   "archivo": "videos/calcetin_02.mp4",
+   "titulo": "Aquí acaban tus calcetines perdidos 🧦 El calcetín perdido, capítulo 2",
+   "descripcion": "Ya sabemos dónde van los calcetines que se traga la lavadora 🧦👑\n¿Tú volverías a casa o te quedarías? 👇\n\nEl calcetín perdido, capítulo 2: La contraseña. Continuará...\n\n#ElCalcetinPerdido #Trastodrama #microserie #animacion #shorts",
+   "etiquetas": [
+    "El calcetín perdido",
+    "Trastodrama",
+    "microserie",
+    "animación",
+    "misterio"
+   ]
+  }
+ },
+ {
+  "id": "infiltrado_03",
+  "canal": "trastodrama",
+  "fecha": "2027-01-01T18:00",
+  "youtube": {
+   "archivo": "videos/infiltrado_03.mp4",
+   "titulo": "El secreto del Jefe Brócoli 🥦🍒 El infiltrado, capítulo 3 (FIN)",
+   "descripcion": "Al Jefe Brócoli se le ha caído una guinda de la cabeza 🥦🍒\n¿Y tú, qué escondes? Confiesa 👇\n\nEl infiltrado, capítulo 3: El secreto del jefe. FIN.\n\n#ElInfiltrado #Trastodrama #microserie #animacion #shorts",
+   "etiquetas": [
+    "El infiltrado",
+    "Trastodrama",
+    "microserie",
+    "animación",
+    "humor"
+   ]
+  }
+ },
+ {
+  "id": "calcetin_03",
+  "canal": "trastodrama",
+  "fecha": "2027-01-02T18:00",
+  "youtube": {
+   "archivo": "videos/calcetin_03.mp4",
+   "titulo": "El calcetín que no quiere volver 🧦👑 El calcetín perdido, capítulo 3",
+   "descripcion": "«En casa me pisan. Aquí me aplauden» 🧦👑\nLa puerta se cierra y no se volverá a abrir. ¿Qué hará Rayo? 👇\n\nEl calcetín perdido, capítulo 3: El rey Rayo. Continuará...\n\n#ElCalcetinPerdido #Trastodrama #microserie #animacion #shorts",
+   "etiquetas": [
+    "El calcetín perdido",
+    "Trastodrama",
+    "microserie",
+    "animación",
+    "misterio"
+   ]
+  }
  }
 ]

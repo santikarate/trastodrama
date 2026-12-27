@@ -8,7 +8,7 @@ Todo en **castellano de España**. Estilo visual tipo película de animación 3D
 - **Un vídeo suelto por semana**: empieza y acaba en sí mismo, 20 a 30 s, sin "Continuará". Si no hay ninguno publicado o programado en los 7 días anteriores al día que toca, ese día va un suelto. Primero los de `sueltos_pendientes` de `estado.json`, que ya están renderizados; cuando se acaben, uno nuevo.
 - **Tono de los sueltos: drama absurdo de telenovela con objetos cotidianos.** Una situación que todo el mundo conoce, frases que se contestan y un giro final que haga reír. Nada sentimental, ni ensucrado, ni personajes que explican lo que sienten: el dueño lo rechazó. Ejemplos: `suelto_yogur.json`, `suelto_cargador.json`, `suelto_vela_celosa.json`.
 - Suelto en el JSON: `"bajo_gancho"` (línea pequeña bajo el gancho) y `"cartela": {"sobre": true, "texto": "FIN", "pregunta": "Mándaselo a quien...", "musica": "suave", "dura": 3.6}`. El final va encima de la última escena; `\n` parte la pregunta en dos líneas.
-- **Redes**: Instagram por Buffer, TikTok por Metricool, YouTube por `publicaciones.json`.
+- **Redes, sueltos y capítulos (decisión del dueño, 27-12-2026: Metricool, lo mínimo)**: Instagram por Buffer, YouTube por `publicaciones.json` y en Metricool **solo TikTok**. No pongas nunca `youtube` ni `instagram` en Metricool: saldría dos veces.
 
 ## 1. Preparar
 ```
@@ -67,13 +67,13 @@ python3 trasto.py episodios/X.json ../videos/X.mp4
 ## 4. Subir y programar
 1. `git add -A && git commit && git push` a main. Comprueba que `https://raw.githubusercontent.com/santikarate/trastodrama/main/videos/X.mp4` responde 200.
 2. Metricool, marca (blogId) **9203958**, zona Europe/Madrid. Antes mira `getScheduledPosts`: no dupliques un capítulo ni dejes dos el mismo día.
-3. `createScheduledPost` con autoPublish true, para el día siguiente a las 18:00, en instagram, tiktok y youtube a la vez. Campos como estos:
+3. `createScheduledPost` con autoPublish true, para el día siguiente a las 18:00, solo en tiktok (`providers`: [{"network":"tiktok"}]). Campos como estos:
    - instagramData {type REEL, showReelOnFeed true, isAiGenerated true}
    - tiktokData {privacyOption PUBLIC_TO_EVERYONE, title "Serie, capítulo N", isAigc false}
    - youtubeData {title con gancho + serie y capítulo (menos de 90 caracteres), type short, privacy public, category FILM_ANIMATION, madeForKids false, isAiGeneratedContent false, tags}
    - text: gancho, pregunta para comentar, "Serie, capítulo N: título. Continuará..." y 5 hashtags (#Trastodrama #microserie #animacion #humor + la serie).
    - Etiqueta de IA: en Instagram siempre (las voces son sintéticas y lo pide). En TikTok y YouTube no, por decisión del dueño: son dibujos claramente irreales y no es obligatoria. Si un capítulo tuviera imágenes realistas o imitara a una persona real, márcalo en las tres. Nunca digas que no se ha usado IA.
-4. Límite del plan gratuito de Metricool: 20 publicaciones al mes contando cada red. Son 6 capítulos al mes en 3 redes. No lo superes.
+4. Límite del plan gratuito de Metricool: 20 publicaciones al mes contando cada red. Solo con TikTok son 20 vídeos al mes. No lo superes.
 5. Actualiza `estado.json` y `BIBLIA.md` (qué ha pasado y qué queda abierto) y vuelve a subir.
 
 ## Personajes nuevos
