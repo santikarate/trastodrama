@@ -1,0 +1,9 @@
+{
+ "titulo": "Plantilla: la taza (no publicar)",
+ "voces": {"n": {"sid": 4, "vel": 1.02, "tono": 1}, "t": {"sid": 8, "vel": 1.08, "tono": 1.1}},
+ "planos": [
+  {"n": "gancho", "sitio": "ciudad", "lineas": [{"id": "n1", "espera": 0.15, "texto": "Una taza esperó diez años en el armario. El día que la usaron, dimitió."}], "cola": 0.4, "musica": "tension", "efectos": [["vuelo", 0], ["golpe", "n1+2.6"]]},
+  {"n": "cuarto", "sitio": "habitacion", "suby": 1640, "lineas": [{"id": "t1", "espera": 0.3, "texto": "¡Quema!"}], "cola": 0.6, "musica": ["comica", 0, null]},
+  {"n": "mesa", "sitio": "propio", "lineas": [{"id": "n2", "espera": 0.2, "texto": "Y volvió al armario."}], "cola": 1.6, "musica": "comica", "efectos": [["ding", "n2+0.9"]]}
+ ]
+}

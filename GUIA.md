@@ -5,10 +5,25 @@ Todo en **castellano de España**. Estilo visual tipo película de animación 3D
 ## Estrategia desde el 27-12-2026 (manda sobre lo demás)
 - **Microseries**, la base del canal: de 3 a 6 capítulos y con final de verdad. Cada capítulo se entiende aunque sea el primero que ves: una frase al principio sitúa quién es quién y qué pasa. Dentro pasa una cosa completa, con su giro, y el final deja abierta la pregunta grande.
 - **Final con voto**: salvo en el último capítulo, `cartela.pregunta` plantea dos opciones claras y las dos `etiquetas` son "A: ..." y "B: ...". El texto de la publicación pide comentar A o B. El capítulo siguiente sigue lo que diga `votos` en `estado.json` (lo escribe el dueño o quien él pida). Si no hay voto apuntado, elige la mejor opción para la historia y **no digas que la ha elegido el público**.
-- **Un vídeo suelto por semana**: empieza y acaba en sí mismo, 20 a 30 s, sin "Continuará". Si no hay ninguno publicado o programado en los 7 días anteriores al día que toca, ese día va un suelto. Primero los de `sueltos_pendientes` de `estado.json`, que ya están renderizados; cuando se acaben, uno nuevo.
+- **Un vídeo suelto por semana**: empieza y acaba en sí mismo, 45 a 60 s en 3D (los tres ya hechos duran menos), sin "Continuará". Si no hay ninguno publicado o programado en los 7 días anteriores al día que toca, ese día va un suelto. Primero los de `sueltos_pendientes` de `estado.json`, que ya están renderizados; cuando se acaben, uno nuevo.
 - **Tono de los sueltos: drama absurdo de telenovela con objetos cotidianos.** Una situación que todo el mundo conoce, frases que se contestan y un giro final que haga reír. Nada sentimental, ni ensucrado, ni personajes que explican lo que sienten: el dueño lo rechazó. Ejemplos: `suelto_yogur.json`, `suelto_cargador.json`, `suelto_vela_celosa.json`.
 - Suelto en el JSON: `"bajo_gancho"` (línea pequeña bajo el gancho) y `"cartela": {"sobre": true, "texto": "FIN", "pregunta": "Mándaselo a quien...", "musica": "suave", "dura": 3.6}`. El final va encima de la última escena; `\n` parte la pregunta en dos líneas.
 - **Redes, sueltos y capítulos (decisión del dueño, 27-12-2026: Metricool, lo mínimo)**: Instagram por Buffer, YouTube por `publicaciones.json` y en Metricool **solo TikTok**. No pongas nunca `youtube` ni `instagram` en Metricool: saldría dos veces.
+
+## El gancho (encargo del dueño, 27-12-2026: todos los vídeos nuevos, como *El despertador*)
+**La primera frase cuenta la historia entera y lleva dentro una contradicción.** La dice una voz narradora en los primeros 4 a 6 segundos, no es una pregunta y deja claro qué pasa; la gente se queda por saber por qué.
+- Modelo: «Un despertador salvó a su dueño trescientas veces. A la siguiente, lo tiró por la ventana.»
+- Más ejemplos: «Un calcetín encontró a su hermano perdido. Y su hermano no quiso volver.» «Una taza esperó diez años en el armario. El día que la usaron, dimitió.»
+- No valen: preguntas («¿Por qué no vuelve?»), promesas («No te vas a creer esto»), presentaciones («Hoy os cuento...») ni frases que solo describen («Había una vez un calcetín»).
+- Prueba: tápale el resto a alguien. Con esa frase sola tiene que saber quién, qué pasó y qué es lo raro. Si no, reescríbela. Escribe cinco y quédate con la mejor.
+- **En el segundo 0 la acción ya ha empezado** (algo vuela, cae, grita o se rompe) y es lo que cuenta la frase. Nada de saludos ni rótulos antes.
+- **No estropea el final**: cuenta el choque, no el giro. En una microserie resume lo que pasa en este capítulo y no revela lo que se guarda para el último.
+
+Después del gancho: 1) cómo empezó, con frases cortas y escalada (lunes, martes, miércoles); 2) hacia la mitad o poco después, una frase que lo lleva a la vida del que mira («Echamos al que nos avisa y nos quedamos con el que nos da la razón»), dicha con humor, sin sermón; 3) giro final; 4) en los sueltos, la última imagen enlaza con la primera para que el vídeo se repita sin que se note.
+Imagen: algo se mueve siempre, planos generales para situar y primeros planos solo para reaccionar, subtítulos de 1 a 3 palabras. Narrador para contar y personajes para el chiste: que hablen los dos.
+Las series ya empezadas conservan personajes, diseño y motor; lo que cambia es cómo arrancan. Lo ya programado no se rehace.
+
+**Qué motor:** los **sueltos nuevos** van con el motor 3D (`motor3d/GUIA3D.md`), de 45 a 60 s. Las **microseries** en marcha siguen con `motor/trasto.py`. Una serie nueva puede hacerse en 3D si sus personajes son objetos sencillos; una vez elegido, no se cambia a mitad. Si el 3D no sale bien tras dos intentos, haz ese suelto con `trasto.py` (25 a 48 s) y el mismo tipo de gancho.
 
 ## 1. Preparar
 ```
@@ -33,7 +48,7 @@ Copia la estructura de `motor/episodios/amor_maduro_02.json`. Claves:
 - Primer plano: escala .86, y 1040 a 1090. Dos personajes: escala .65, x 262 y 812. General: escala .55 con `encimera` 1530.
 
 Reglas de guion:
-- 30 a 40 segundos. Gancho en la primera frase, un chiste o giro cada 5 segundos y final a medias (salvo el último capítulo de una serie, que cierra de verdad: `cartela.texto` = "FIN").
+- 30 a 45 segundos. Gancho en la primera frase (apartado "El gancho"), un chiste o giro cada 5 segundos y final a medias (salvo el último capítulo de una serie, que cierra de verdad: `cartela.texto` = "FIN").
 - Frases cortas, menos de 12 palabras. Humor blanco y absurdo; nada de violencia explícita, sexo, insultos, política, religión, marcas ni personas reales. Personajes propios, nunca de otras películas o series.
 - Continúa exactamente donde acabó el anterior y respeta lo que ya se sabe.
 - **Misma historia, mismos personajes y mismo diseño, siempre.**
@@ -48,7 +63,7 @@ Nadie va a revisar el vídeo antes de que salga, así que tiene que entenderse s
 6. Prueba final: cuenta el capítulo en tres frases a alguien que no lo ha visto. Si no se entiende, reescribe.
 Ejemplo a seguir: `amor_maduro_02.json` (empujón, vuelo, tapa, botón, apagón).
 
-**Inicio (los 2 primeros segundos deciden si la gente se queda):** pon en el JSON `"gancho": "¿Pregunta corta?"` (sale en grande en vez del nombre de la serie), `"antes": 0.1` en la primera escena y un gesto desde 0.15. Mira la foto del segundo 0: ojos abiertos y texto ya visible. Ejemplo: `infiltrado_01.json`.
+**Inicio (los 2 primeros segundos deciden si la gente se queda):** la primera línea de la primera escena es la frase del gancho y la dice la voz en off: `"quien": "narradora"` (o `"narradora2"` si sale La Lavadora, que comparte voz con la primera). Esa voz no necesita actor en la escena. Pon también `"gancho"` con 2 a 4 palabras de esa misma frase, sin interrogantes (por ejemplo `"NO QUISO VOLVER"`), `"antes": 0.1` y un gesto desde 0.15; si la frase dura más de 4 s, cambia de escena a mitad o mueve a los personajes. La misma frase sirve para situar a quien no ha visto los capítulos anteriores. Mira la foto del segundo 0: ojos abiertos, texto visible y algo pasando.
 
 **Final:** la cartela añade sola la frase «Síguenos para saber más» (por decisión del dueño). No la quites; solo se cambia con `"seguir"` dentro de `cartela`. Déjale sitio: escala de los personajes 0.6-0.76, sin tapar ojos.
 
@@ -82,7 +97,7 @@ Solo cuando empiece una serie nueva y no haya dibujos en `motor/assets`. Se mode
 ## Publicación propia (YouTube e Instagram por API, varios canales)
 En Trastodrama solo se usa si `estado.json` tiene `"publicacion": "mixta"`; si no lo tiene, todo sigue por Metricool como arriba. En Raromundi se usa siempre para los vídeos nuevos, cuando sus claves estén puestas.
 - **TikTok** no pasa por aquí. En Trastodrama, Metricool (una sola red por capítulo, máximo 20 publicaciones al mes). En Raromundi, lo que decida el dueño.
-- **YouTube**: se sube en cuanto entra en la cola y YouTube lo publica a su hora (máximo 5 subidas por canal cada 24 h).
+- **YouTube**: se sube en cuanto entra en la cola y YouTube lo publica a su hora (máximo 5 subidas por canal cada 24 h; visto el 27-12-2026: si ya van 5, el vídeo no sale a su hora y se queda en cola, así que cuenta antes las de `publicado.json`).
 - **Instagram**: su API no programa; la acción de GitHub `publicar.yml` que arranque dentro de las 5 horas anteriores se queda esperando y publica a la hora. GitHub se salta o retrasa horas muchas vueltas (visto el 24-12-2026), así que aún puede salir tarde. Si cambias o quitas un vídeo mientras espera, lo detecta y no lo publica.
 - No programes el mismo vídeo también en Metricool, YouTube Studio o Meta Business Suite: saldría dos veces.
 

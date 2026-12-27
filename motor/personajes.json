@@ -457,5 +457,21 @@
   ],
   "ancho": 0.9,
   "piel": "cargador"
+ },
+ "narradora": {
+  "voz": {
+   "sid": 4,
+   "tono": 1,
+   "vel": 1.02,
+   "fx": ""
+  }
+ },
+ "narradora2": {
+  "voz": {
+   "sid": 0,
+   "tono": 1,
+   "vel": 1.0,
+   "fx": ""
+  }
  }
 }

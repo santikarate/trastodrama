@@ -34,3 +34,6 @@ Personajes: **Tomás** `tomato`, tomate nervioso con pajarita verde. **El Jefe B
 - El yogur (28-12-2026): caduca hoy, sus compañeros de nevera se despiden y el huevo quiere su sitio. Una mano lo salva... para comérselo. "Mañana hay tortilla." "¿Qué es una tortilla?"
 - El cargador (programado, 4-1-2027 10:00): el móvil al 1 % le era infiel con la batería de los viajes y el cable del coche. El cargador, con su hermana, la tablet.
 - La vela celosa (programado, 11-1-2027 10:00): la bombilla le quita la mesilla y la vela provoca un apagón. "¿Eso es un fusible?" "Es un pendiente."
+
+## Suelto: El despertador (publicado el 27-12-2026)
+Un despertador salva a Paco trescientas veces y Paco lo tira por la ventana. Lo cambia por un móvil que siempre le dice «Cinco minutitos más, guapo». Llega tarde lunes, martes y miércoles, y el jueves lo despiden. El móvil le anuncia el alquiler, sale también por la ventana y cae en el mismo seto, donde el despertador le devuelve la frase. Cerrado: no continúa. Es el modelo de gancho y de estilo 3D (`motor3d/episodios/despertador`).
