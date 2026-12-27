@@ -179,15 +179,15 @@ def yt_publicar(p, canal, cuando):
         print("  aviso: YouTube no ha aceptado la fecha; se queda en privado")
     if not programado and s.get("privacyStatus") != "public":
         print("  aviso: YouTube no lo ha dejado en publico")
-    if y.get("miniatura"):
-        try:   # necesita el canal verificado por telefono; si no, el video se queda con la automatica
-            with open(RAIZ / y["miniatura"], "rb") as fh:
-                pedir("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": d["id"]},
-                      headers={**cab, "Content-Type": "image/jpeg"}, data=fh, timeout=120)
-            print("  miniatura puesta")
-        except (Fallo, OSError) as e:
-            print(f"  aviso: sin miniatura propia ({e})")
     return d["id"]
+
+
+def yt_miniatura(p, canal, video):
+    """YouTube solo la acepta si el canal esta verificado por telefono (youtube.com/verify). Si no, se reintenta en cada vuelta."""
+    cab, _ = yt_entrar(canal)
+    with open(RAIZ / p["youtube"]["miniatura"], "rb") as fh:
+        pedir("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": video},
+              headers={**cab, "Content-Type": "image/jpeg"}, data=fh, timeout=120)
 
 
 # ---------- Instagram ----------
@@ -351,6 +351,19 @@ def main():
         except Fallo as e:
             ok = False
             print(f"{p['id']}: fallo en youtube: {e}")
+
+    # Miniaturas propias: aparte, para que un fallo aqui no estropee una subida
+    for p in cola:
+        reg = hecho["videos"].get(p["id"], {})
+        if p.get("youtube", {}).get("miniatura") and reg.get("youtube") and not reg.get("miniatura") \
+                and ahora() - p["_cuando"] < timedelta(days=7):
+            try:
+                yt_miniatura(p, p["_canal"], reg["youtube"])
+                reg["miniatura"] = True
+                guardar(hecho)
+                print(f"{p['id']}: miniatura puesta")
+            except (Fallo, OSError) as e:
+                print(f"{p['id']}: miniatura pendiente ({e})")
 
     # 2) Instagram: lo que toca ahora o en las proximas horas (contadas desde que empezo esta vuelta)
     for p in cola:
