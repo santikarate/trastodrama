@@ -96,4 +96,6 @@ Si las dos redes usan el mismo vídeo, basta un `"archivo"` común fuera de ella
 
 Dónde va el vídeo: `videos/...` está en main. `cola/...` está en la rama `cola-videos`, que se rehace entera cada vez (un solo commit, sin historial) para que el repositorio no crezca. Al rehacerla deja dentro todos los vídeos que aún no hayan salido. Sube primero los vídeos y después `publicaciones.json`: ese cambio es el que pone en marcha la publicación.
 
+Vídeos largos: GitHub no admite ficheros de más de 100 MB. Se parten con `split -b 90M -d -a 2 video.mp4 video.mp4.p` y se suben los trozos (`video.mp4.p00`, `video.mp4.p01`...) a `cola-videos`; en `publicaciones.json` se pone el nombre sin trozo y `"bytes"` con el tamaño exacto, y el publicador los junta. `"miniatura": "cola/x.jpg"` pone la miniatura (menos de 2 MB); si el canal no está verificado por teléfono, avisa y el vídeo sale con la automática.
+
 Antes de cada vídeo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `caduca` de Instagram queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.

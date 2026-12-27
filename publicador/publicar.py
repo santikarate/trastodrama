@@ -10,7 +10,7 @@
 
 Las claves llegan por variables de entorno (secrets de GitHub). Nunca van al repositorio.
 """
-import json, os, subprocess, sys, time
+import json, os, shutil, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -78,6 +78,22 @@ def archivo(p, red):
     return p[red].get("archivo") or p["archivo"]
 
 
+def entero(ruta):
+    """Un video de mas de 100 MB no cabe en GitHub de una pieza: va en trozos (video.mp4.p00, .p01...) y aqui se juntan."""
+    f = RAIZ / ruta
+    trozos = sorted(f.parent.glob(f.name + ".p[0-9][0-9]"))
+    if not f.exists() and trozos:
+        if [t.name[-2:] for t in trozos] != [f"{i:02d}" for i in range(len(trozos))]:
+            raise Fallo("falta algun trozo de " + ruta)
+        with open(f, "wb") as sal:
+            for t in trozos:
+                with open(t, "rb") as e:
+                    shutil.copyfileobj(e, sal)
+    if not f.exists():
+        raise Fallo("no encuentro el video " + ruta)
+    return f
+
+
 def vigente(p):
     """Una vuelta puede esperar horas: antes de publicar mira que nadie haya cambiado o quitado el video de la cola."""
     try:
@@ -136,9 +152,9 @@ def yt_publicar(p, canal, cuando):
     ya = yt_buscar(cab, lista, y["titulo"])
     if ya:
         return ya
-    f = RAIZ / archivo(p, "youtube")
-    if not f.exists():
-        raise Fallo("no encuentro el video " + archivo(p, "youtube"))
+    f = entero(archivo(p, "youtube"))
+    if y.get("bytes") and f.stat().st_size != y["bytes"]:
+        raise Fallo("el video no ha llegado entero")
     estado = {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": bool(y.get("realista_ia", False))}
     programado = cuando - ahora() > ANTELACION
@@ -155,7 +171,7 @@ def yt_publicar(p, canal, cuando):
               headers={**cab, "X-Upload-Content-Type": "video/mp4",
                        "X-Upload-Content-Length": str(f.stat().st_size)}, json=cuerpo)
     with open(f, "rb") as fh:
-        r = pedir("PUT", r.headers["Location"], data=fh, timeout=900,
+        r = pedir("PUT", r.headers["Location"], data=fh, timeout=2400,
                   headers={**cab, "Content-Type": "video/mp4"})
     d = r.json()
     s = d.get("status", {})
@@ -163,6 +179,14 @@ def yt_publicar(p, canal, cuando):
         print("  aviso: YouTube no ha aceptado la fecha; se queda en privado")
     if not programado and s.get("privacyStatus") != "public":
         print("  aviso: YouTube no lo ha dejado en publico")
+    if y.get("miniatura"):
+        try:   # necesita el canal verificado por telefono; si no, el video se queda con la automatica
+            with open(RAIZ / y["miniatura"], "rb") as fh:
+                pedir("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": d["id"]},
+                      headers={**cab, "Content-Type": "image/jpeg"}, data=fh, timeout=120)
+            print("  miniatura puesta")
+        except (Fallo, OSError) as e:
+            print(f"  aviso: sin miniatura propia ({e})")
     return d["id"]
 
 
