@@ -473,5 +473,33 @@
    "vel": 1.0,
    "fx": ""
   }
+ },
+ "ticket": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "caja": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "caja_on": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "ticket_d": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
  }
 }

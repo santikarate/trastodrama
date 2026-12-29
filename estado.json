@@ -83,17 +83,23 @@
    "capitulo": 0,
    "archivo": "videos/suelto_despertador.mp4",
    "fecha": "2026-12-27 19:05"
+  },
+  {
+   "serie": "Amor Maduro",
+   "capitulo": 4,
+   "archivo": "videos/amor_maduro_04.mp4",
+   "fecha": "2026-12-30 18:00",
+   "apertura": "narrador"
   }
  ],
  "orden_siguiente": [
-  "Amor Maduro 4",
-  "El calcetín perdido 4 (FIN)",
   "Serie nueva, capítulo 1 (ideas en BIBLIA.md)",
+  "El calcetín perdido 4 (FIN)",
   "Amor Maduro 5",
   "Serie nueva, capítulo 2",
   "Amor Maduro 6 (FIN)"
  ],
- "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}.",
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00.",
  "publicacion": "mixta",
  "sueltos_pendientes": [],
  "votos": {}
