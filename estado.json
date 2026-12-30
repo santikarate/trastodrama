@@ -97,14 +97,36 @@
    "archivo": "videos/mando_01.mp4",
    "fecha": "2026-12-31 18:00",
    "apertura": "personaje"
+  },
+  {
+   "serie": "El mando",
+   "capitulo": 2,
+   "archivo": "videos/mando_02.mp4",
+   "fecha": "2027-01-03 18:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "El mando",
+   "capitulo": 3,
+   "archivo": "videos/mando_03.mp4",
+   "fecha": "2027-01-05 18:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "El mando",
+   "capitulo": 4,
+   "archivo": "videos/mando_04.mp4",
+   "fecha": "2027-01-07 18:00",
+   "apertura": "personaje"
   }
  ],
  "orden_siguiente": [
   "El calcetín perdido 4 (FIN)",
   "Amor Maduro 5",
-  "Amor Maduro 6 (FIN)"
+  "Amor Maduro 6 (FIN)",
+  "Serie nueva, capítulo 1 (ideas en BIBLIA.md; con el estilo nuevo)"
  ],
- "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): los capítulos 2, 3 y 4 los hace y programa otra sesión con el dueño (30-12-2026); la tarea diaria no los hace, y no empieza otra serie nueva hasta que acabe. Para fechas, mira siempre lo que ya está programado.",
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): hecha entera y programada (31-12, 3-1, 5-1 y 7-1 a las 18:00). La tarea diaria hace los días libres con orden_siguiente. Los capítulos que quedan de El calcetín perdido y Amor Maduro llevan ya el estilo nuevo de GUIA.md (apartado «Estilo de todos los capítulos nuevos»).",
  "publicacion": "mixta",
  "sueltos_pendientes": [],
  "votos": {}

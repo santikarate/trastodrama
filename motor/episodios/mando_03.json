@@ -1,0 +1,919 @@
+{
+ "serie": "El mando",
+ "titulo": "Capítulo 3: El anillo",
+ "gancho": "¿Quién se llevó a papá?",
+ "escenas": [
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.12,
+   "despues": 0.1,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "pose": "abre"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¡Se han llevado a mi padre!",
+     "vel": 1.2
+    },
+    {
+     "quien": "mando_s",
+     "texto": "Y tú sabes quién.",
+     "vel": 0.88,
+     "espera": 0.3
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "mando_d",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "Yo soy una tumba.",
+     "vel": 0.95
+    },
+    {
+     "quien": "mando_d",
+     "texto": "Eres una peseta.",
+     "vel": 0.92,
+     "espera": 0.35
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "mando",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "pose": "nervios"
+    },
+    {
+     "id": "caramelo",
+     "x": 560,
+     "y": 1560,
+     "escala": 0.42,
+     "mueve": [
+      [
+       0,
+       560,
+       -500
+      ],
+      [
+       1.75,
+       560,
+       -500
+      ],
+      [
+       2.1,
+       560,
+       1560
+      ],
+      [
+       2.18,
+       560,
+       1510
+      ],
+      [
+       2.27,
+       560,
+       1560
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -160
+      ],
+      [
+       1.75,
+       -160
+      ],
+      [
+       2.1,
+       14
+      ],
+      [
+       60,
+       14
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando",
+     "texto": "¿Cuánto te pagaron?",
+     "vel": 1.12
+    },
+    {
+     "quien": "peseta",
+     "texto": "¿A mí? Nada.",
+     "vel": 1.05,
+     "espera": 0.2
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "toc",
+     2.1
+    ],
+    [
+     "plof",
+     2.12
+    ]
+   ],
+   "min": 2.9
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "peseta",
+     "x": 540,
+     "y": 1020,
+     "escala": 0.9,
+     "suelo": 1508,
+     "delante": true,
+     "pose": "nervios",
+     "ojos": "lado",
+     "tiembla": 2
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "Un caramelo.",
+     "vel": 0.9,
+     "espera": 0.3
+    },
+    {
+     "quien": "peseta",
+     "texto": "De anís.",
+     "vel": 0.8,
+     "espera": 0.4
+    }
+   ],
+   "musica": "silencio",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 540,
+     "y": 1070,
+     "escala": 1.02,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "cara",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¿De anís? ¡La abuela!",
+     "vel": 1.0,
+     "espera": 0.25
+    }
+   ],
+   "camara": "golpe",
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.25,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 6,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.3,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "jarra"
+    },
+    {
+     "id": "mano_a",
+     "x": 265,
+     "y": 330,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       265,
+       -1000
+      ],
+      [
+       1.3,
+       265,
+       -1000
+      ],
+      [
+       1.8,
+       265,
+       330
+      ],
+      [
+       60,
+       265,
+       330
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "¡Pon el fútbol!",
+     "vel": 1.2,
+     "espera": 0.3
+    },
+    {
+     "quien": "mano_a",
+     "texto": "De eso nada. ¡Que hoy se casa Rosaura!",
+     "vel": 1.05,
+     "espera": 0.2
+    }
+   ],
+   "rotulo": "HACE VEINTE AÑOS",
+   "rotulo_t": 88,
+   "rotulo_y": 300,
+   "rotulo_dura": 1.7,
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     0
+    ],
+    [
+     "vuelo",
+     1.3
+    ],
+    [
+     "plof",
+     1.8
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "mueve": [
+      [
+       0,
+       275,
+       -700
+      ],
+      [
+       0.35,
+       275,
+       1040
+      ],
+      [
+       0.5,
+       275,
+       1010
+      ]
+     ],
+     "pose": "susto"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "pose": "pregunta"
+    },
+    {
+     "id": "caramelo",
+     "x": 770,
+     "y": 1600,
+     "escala": 0.42,
+     "mueve": [
+      [
+       0,
+       770,
+       -500
+      ],
+      [
+       2.15,
+       770,
+       -500
+      ],
+      [
+       2.5,
+       770,
+       1600
+      ],
+      [
+       2.58,
+       770,
+       1550
+      ],
+      [
+       2.67,
+       770,
+       1600
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -160
+      ],
+      [
+       2.15,
+       -160
+      ],
+      [
+       2.5,
+       14
+      ],
+      [
+       60,
+       14
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano_a",
+     "texto": "Tú no has visto nada.",
+     "vel": 0.9,
+     "espera": 0.75
+    },
+    {
+     "quien": "peseta",
+     "texto": "¿A quién?",
+     "vel": 0.88,
+     "espera": 1.0
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "plof",
+     0.32
+    ],
+    [
+     "toc",
+     2.5
+    ],
+    [
+     "magia",
+     2.55
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "pose": "abre"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¡¿Veinte años por una telenovela?!",
+     "vel": 1.28
+    },
+    {
+     "quien": "peseta",
+     "texto": "Es que era muy buena.",
+     "vel": 0.85,
+     "espera": 0.4
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.25,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 6,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 540,
+     "y": 1060,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true
+    },
+    {
+     "id": "mano_a",
+     "x": 265,
+     "y": 350,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       265,
+       350
+      ],
+      [
+       60,
+       265,
+       350
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_v",
+     "texto": "¿Y Rosaura? ¿Se casó?",
+     "vel": 0.95
+    },
+    {
+     "quien": "mano_a",
+     "texto": "El lunes.",
+     "vel": 0.85,
+     "espera": 0.45
+    }
+   ],
+   "rotulo": "MIENTRAS TANTO",
+   "rotulo_t": 84,
+   "rotulo_y": 300,
+   "rotulo_dura": 1.5,
+   "musica": "suave",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.1,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "pose": "susto"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq"
+    },
+    {
+     "id": "mano_a",
+     "x": 265,
+     "y": 300,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       265,
+       -1000
+      ],
+      [
+       0.1,
+       265,
+       -1000
+      ],
+      [
+       0.55,
+       265,
+       300
+      ],
+      [
+       60,
+       265,
+       300
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano_a",
+     "texto": "¿Y el pequeño?",
+     "vel": 0.9,
+     "espera": 0.4
+    },
+    {
+     "quien": "mando_s",
+     "texto": "¡Di que no estoy!",
+     "vel": 1.25,
+     "espera": 0.1
+    }
+   ],
+   "musica": "tension",
+   "camara": "fija",
+   "efectos": [
+    [
+     "vuelo",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 275,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "pose": "susto",
+     "tiembla": 3
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq"
+    },
+    {
+     "id": "caramelo",
+     "x": 560,
+     "y": 1560,
+     "escala": 0.42,
+     "mueve": [
+      [
+       0,
+       560,
+       -500
+      ],
+      [
+       0.2,
+       560,
+       -500
+      ],
+      [
+       0.55,
+       560,
+       1560
+      ],
+      [
+       0.63,
+       560,
+       1510
+      ],
+      [
+       0.72,
+       560,
+       1560
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -160
+      ],
+      [
+       0.2,
+       -160
+      ],
+      [
+       0.55,
+       14
+      ],
+      [
+       60,
+       14
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "Está ahí. A la izquierda.",
+     "vel": 0.92,
+     "espera": 1.0
+    }
+   ],
+   "musica": "silencio",
+   "efectos": [
+    [
+     "toc",
+     0.55
+    ],
+    [
+     "plof",
+     0.57
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 540,
+     "y": 1070,
+     "escala": 1.02,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "cara",
+     "tiembla": 4
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¡Peseta!",
+     "vel": 1.15
+    }
+   ],
+   "camara": "golpe",
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "A: EN LA NEVERA",
+   "B: EN EL BOLSO"
+  ],
+  "pregunta": "¿Dónde lo esconderá la abuela?",
+  "actores": [
+   {
+    "id": "mando_s",
+    "fondo": "sofa",
+    "pose": "susto",
+    "escala": 0.54
+   },
+   {
+    "id": "peseta",
+    "fondo": "sofa",
+    "pose": "nervios",
+    "escala": 0.6
+   }
+  ]
+ }
+}

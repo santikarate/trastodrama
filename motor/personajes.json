@@ -600,5 +600,21 @@
   },
   "vaiven": 0,
   "ancho": 0.7
+ },
+ "mano_a": {
+  "vaiven": 0,
+  "voz": {
+   "sid": 0,
+   "tono": 1.06,
+   "vel": 0.95,
+   "fx": "vibrato=f=6:d=.12"
+  }
+ },
+ "caramelo": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 0.7
  }
 }
