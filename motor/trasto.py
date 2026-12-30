@@ -245,7 +245,7 @@ class Episodio:
         if e.get('ambiente') is not None or e.get('brillo'): fr=s.luces(fr,e,u,t,z)
         fr=acabado(fr,1.16 if cam=='golpe' else 1.1)
         if e.get('apagon') is not None and u>e['apagon']: k=min(.36,.22+.08*(u-e['apagon'])); fr=np.dstack([cv2.convertScaleAbs(fr[:,:,i],alpha=k*c) for i,c in enumerate((2.0,1.1,.8))])
-        if e.get('rotulo'): a=min(1,u/.25,max(0,(e.get('rotulo_dura',2.4)-u)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),(255,255,255),11),W/2,e.get('rotulo_y',330),.8+.2*eout(u/.3),a) if a>0 else fr
+        if e.get('rotulo'): q=u-e.get('rotulo_desde',0); a=min(1,q/.25,max(0,(e.get('rotulo_dura',2.4)-q)/.25)); fr=over(fr,rotulo(e['rotulo'],e.get('rotulo_t',84),tuple(e.get('rotulo_col',(255,255,255))),11),W/2,e.get('rotulo_y',330),.8+.2*eout(q/.3),a) if a>0 else fr
         if e.get('titulo') and s.E.get('gancho') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=1+.06*math.sin(math.pi*min(1,u/.35)); fr=over(fr,rotulo(s.E['gancho'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E.get('bajo_gancho') or s.E['serie']+', '+s.E['titulo'].split(':')[0].lower(),46,(255,255,255),8,800),W/2,368,1,a)
         elif e.get('titulo') and u<2.6: a=1 if u<2.35 else (2.6-u)/.25; r=.75+.25*eout(u/.3); fr=over(fr,rotulo(s.E['serie'].upper(),112),W/2,255,r,a); fr=over(fr,rotulo(s.E['titulo'],54,(255,255,255),9,800),W/2,372,r,a)
         if e.get('flash'): a=max(0,1-u*4.5); fr=cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr

@@ -90,16 +90,21 @@
    "archivo": "videos/amor_maduro_04.mp4",
    "fecha": "2026-12-30 18:00",
    "apertura": "narrador"
+  },
+  {
+   "serie": "El mando",
+   "capitulo": 1,
+   "archivo": "videos/mando_01.mp4",
+   "fecha": "2026-12-31 18:00",
+   "apertura": "personaje"
   }
  ],
  "orden_siguiente": [
-  "Serie nueva, capítulo 1 (ideas en BIBLIA.md)",
   "El calcetín perdido 4 (FIN)",
   "Amor Maduro 5",
-  "Serie nueva, capítulo 2",
   "Amor Maduro 6 (FIN)"
  ],
- "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00.",
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): los capítulos 2, 3 y 4 los hace y programa otra sesión con el dueño (30-12-2026); la tarea diaria no los hace, y no empieza otra serie nueva hasta que acabe. Para fechas, mira siempre lo que ya está programado.",
  "publicacion": "mixta",
  "sueltos_pendientes": [],
  "votos": {}

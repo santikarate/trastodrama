@@ -1,0 +1,819 @@
+{
+ "serie": "El mando",
+ "titulo": "Capítulo 1: El sofá",
+ "gancho": "No pienso salir",
+ "escenas": [
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.15,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "tiembla": 3,
+     "pose": "nervios"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "¡¿Quién ha cogido el mando?!",
+     "vel": 1.2
+    },
+    {
+     "quien": "mando_s",
+     "texto": "No pienso salir.",
+     "vel": 0.85,
+     "espera": 0.35
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "camara": "golpe",
+   "sacude": 22,
+   "efectos": [
+    [
+     "patada",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.25,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 6,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.12,
+   "actores": [
+    {
+     "id": "mando",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "giro": [
+      [
+       0,
+       0
+      ],
+      [
+       1.73,
+       0
+      ],
+      [
+       1.81,
+       -17
+      ],
+      [
+       1.95,
+       7
+      ],
+      [
+       2.13,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "mano",
+     "x": 1700,
+     "y": 520,
+     "escala": 0.9,
+     "mueve": [
+      [
+       0,
+       1700,
+       520
+      ],
+      [
+       1.59,
+       1700,
+       520
+      ],
+      [
+       1.75,
+       890,
+       520
+      ],
+      [
+       1.84,
+       890,
+       520
+      ],
+      [
+       2.09,
+       1700,
+       520
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando",
+     "texto": "Si no tengo pilas, me pegan.",
+     "vel": 1.12
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "barrido",
+     1.55
+    ],
+    [
+     "toc",
+     1.75
+    ],
+    [
+     "golpe",
+     1.75
+    ]
+   ],
+   "min": 2.4
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.25,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 6,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "mando_d",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "giro": [
+      [
+       0,
+       0
+      ],
+      [
+       1.48,
+       0
+      ],
+      [
+       1.56,
+       -17
+      ],
+      [
+       1.7,
+       7
+      ],
+      [
+       1.88,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "mano",
+     "x": 1700,
+     "y": 520,
+     "escala": 0.9,
+     "mueve": [
+      [
+       0,
+       1700,
+       520
+      ],
+      [
+       1.34,
+       1700,
+       520
+      ],
+      [
+       1.5,
+       890,
+       520
+      ],
+      [
+       1.59,
+       890,
+       520
+      ],
+      [
+       1.84,
+       1700,
+       520
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_d",
+     "texto": "Y si tengo pilas...",
+     "vel": 1.0
+    },
+    {
+     "quien": "mando_d",
+     "texto": "también.",
+     "vel": 0.85,
+     "espera": 0.85
+    }
+   ],
+   "efectos": [
+    [
+     "barrido",
+     1.3
+    ],
+    [
+     "toc",
+     1.5
+    ],
+    [
+     "golpe",
+     1.5
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.12,
+   "actores": [
+    {
+     "id": "mando",
+     "x": 285,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "hasta": 1.35,
+     "ojos": "lado"
+    },
+    {
+     "id": "mando_s",
+     "x": 285,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "entra": 1.35,
+     "salta": 1.35,
+     "pose": "susto"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "mueve": [
+      [
+       0,
+       775,
+       2100
+      ],
+      [
+       0.45,
+       775,
+       1060
+      ],
+      [
+       0.6,
+       775,
+       1120
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "¿Tú eres nuevo?",
+     "vel": 1.0,
+     "espera": 0.4
+    },
+    {
+     "quien": "mando_s",
+     "texto": "¡¿Y tú quién eres?!",
+     "vel": 1.25,
+     "espera": 0.15
+    }
+   ],
+   "musica": "misterio",
+   "efectos": [
+    [
+     "plof",
+     0.4
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.3,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "peseta",
+     "x": 540,
+     "y": 1020,
+     "escala": 0.9,
+     "suelo": 1508,
+     "delante": true,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "La peseta. Me caí en el noventa y ocho.",
+     "vel": 1.05,
+     "sub": "La peseta. Me caí en el 98."
+    },
+    {
+     "quien": "peseta",
+     "texto": "¿Qué tal lo del euro?",
+     "vel": 0.95,
+     "espera": 0.4
+    }
+   ],
+   "musica": "comica",
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe_alto",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "mando_d",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_d",
+     "texto": "Bien... bien.",
+     "vel": 0.8,
+     "espera": 0.9
+    }
+   ],
+   "efectos": [
+    [
+     "boton",
+     0.4
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "mando",
+     "x": 285,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der"
+    },
+    {
+     "id": "peseta",
+     "x": 775,
+     "y": 1120,
+     "escala": 0.7,
+     "suelo": 1500,
+     "mira": "izq",
+     "pose": "pregunta"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "Pues ahí dentro hay otro como tú.",
+     "vel": 1.0
+    },
+    {
+     "quien": "mando",
+     "texto": "¿Otro mando?",
+     "vel": 1.1,
+     "espera": 0.2
+    }
+   ],
+   "musica": "misterio",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "luz": 0.24,
+     "pose": "reposo",
+     "mueve": [
+      [
+       0,
+       540,
+       1090,
+       0.62
+      ],
+      [
+       2.2,
+       540,
+       985,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_v",
+     "texto": "Hijo...",
+     "vel": 0.8,
+     "espera": 0.7
+    }
+   ],
+   "ambiente": 0.5,
+   "musica": "misterio",
+   "efectos": [
+    [
+     "trueno",
+     0.05
+    ],
+    [
+     "toc",
+     0.5
+    ],
+    [
+     "toc",
+     1.0
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 540,
+     "y": 1070,
+     "escala": 1.02,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "cara",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¡¿Papá?!",
+     "vel": 0.9,
+     "espera": 0.15
+    }
+   ],
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_v",
+     "texto": "Cuánto has crecido.",
+     "vel": 0.88
+    },
+    {
+     "quien": "mando_v",
+     "texto": "Ya tienes hasta botón rojo.",
+     "vel": 1.05,
+     "espera": 0.3
+    }
+   ],
+   "musica": "triste",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 270,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": true,
+     "mira": "der",
+     "pose": "abre"
+    },
+    {
+     "id": "mando_v",
+     "x": 800,
+     "y": 1010,
+     "escala": 0.72,
+     "suelo": 1530,
+     "delante": false,
+     "mira": "izq"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¡Mamá dijo que te fuiste a por pilas!",
+     "vel": 1.2
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "mando_v",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_v",
+     "texto": "Yo no me fui.",
+     "vel": 0.92
+    },
+    {
+     "quien": "mando_v",
+     "texto": "A mí me escondieron.",
+     "vel": 0.85,
+     "espera": 0.45
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     1.45
+    ]
+   ]
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.6,
+   "actores": [
+    {
+     "id": "mando_s",
+     "x": 540,
+     "y": 985,
+     "escala": 0.9,
+     "suelo": 1590,
+     "delante": true,
+     "pose": "susto"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mando_s",
+     "texto": "¿Quién?",
+     "vel": 1.0,
+     "espera": 0.1
+    }
+   ],
+   "musica": "tension",
+   "camara": "golpe",
+   "efectos": []
+  },
+  {
+   "fondo": "sofa",
+   "bz": 1.12,
+   "by": 0.47,
+   "blur": 9,
+   "encimera": 1450,
+   "color_encimera": [
+    52,
+    46,
+    112
+   ],
+   "antes": 0.1,
+   "despues": 0.7,
+   "actores": [
+    {
+     "id": "peseta",
+     "x": 540,
+     "y": 1020,
+     "escala": 0.9,
+     "suelo": 1508,
+     "delante": true,
+     "pose": "nervios",
+     "ojos": "lado",
+     "tiembla": 2
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "peseta",
+     "texto": "Uy... qué tarde es.",
+     "vel": 0.95,
+     "espera": 0.75
+    }
+   ],
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe_mas",
+     0.05
+    ]
+   ]
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "A: LA PESETA",
+   "B: LA FAMILIA"
+  ],
+  "pregunta": "¿Quién escondió a papá?",
+  "actores": [
+   {
+    "id": "peseta",
+    "fondo": "sofa",
+    "pose": "nervios",
+    "escala": 0.6
+   },
+   {
+    "id": "mando_v",
+    "fondo": "sofa",
+    "pose": "jarra",
+    "escala": 0.54
+   }
+  ]
+ }
+}

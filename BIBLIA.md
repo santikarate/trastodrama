@@ -27,12 +27,21 @@ Personajes: **Tomás** `tomato`, tomate nervioso con pajarita verde. **El Jefe B
 - Cap 2, La prueba del postre (HECHO): el Jefe va a por la cuchara, Tomás vacía el salero en el yogur, salta al bol, el Jefe lo prueba: "¡Está salado! ¡Esto no es un postre!". Tomás se salva, pero pregunta: "¿Y usted cómo sabe a qué sabe un postre?" Al Jefe se le cae una guinda de la cabeza.
 - Cap 3, El secreto del jefe (HECHO, FIN): el Jefe no es un brócoli, es una magdalena de pistacho. Inventó la prueba para que nadie sospechara de él. Sabía que Tomás era fruta (lo vio echar la sal) y calló porque estaba cansado de esconderse solo. Abren el club a todo el mundo. **Serie cerrada.** Si funciona muy bien, puede haber segunda temporada en el club.
 
-## 4. Ideas para más adelante
+## 4. El mando (comedia de misterio, 4 capítulos, con final)
+Pedida por el dueño el 30-12-2026: microserie que enganche, los chistes se ven (golpes, caídas, objetos) y cada capítulo deja una pregunta abierta de la historia. La voz cambia de ritmo en cada frase (`vel`, `espera`, `pausa`): rápida cuando se exalta, lenta y con pausa antes del giro.
+Personajes: **El mando** `mando` (`mando_f` chulo, `mando_s` asustado, `mando_d` resignado). **La Peseta** `peseta`, en el sofá desde el 98, cree que la vendrán a buscar. **Papá** `mando_v`, mando viejo con barba blanca. Decorados `sofa` (dentro del sofá) y `salon`.
+- Cap 1, El sofá (HECHO): el mando se esconde en el sofá porque le pegan con pilas y sin pilas. La peseta le dice que dentro hay otro como él: es su padre. "¡Mamá dijo que te fuiste a por pilas!" "Yo no me fui. A mí me escondieron." "¿Quién?" La peseta: "Uy... qué tarde es."
+  - Queda abierto: ¿quién escondió a papá? **A: LA PESETA. B: LA FAMILIA.**
+- Cap 2, La tele nueva (previsto): compran una tele que va por voz y lo entiende todo mal. Buscan el mando y la mano se lleva al padre. Abierto: él ha reconocido esa mano.
+- Cap 3, La mano (previsto): lo escondió la abuela, para que nadie le cambiara la telenovela; la peseta lo sabía y callaba. Abierto: la abuela vuelve a meter la mano en el sofá.
+- Cap 4 (previsto, FINAL): el hijo consigue salir, le vuelven a pegar y decide volver al sofá. "¿Qué tal fuera?" "Igual."
+
+## 5. Ideas para más adelante
 - Crimen en la macedonia: detective Naranjo `orange`, decorado `office`. En la batidora solo quedaba un bigote.
 - (Usado en el suelto El cargador; no repetir) 2 % de batería: un móvil a punto de apagarse ve algo que no debía. Suspense, 3 capítulos.
 - (El yogur ya salió en un suelto) El táper del fondo: terror cómico en la nevera. Un yogur que caduca mañana y un táper que nadie se atreve a abrir.
 
-## 5. Vídeos sueltos (sin continuidad con las series)
+## 6. Vídeos sueltos (sin continuidad con las series)
 - El yogur (28-12-2026): caduca hoy, sus compañeros de nevera se despiden y el huevo quiere su sitio. Una mano lo salva... para comérselo. "Mañana hay tortilla." "¿Qué es una tortilla?"
 - El cargador (programado, 4-1-2027 10:00): el móvil al 1 % le era infiel con la batería de los viajes y el cable del coche. El cargador, con su hermana, la tablet.
 - La vela celosa (programado, 11-1-2027 10:00): la bombilla le quita la mesilla y la vela provoca un apagón. "¿Eso es un fusible?" "Es un pendiente."

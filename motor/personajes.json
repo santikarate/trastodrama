@@ -501,5 +501,104 @@
   },
   "vaiven": 0,
   "ancho": 1.0
+ },
+ "mando": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.04,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ],
+  "ancho": 0.8
+ },
+ "mando_f": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.04,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ],
+  "ancho": 0.8,
+  "piel": "mando"
+ },
+ "peseta": {
+  "voz": {
+   "sid": 2,
+   "tono": 1.0,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   1.02,
+   -0.25
+  ],
+  "ancho": 0.95
+ },
+ "mando_v": {
+  "voz": {
+   "sid": 5,
+   "tono": 0.88,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ],
+  "ancho": 0.8,
+  "piel": "mando"
+ },
+ "mando_s": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.04,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ],
+  "ancho": 0.8,
+  "piel": "mando"
+ },
+ "mando_d": {
+  "voz": {
+   "sid": 5,
+   "tono": 0.97,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ],
+  "ancho": 0.8,
+  "piel": "mando"
+ },
+ "tele": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.0,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "ancho": 1.6,
+  "vaiven": 0.5
+ },
+ "aguacate": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 0.7
  }
 }
