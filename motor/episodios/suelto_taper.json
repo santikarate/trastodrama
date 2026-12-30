@@ -1,0 +1,628 @@
+{
+ "serie": "El táper que no volvió",
+ "titulo": "El táper que no volvió",
+ "gancho": "Dijo que volvía el lunes",
+ "bajo_gancho": "De eso hace tres años",
+ "escenas": [
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "tapa_n",
+     "x": 540,
+     "y": 1113,
+     "escala": 0.84,
+     "suelo": 1530,
+     "mira": "der"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tapa_n",
+     "texto": "Mi marido salió con unas lentejas.",
+     "vel": 1.05
+    },
+    {
+     "quien": "tapa_n",
+     "texto": "Hace tres años.",
+     "vel": 0.84,
+     "espera": 0.4
+    }
+   ],
+   "titulo": true,
+   "musica": "triste",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "tapaz",
+     "x": 280,
+     "y": 1232,
+     "escala": 0.6,
+     "suelo": 1530,
+     "mira": "der",
+     "pose": "jarra"
+    },
+    {
+     "id": "taper",
+     "x": 790,
+     "y": 1216,
+     "escala": 0.6,
+     "suelo": 1530,
+     "mira": "izq",
+     "pose": "jarra",
+     "mueve": [
+      [
+       0,
+       1400,
+       1217
+      ],
+      [
+       0.75,
+       1400,
+       1217
+      ],
+      [
+       1.25,
+       790,
+       1217
+      ]
+     ]
+    },
+    {
+     "id": "tapa_r",
+     "x": 540,
+     "y": 600,
+     "escala": 0.636,
+     "pegado": [
+      "taper",
+      0,
+      -430
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "taper",
+     "texto": "Cariño. Ya estoy en casa.",
+     "vel": 0.98,
+     "espera": 1.3
+    },
+    {
+     "quien": "tapaz",
+     "texto": "¡¿Dónde has estado?!",
+     "vel": 1.25,
+     "espera": 0.15
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "toc",
+     0.1
+    ],
+    [
+     "toc",
+     0.4
+    ],
+    [
+     "barrido",
+     0.75
+    ]
+   ]
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "taper",
+     "x": 540,
+     "y": 1101,
+     "escala": 0.82,
+     "suelo": 1530,
+     "mira": "der",
+     "pose": "abre"
+    },
+    {
+     "id": "tapa_r",
+     "x": 540,
+     "y": 600,
+     "escala": 0.8692,
+     "pegado": [
+      "taper",
+      0,
+      -430
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "taper",
+     "texto": "En casa de tu cuñada.",
+     "vel": 1.0
+    },
+    {
+     "quien": "taper",
+     "texto": "No me devolvía.",
+     "vel": 0.88,
+     "espera": 0.3
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.1,
+   "actores": [
+    {
+     "id": "tapaz",
+     "x": 540,
+     "y": 1113,
+     "escala": 0.84,
+     "suelo": 1530,
+     "mira": "der"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tapaz",
+     "texto": "¿Y eso que llevas en la cabeza?",
+     "vel": 0.9,
+     "espera": 0.25
+    }
+   ],
+   "musica": "silencio",
+   "camara": "acerca",
+   "efectos": []
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "taper_s",
+     "x": 540,
+     "y": 1101,
+     "escala": 0.82,
+     "suelo": 1530,
+     "mira": "der",
+     "pose": "nervios"
+    },
+    {
+     "id": "tapa_r",
+     "x": 540,
+     "y": 600,
+     "escala": 0.8692,
+     "pegado": [
+      "taper_s",
+      0,
+      -430
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "taper_s",
+     "texto": "¿El qué?",
+     "vel": 1.05,
+     "espera": 0.2
+    },
+    {
+     "quien": "tapa_r",
+     "texto": "Hola.",
+     "vel": 0.9,
+     "espera": 0.55
+    }
+   ],
+   "musica": "silencio",
+   "efectos": [
+    [
+     "magia",
+     1.4
+    ]
+   ]
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.6,
+   "actores": [
+    {
+     "id": "tapaz",
+     "x": 280,
+     "y": 1232,
+     "escala": 0.6,
+     "suelo": 1530,
+     "mira": "der"
+    },
+    {
+     "id": "taper_s",
+     "x": 790,
+     "y": 1216,
+     "escala": 0.6,
+     "suelo": 1530,
+     "mira": "izq",
+     "pose": "jarra"
+    },
+    {
+     "id": "tapa_r",
+     "x": 790,
+     "y": 890,
+     "escala": 0.64,
+     "mueve": [
+      [
+       0,
+       790,
+       935
+      ],
+      [
+       2.0,
+       790,
+       935
+      ],
+      [
+       2.25,
+       700,
+       420
+      ],
+      [
+       2.7,
+       300,
+       -500
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       0
+      ],
+      [
+       2.0,
+       0
+      ],
+      [
+       2.7,
+       -300
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tapaz",
+     "texto": "¡Si ni siquiera es de tu talla!",
+     "vel": 1.28
+    }
+   ],
+   "musica": "tension",
+   "camara": "golpe",
+   "sacude": 8,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ],
+    [
+     "tapa",
+     2.0
+    ],
+    [
+     "vuelo",
+     2.05
+    ]
+   ],
+   "min": 2.9
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "taper",
+     "x": 540,
+     "y": 1101,
+     "escala": 0.82,
+     "suelo": 1530,
+     "mira": "der",
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "taper",
+     "texto": "Se me salía el caldo por todas partes.",
+     "vel": 1.08
+    },
+    {
+     "quien": "taper",
+     "texto": "Vuelve conmigo. Tú y yo encajamos.",
+     "vel": 0.88,
+     "espera": 0.4
+    }
+   ],
+   "musica": "triste",
+   "efectos": []
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "tapa_n",
+     "x": 540,
+     "y": 1113,
+     "escala": 0.84,
+     "suelo": 1530,
+     "mira": "der",
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "tapa_n",
+     "texto": "Ya. Es que...",
+     "vel": 0.88,
+     "espera": 0.5
+    }
+   ],
+   "musica": "triste",
+   "efectos": []
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "film",
+     "x": 620,
+     "y": 1091,
+     "escala": 0.62,
+     "suelo": 1530,
+     "mueve": [
+      [
+       0,
+       1500,
+       1090
+      ],
+      [
+       0.3,
+       1500,
+       1090
+      ],
+      [
+       0.9,
+       730,
+       1090
+      ]
+     ]
+    },
+    {
+     "id": "tapa_n",
+     "x": 250,
+     "y": 1282,
+     "escala": 0.5,
+     "suelo": 1530,
+     "mira": "der",
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "film",
+     "texto": "Cariño, ¿quién es?",
+     "vel": 0.85,
+     "espera": 1.0
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "barrido",
+     0.3
+    ],
+    [
+     "golpe_mas",
+     0.95
+    ]
+   ]
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "taper_s",
+     "x": 540,
+     "y": 1101,
+     "escala": 0.82,
+     "suelo": 1530,
+     "mira": "der",
+     "pose": "cara",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "taper_s",
+     "texto": "¡¿El film transparente?!",
+     "vel": 1.22
+    },
+    {
+     "quien": "taper_s",
+     "texto": "¡Si ese se pega a cualquiera!",
+     "vel": 1.2,
+     "espera": 0.15
+    }
+   ],
+   "musica": "comica",
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "armario",
+   "bz": 1.0,
+   "by": 0.5,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "tapaz",
+     "x": 200,
+     "y": 1302,
+     "escala": 0.46,
+     "suelo": 1530,
+     "mira": "der"
+    },
+    {
+     "id": "taper_s",
+     "x": 800,
+     "y": 1237,
+     "escala": 0.56,
+     "suelo": 1530,
+     "mira": "izq",
+     "pose": "plan"
+    },
+    {
+     "id": "film",
+     "x": 480,
+     "y": 1133,
+     "escala": 0.56,
+     "suelo": 1530,
+     "mueve": [
+      [
+       0,
+       480,
+       1133
+      ],
+      [
+       1.35,
+       480,
+       1133
+      ],
+      [
+       1.55,
+       770,
+       1100
+      ],
+      [
+       9,
+       770,
+       1100
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       0
+      ],
+      [
+       1.35,
+       0
+      ],
+      [
+       1.55,
+       14
+      ],
+      [
+       9,
+       14
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "film",
+     "texto": "Eso es mentira.",
+     "vel": 0.9
+    },
+    {
+     "quien": "film",
+     "texto": "Uy. Perdón.",
+     "vel": 0.95,
+     "espera": 0.9
+    },
+    {
+     "quien": "tapaz",
+     "texto": "Siempre igual.",
+     "vel": 0.85,
+     "espera": 0.35
+    }
+   ],
+   "musica": "silencio",
+   "efectos": [
+    [
+     "plof",
+     1.5
+    ],
+    [
+     "tapa",
+     1.52
+    ]
+   ]
+  }
+ ],
+ "cartela": {
+  "sobre": true,
+  "texto": "FIN",
+  "pregunta": "Mándaselo a quien no te ha\ndevuelto el táper",
+  "musica": "comica",
+  "dura": 3.2
+ }
+}

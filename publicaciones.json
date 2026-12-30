@@ -373,5 +373,59 @@
     "raromundi"
    ]
   }
+ },
+ {
+  "id": "suelto_nevera",
+  "canal": "trastodrama",
+  "fecha": "2027-01-08T13:00",
+  "youtube": {
+   "archivo": "videos/suelto_nevera.mp4",
+   "titulo": "Lo que pasa cuando cierras la nevera 🥚😱",
+   "descripcion": "Abre la nevera, no hay nada, la cierra... y vuelve a abrirla. Esto es lo que pasa dentro 🥚🥛\n¿Cuántas veces la abres tú antes de cenar? 👇\n\nMándaselo a quien abre la nevera por si ha cambiado algo.\n\n#Trastodrama #animacion #shorts #humor #nevera #pizza",
+   "etiquetas": [
+    "nevera",
+    "huevo",
+    "pizza",
+    "Trastodrama",
+    "animación",
+    "humor"
+   ]
+  }
+ },
+ {
+  "id": "suelto_croqueta",
+  "canal": "trastodrama",
+  "fecha": "2027-01-06T13:00",
+  "youtube": {
+   "archivo": "videos/suelto_croqueta.mp4",
+   "titulo": "La última croqueta del plato: nadie se atreve 🫣",
+   "descripcion": "Todos la miran. Nadie se atreve. Es la última croqueta del plato 🫣\n¿Tú te la comes o la dejas? 👇\n\nMándaselo a quien siempre deja la última.\n\n#Trastodrama #animacion #shorts #humor #croquetas #familia",
+   "etiquetas": [
+    "croqueta",
+    "la de la vergüenza",
+    "comida",
+    "Trastodrama",
+    "animación",
+    "humor"
+   ]
+  }
+ },
+ {
+  "id": "suelto_taper",
+  "canal": "trastodrama",
+  "fecha": "2027-01-10T13:00",
+  "youtube": {
+   "archivo": "videos/suelto_taper.mp4",
+   "titulo": "El táper volvió a casa... con otra tapa 😳",
+   "descripcion": "Salió de casa con unas lentejas y dijo que volvía el lunes. De eso hace tres años 🥲\n¿Quién tiene un táper tuyo? 👇\n\nMándaselo a quien no te lo ha devuelto.\n\n#Trastodrama #animacion #shorts #humor #taper #telenovela",
+   "etiquetas": [
+    "táper",
+    "film transparente",
+    "telenovela",
+    "Trastodrama",
+    "animación",
+    "humor"
+   ]
+  }
  }
 ]

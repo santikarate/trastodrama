@@ -616,5 +616,137 @@
   },
   "vaiven": 0,
   "ancho": 0.7
+ },
+ "croqueta": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.03,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   1.22,
+   -0.35
+  ],
+  "ancho": 1.2
+ },
+ "aceituna": {
+  "voz": {
+   "sid": 9,
+   "tono": 1.0,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "ancho": 0.8
+ },
+ "taper": {
+  "voz": {
+   "sid": 6,
+   "tono": 1.0,
+   "vel": 0.98,
+   "fx": ""
+  },
+  "brazos": [
+   1.1,
+   -0.45
+  ],
+  "ancho": 1.1
+ },
+ "tapa_r": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.2,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "ancho": 0.9
+ },
+ "film": {
+  "voz": {
+   "sid": 8,
+   "tono": 0.94,
+   "vel": 0.88,
+   "fx": ""
+  },
+  "ancho": 0.9
+ },
+ "pizza": {
+  "voz": {
+   "sid": 4,
+   "tono": 1.08,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "ancho": 1.0
+ },
+ "plato": {
+  "voz": {
+   "sid": 9,
+   "tono": 1,
+   "vel": 1,
+   "fx": ""
+  },
+  "vaiven": 0,
+  "ancho": 1.8
+ },
+ "croqueta_s": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.03,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   1.22,
+   -0.35
+  ],
+  "ancho": 1.2,
+  "piel": "croqueta"
+ },
+ "croqueta_m": {
+  "voz": {
+   "sid": 1,
+   "tono": 1.03,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   1.22,
+   -0.35
+  ],
+  "ancho": 1.2,
+  "piel": "croqueta"
+ },
+ "taper_s": {
+  "voz": {
+   "sid": 6,
+   "tono": 1.0,
+   "vel": 0.98,
+   "fx": ""
+  },
+  "brazos": [
+   1.1,
+   -0.45
+  ],
+  "ancho": 1.1,
+  "piel": "taper"
+ },
+ "tapa_n": {
+  "voz": {
+   "sid": 3,
+   "tono": 1.0,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "ancho": 1.2
+ },
+ "tapaz": {
+  "voz": {
+   "sid": 3,
+   "tono": 1.0,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "ancho": 1.2
  }
 }

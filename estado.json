@@ -118,6 +118,27 @@
    "archivo": "videos/mando_04.mp4",
    "fecha": "2027-01-07 18:00",
    "apertura": "personaje"
+  },
+  {
+   "serie": "Suelto: La quinta vez",
+   "capitulo": 0,
+   "archivo": "videos/suelto_nevera.mp4",
+   "fecha": "2027-01-08 13:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "Suelto: La de la vergüenza",
+   "capitulo": 0,
+   "archivo": "videos/suelto_croqueta.mp4",
+   "fecha": "2027-01-06 13:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "Suelto: El táper que no volvió",
+   "capitulo": 0,
+   "archivo": "videos/suelto_taper.mp4",
+   "fecha": "2027-01-10 13:00",
+   "apertura": "personaje"
   }
  ],
  "orden_siguiente": [
@@ -126,7 +147,7 @@
   "Amor Maduro 6 (FIN)",
   "Serie nueva, capítulo 1 (ideas en BIBLIA.md; con el estilo nuevo)"
  ],
- "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Un vídeo suelto por semana (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): hecha entera y programada (31-12, 3-1, 5-1 y 7-1 a las 18:00). La tarea diaria hace los días libres con orden_siguiente. Los capítulos que quedan de El calcetín perdido y Amor Maduro llevan ya el estilo nuevo de GUIA.md (apartado «Estilo de todos los capítulos nuevos»).",
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Sueltos extra: 3 o 4 por semana a las 13:00; los hace otro hilo, no la tarea diaria (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): hecha entera y programada (31-12, 3-1, 5-1 y 7-1 a las 18:00). La tarea diaria hace los días libres con orden_siguiente. Los capítulos que quedan de El calcetín perdido y Amor Maduro llevan ya el estilo nuevo de GUIA.md (apartado «Estilo de todos los capítulos nuevos»).",
  "publicacion": "mixta",
  "sueltos_pendientes": [],
  "votos": {}

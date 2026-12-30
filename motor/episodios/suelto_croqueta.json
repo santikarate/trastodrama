@@ -1,0 +1,824 @@
+{
+ "serie": "La de la vergüenza",
+ "titulo": "La de la vergüenza",
+ "gancho": "La de la vergüenza",
+ "bajo_gancho": "Todos la miran. Nadie se atreve.",
+ "escenas": [
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_s",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "nervios"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "croqueta_s",
+     "texto": "Llevo dos horas sola en este plato.",
+     "vel": 1.08
+    },
+    {
+     "quien": "croqueta_s",
+     "texto": "Y nadie se atreve.",
+     "vel": 0.86,
+     "espera": 0.35
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra",
+     "ojos": "lado"
+    },
+    {
+     "id": "mano",
+     "x": 1750,
+     "y": 420,
+     "escala": 0.8,
+     "mueve": [
+      [
+       0,
+       1750,
+       420
+      ],
+      [
+       0.0,
+       1750,
+       420
+      ],
+      [
+       0.4,
+       850,
+       420
+      ],
+      [
+       1.5,
+       850,
+       420
+      ],
+      [
+       1.85,
+       1750,
+       420
+      ]
+     ]
+    },
+    {
+     "id": "mano_a",
+     "x": 35,
+     "y": 250,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       35,
+       -1000
+      ],
+      [
+       1.6,
+       35,
+       -1000
+      ],
+      [
+       2.0,
+       35,
+       250
+      ],
+      [
+       3.4,
+       35,
+       250
+      ],
+      [
+       3.9,
+       35,
+       -1350
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "Cómetela tú.",
+     "vel": 1.0,
+     "espera": 0.35
+    },
+    {
+     "quien": "mano_a",
+     "texto": "No, no. Tú.",
+     "vel": 1.02,
+     "espera": 0.45
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "vuelo",
+     0
+    ],
+    [
+     "vuelo",
+     1.6
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta",
+     "x": 400,
+     "y": 1114,
+     "escala": 0.6,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra",
+     "mira": "der"
+    },
+    {
+     "id": "aceituna",
+     "x": 850,
+     "y": 1177,
+     "escala": 0.52,
+     "suelo": 1430,
+     "delante": false,
+     "mira": "izq"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "aceituna",
+     "texto": "¿Qué les has hecho?",
+     "vel": 0.95
+    },
+    {
+     "quien": "croqueta",
+     "texto": "Soy la de la vergüenza.",
+     "vel": 1.0,
+     "espera": 0.2
+    },
+    {
+     "quien": "croqueta",
+     "texto": "Intocable.",
+     "vel": 0.8,
+     "espera": 0.3
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     4.2
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_s",
+     "x": 350,
+     "y": 1114,
+     "escala": 0.6,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra",
+     "mira": "der",
+     "tiembla": 2
+    },
+    {
+     "id": "mano",
+     "x": 1750,
+     "y": 760,
+     "escala": 0.8,
+     "mueve": [
+      [
+       0,
+       1750,
+       850
+      ],
+      [
+       0.3,
+       1350,
+       850
+      ],
+      [
+       1.7,
+       870,
+       850
+      ],
+      [
+       2.02,
+       850,
+       850
+      ],
+      [
+       2.1,
+       980,
+       930
+      ],
+      [
+       2.4,
+       1800,
+       930
+      ]
+     ]
+    },
+    {
+     "id": "mano_a",
+     "x": 495,
+     "y": 800,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       495,
+       -1000
+      ],
+      [
+       1.85,
+       495,
+       -1000
+      ],
+      [
+       2.0,
+       495,
+       800
+      ],
+      [
+       2.6,
+       495,
+       800
+      ],
+      [
+       3.1,
+       495,
+       -1350
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano_a",
+     "texto": "¡Te he visto!",
+     "vel": 1.25,
+     "espera": 2.0
+    },
+    {
+     "quien": "mano",
+     "texto": "¡Iba a por una servilleta!",
+     "vel": 1.25,
+     "espera": 0.1
+    }
+   ],
+   "rotulo": "UNA HORA DESPUÉS",
+   "rotulo_t": 80,
+   "rotulo_y": 300,
+   "rotulo_dura": 1.5,
+   "musica": "misterio",
+   "ambiente": 0.8,
+   "efectos": [
+    [
+     "toc",
+     2.02
+    ],
+    [
+     "golpe",
+     2.02
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "croqueta",
+     "texto": "¿Lo ves? Me adoran.",
+     "vel": 0.92,
+     "espera": 0.1
+    }
+   ],
+   "musica": "suave",
+   "efectos": []
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_s",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra",
+     "ojos": "lado"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "Venga. A medias.",
+     "vel": 0.95,
+     "espera": 0.2
+    },
+    {
+     "quien": "croqueta_s",
+     "texto": "¿A medias de qué?",
+     "vel": 1.0,
+     "espera": 0.55
+    }
+   ],
+   "musica": "silencio",
+   "camara": "acerca",
+   "efectos": []
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.6,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_m",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "abre",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "croqueta_m",
+     "texto": "Ah.",
+     "vel": 0.8,
+     "espera": 1.0
+    }
+   ],
+   "flash": true,
+   "sacude": 18,
+   "camara": "golpe",
+   "musica": "silencio",
+   "efectos": [
+    [
+     "patada",
+     0
+    ],
+    [
+     "golpe_mas",
+     0.05
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_m",
+     "x": 540,
+     "y": 1051,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra",
+     "ojos": "lado"
+    },
+    {
+     "id": "mano",
+     "x": 1750,
+     "y": 420,
+     "escala": 0.8,
+     "mueve": [
+      [
+       0,
+       1750,
+       420
+      ],
+      [
+       0.0,
+       1750,
+       420
+      ],
+      [
+       0.4,
+       850,
+       420
+      ],
+      [
+       1.5,
+       850,
+       420
+      ],
+      [
+       1.85,
+       1750,
+       420
+      ]
+     ]
+    },
+    {
+     "id": "mano_a",
+     "x": 35,
+     "y": 250,
+     "escala": 0.95,
+     "mueve": [
+      [
+       0,
+       35,
+       -1000
+      ],
+      [
+       1.5,
+       35,
+       -1000
+      ],
+      [
+       1.9,
+       35,
+       250
+      ],
+      [
+       3.2,
+       35,
+       250
+      ],
+      [
+       3.7,
+       35,
+       -1350
+      ]
+     ],
+     "giro": [
+      [
+       0,
+       -62
+      ],
+      [
+       60,
+       -62
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "Cómetela tú.",
+     "vel": 1.0,
+     "espera": 0.35
+    },
+    {
+     "quien": "mano_a",
+     "texto": "No, no. Tú.",
+     "vel": 0.92,
+     "espera": 0.35
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "vuelo",
+     0
+    ],
+    [
+     "vuelo",
+     1.5
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "croqueta_m",
+     "x": 450,
+     "y": 1317,
+     "escala": 0.15,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra"
+    },
+    {
+     "id": "aceituna",
+     "x": 850,
+     "y": 1177,
+     "escala": 0.52,
+     "suelo": 1430,
+     "delante": false,
+     "mira": "izq"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "¿Partimos la miga?",
+     "vel": 0.95,
+     "espera": 1.5
+    },
+    {
+     "quien": "croqueta_m",
+     "texto": "Ay, madre.",
+     "vel": 1.15,
+     "espera": 0.45
+    }
+   ],
+   "rotulo": "A LAS TRES DE LA MAÑANA",
+   "rotulo_t": 72,
+   "rotulo_y": 300,
+   "rotulo_dura": 1.7,
+   "musica": "comica",
+   "ambiente": 0.72,
+   "efectos": [
+    [
+     "plof",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.35,
+   "by": 0.46,
+   "bx": 0.42,
+   "blur": 9,
+   "encimera": 1215,
+   "color_encimera": [
+    52,
+    78,
+    128
+   ],
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "plato",
+     "x": 540,
+     "y": 1389,
+     "escala": 0.55,
+     "delante": true
+    },
+    {
+     "id": "aceituna",
+     "x": 540,
+     "y": 1024,
+     "escala": 0.74,
+     "suelo": 1385,
+     "delante": false
+    },
+    {
+     "id": "croqueta_m",
+     "x": 240,
+     "y": 1331,
+     "escala": 0.12,
+     "suelo": 1385,
+     "delante": false,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "aceituna",
+     "texto": "A mí ni me han mirado.",
+     "vel": 0.82,
+     "espera": 0.45
+    }
+   ],
+   "musica": "triste",
+   "ambiente": 0.72,
+   "efectos": []
+  }
+ ],
+ "cartela": {
+  "sobre": true,
+  "texto": "FIN",
+  "pregunta": "Mándaselo a quien siempre\ndeja la última",
+  "musica": "comica",
+  "dura": 3.2
+ }
+}

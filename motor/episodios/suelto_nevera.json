@@ -1,0 +1,698 @@
+{
+ "serie": "La quinta vez",
+ "titulo": "La quinta vez",
+ "gancho": "¡Que abre otra vez!",
+ "bajo_gancho": "Lo que pasa cuando cierras la nevera",
+ "escenas": [
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.1,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 190,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "susto"
+    },
+    {
+     "id": "yogurt",
+     "x": 545,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "nervios"
+    },
+    {
+     "id": "huevo",
+     "x": 890,
+     "y": 1122,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "arriba",
+     "salta": 0.3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "¡Que viene otra vez! ¡Todos guapos!",
+     "vel": 1.25
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "camara": "golpe",
+   "efectos": [
+    [
+     "patada",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 190,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "jarra"
+    },
+    {
+     "id": "yogurt_f",
+     "x": 545,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "abre"
+    },
+    {
+     "id": "huevo",
+     "x": 890,
+     "y": 1122,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "No hay nada.",
+     "vel": 0.85,
+     "espera": 1.3
+    }
+   ],
+   "flash": true,
+   "musica": "silencio",
+   "camara": "quieta",
+   "efectos": [
+    [
+     "cajon",
+     0
+    ],
+    [
+     "magia",
+     0.15
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "huevo",
+     "x": 540,
+     "y": 893,
+     "escala": 0.86,
+     "suelo": 1362,
+     "pose": "abre",
+     "tiembla": 2
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "¡¿Cómo que nada?!",
+     "vel": 1.3,
+     "espera": 0.25
+    }
+   ],
+   "musica": "comica",
+   "camara": "golpe",
+   "sacude": 12,
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 290,
+     "y": 950,
+     "escala": 0.62,
+     "suelo": 1362,
+     "mira": "der",
+     "pose": "jarra"
+    },
+    {
+     "id": "yogurt",
+     "x": 790,
+     "y": 984,
+     "escala": 0.62,
+     "suelo": 1362,
+     "mira": "izq"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "yogurt",
+     "texto": "Es la quinta vez en diez minutos.",
+     "vel": 1.05
+    },
+    {
+     "quien": "leche",
+     "texto": "¿Qué espera? ¿Que hayamos criado?",
+     "vel": 0.92,
+     "espera": 0.3
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 190,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "mueve": [
+      [
+       0,
+       190,
+       1070
+      ],
+      [
+       0.9,
+       190,
+       1070
+      ],
+      [
+       1.2,
+       535.0,
+       1070
+      ],
+      [
+       1.5,
+       880,
+       1070
+      ],
+      [
+       9,
+       880,
+       1070
+      ]
+     ]
+    },
+    {
+     "id": "yogurt",
+     "x": 545,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "nervios"
+    },
+    {
+     "id": "huevo",
+     "x": 890,
+     "y": 1122,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "arriba",
+     "mueve": [
+      [
+       0,
+       890,
+       1122
+      ],
+      [
+       0.9,
+       890,
+       1122
+      ],
+      [
+       1.2,
+       545.0,
+       862
+      ],
+      [
+       1.5,
+       200,
+       1122
+      ],
+      [
+       9,
+       200,
+       1122
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "¡Cambiaos de sitio! ¡A ver si cuela!",
+     "vel": 1.28
+    }
+   ],
+   "musica": "accion",
+   "efectos": [
+    [
+     "vuelo",
+     0.9
+    ],
+    [
+     "toc",
+     1.5
+    ]
+   ],
+   "min": 2.0
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "huevo",
+     "x": 200,
+     "y": 1122,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "jarra"
+    },
+    {
+     "id": "yogurt_f",
+     "x": 545,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "arriba"
+    },
+    {
+     "id": "leche",
+     "x": 880,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "Anda... ¿Y esto?",
+     "vel": 0.95,
+     "espera": 0.9
+    },
+    {
+     "quien": "mano",
+     "texto": "Ah, no. Lo mismo.",
+     "vel": 0.88,
+     "espera": 0.9
+    }
+   ],
+   "flash": true,
+   "musica": "silencio",
+   "camara": "quieta",
+   "efectos": [
+    [
+     "cajon",
+     0
+    ],
+    [
+     "magia",
+     0.15
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "huevo",
+     "x": 540,
+     "y": 893,
+     "escala": 0.86,
+     "suelo": 1362,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "Se acabó. Yo me lanzo.",
+     "vel": 0.92,
+     "espera": 0.3
+    }
+   ],
+   "musica": "tension",
+   "sacude": 10,
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "huevo",
+     "x": 540,
+     "y": 844,
+     "escala": 0.95,
+     "suelo": 1362,
+     "pose": "arriba",
+     "salta": 0.1
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "¡Soy una tortilla! ¡Cómeme, cobarde!",
+     "vel": 1.28,
+     "espera": 0.35
+    },
+    {
+     "quien": "mano",
+     "texto": "Uf. Qué pereza.",
+     "vel": 0.84,
+     "espera": 0.6
+    }
+   ],
+   "flash": true,
+   "musica": "accion",
+   "camara": "golpe",
+   "efectos": [
+    [
+     "cajon",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 190,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "mira": "der"
+    },
+    {
+     "id": "yogurt",
+     "x": 420,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362,
+     "mira": "der"
+    },
+    {
+     "id": "pizza",
+     "x": 790,
+     "y": 900,
+     "escala": 0.6,
+     "suelo": 1362,
+     "mira": "izq",
+     "mueve": [
+      [
+       0,
+       790,
+       -700
+      ],
+      [
+       1.5,
+       790,
+       -700
+      ],
+      [
+       1.95,
+       790,
+       898
+      ],
+      [
+       2.05,
+       790,
+       860
+      ],
+      [
+       2.15,
+       790,
+       898
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pizza",
+     "texto": "Hola. ¿Me hacéis sitio?",
+     "vel": 0.95,
+     "espera": 2.3
+    }
+   ],
+   "rotulo": "UNA PIZZA DESPUÉS",
+   "rotulo_t": 82,
+   "rotulo_y": 300,
+   "rotulo_dura": 1.5,
+   "musica": "suave",
+   "efectos": [
+    [
+     "plof",
+     1.95
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "pizza",
+     "x": 540,
+     "y": 792,
+     "escala": 0.74,
+     "suelo": 1362,
+     "mueve": [
+      [
+       0,
+       540,
+       790
+      ],
+      [
+       1.0,
+       540,
+       790
+      ],
+      [
+       1.4,
+       1700,
+       700
+      ]
+     ]
+    },
+    {
+     "id": "mano",
+     "x": 1750,
+     "y": 760,
+     "escala": 0.85,
+     "mueve": [
+      [
+       0,
+       1800,
+       760
+      ],
+      [
+       0.5,
+       1800,
+       760
+      ],
+      [
+       0.95,
+       860,
+       760
+      ],
+      [
+       1.0,
+       860,
+       760
+      ],
+      [
+       1.4,
+       2020,
+       670
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "mano",
+     "texto": "¡Hombre! ¡Una pizza!",
+     "vel": 1.08,
+     "espera": 0.15
+    }
+   ],
+   "flash": true,
+   "musica": "accion",
+   "camara": "quieta",
+   "efectos": [
+    [
+     "cajon",
+     0
+    ],
+    [
+     "vuelo",
+     1.0
+    ]
+   ],
+   "min": 1.6
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "leche",
+     "x": 190,
+     "y": 1070,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "abre"
+    },
+    {
+     "id": "yogurt",
+     "x": 545,
+     "y": 1093,
+     "escala": 0.44,
+     "suelo": 1362
+    },
+    {
+     "id": "huevo",
+     "x": 890,
+     "y": 1122,
+     "escala": 0.44,
+     "suelo": 1362,
+     "pose": "cara",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "huevo",
+     "texto": "¡Llevaba aquí cuatro minutos!",
+     "vel": 1.28,
+     "espera": 0.25
+    }
+   ],
+   "musica": "comica",
+   "sacude": 10,
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "nevera",
+   "blur": 6,
+   "bz": 1.5,
+   "by": 0.667,
+   "ambiente": 0.64,
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "yogurt",
+     "x": 540,
+     "y": 837,
+     "escala": 0.86,
+     "suelo": 1362,
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "yogurt",
+     "texto": "Yo llevo desde octubre.",
+     "vel": 0.82,
+     "espera": 0.6
+    }
+   ],
+   "musica": "triste",
+   "camara": "acerca",
+   "efectos": []
+  }
+ ],
+ "cartela": {
+  "sobre": true,
+  "texto": "FIN",
+  "pregunta": "Mándaselo a quien abre la nevera\npor si ha cambiado algo",
+  "musica": "comica",
+  "dura": 3.2
+ }
+}
