@@ -25,6 +25,14 @@ En las dos: en el segundo 0 la acción ya ha empezado y se ve al protagonista co
 No valen: promesas («No te vas a creer esto»), presentaciones («Hoy os cuento...»), frases que solo describen («Había una vez un calcetín») ni empezar por algo que solo entiende quien vio el capítulo anterior («Ha llegado la prueba del postre»).
 Prueba: con el primer golpe solo, alguien que no conoce el canal tiene que saber quién, qué pasó y qué es lo raro. Escribe cinco, de las dos maneras, y quédate con el mejor. No estropees el giro final.
 
+### Estilo de todos los capítulos nuevos (encargo del dueño, 30-12-2026)
+Vale para las series nuevas y también para lo que queda de las que ya estaban en marcha (*El calcetín perdido*, *Amor Maduro*). Trama, personajes y diseño no cambian; cambia cómo se cuenta. Modelo: `motor/episodios/mando_01.json`.
+1. **Cada chiste se ve**, no solo se dice: un golpe, una caída, alguien que aparece o desaparece, un objeto que llega. Si dos personajes hablan más de 8 segundos quietos en el mismo decorado, falta un gag.
+2. **La voz cambia de ritmo en cada frase.** Nunca el mismo `"vel"` en todo el capítulo. En cada línea: `"vel"` 1.15 a 1.3 cuando alguien grita, se exalta o enumera; 0.8 a 0.95 en el giro y en el remate; `"espera"` 0.3 a 0.9 antes de la frase graciosa, para que haya silencio de verdad. Un plano mudo de reacción también vale.
+3. **Final abierto que enganche**: una pregunta de la historia (quién, por qué, de quién es), no «¿qué pasará mañana?». El último capítulo cierra con un remate gracioso, nunca con una explicación.
+4. Planos cortos: cambia de plano en cada réplica importante.
+Útil en `trasto.py`: `rotulo_desde` retrasa un rótulo, `rotulo_col` le da color, `hasta` y `entra` cambian un personaje por otra versión suya (por ejemplo `mando` por `mando_s`) en mitad del plano.
+
 **Duración:** 35 a 43 s en las microseries y 40 a 50 s en los sueltos. *El despertador* (52 s) se ve menos entero que los de 38 a 43: si algo se puede quitar, se quita.
 **Lo que se queda de *El despertador*:** cámara que se mueve, planos generales para situar y primeros planos para reaccionar, subtítulos cortos y, en los sueltos, una frase que toque la vida del que mira y una última imagen que enlace con la primera. En las microseries manda el voto final.
 **Para aprender:** apunta en `estado.json`, en cada vídeo nuevo, `"apertura": "narrador"` o `"personaje"`. Con pocos vídeos esto son pistas, no reglas demostradas.
