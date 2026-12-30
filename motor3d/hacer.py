@@ -8,6 +8,17 @@ def voces(G,tmp):
     for p in G['planos']:
         for l in p.get('lineas',[]):
             v=G['voces'][l['id'][0]]; f=f"{tmp}/{l['id']}_{hashlib.md5((l['texto']+json.dumps(v,sort_keys=True)).encode()).hexdigest()[:8]}.wav"; l['_f']=f
+            if 'trozos' in l: # ritmo variable: [[texto, velocidad, pausa despues, subtitulo opcional], ...]
+                y=[]; l['_c']=[]; n=0
+                for q in l['trozos']:
+                    g=f"{tmp}/{l['id']}_{hashlib.md5((q[0]+str(q[1])+json.dumps(v,sort_keys=True)).encode()).hexdigest()[:8]}.wav"
+                    if not os.path.exists(g):
+                        c,_=voz.linea(q[0],v['sid'],g,q[1],v.get('tono',1),v.get('fx',''))
+                        if c<.9: mal.append((l['id'],q[0],round(c,2)))
+                    x=lee(g); i=np.where(abs(x)>.012)[0]; x=x[max(0,i[0]-480):i[-1]+1440]; x=x/np.sqrt((x**2)[abs(x)>.02].mean())*.13; e=np.minimum(1,np.minimum(np.arange(len(x)),np.arange(len(x))[::-1])/240); x=x*e
+                    l['_c'].append([n/SR,len(x)/SR,q[3] if len(q)>3 else q[0]]); z=np.zeros(int((q[2] if len(q)>2 else 0)*SR)); y+=[x,z]; n+=len(x)+len(z)
+                f=l['_f']=f"{tmp}/{l['id']}_{hashlib.md5(json.dumps(l['trozos']).encode()).hexdigest()[:8]}_t.wav"; y=np.clip(np.concatenate(y),-1,1)
+                with wave.open(f,'wb') as w: w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y*32767).astype('<i2').tobytes())
             if not os.path.exists(f):
                 q,_=voz.linea(l['texto'],v['sid'],f,v.get('vel',1),v.get('tono',1),v.get('fx',''))
                 if q<.9: mal.append((l['id'],round(q,2)))
@@ -19,11 +30,11 @@ def tiempos(G,ep):
         for l in p.get('lineas',[]):
             t+=l.get('espera',.1); x=lee(l['_f']); d=len(x)/SR; h=1600
             r=np.array([np.sqrt((x[max(0,i-300):i+h+300]**2).mean()) for i in range(0,len(x),h)]); r=np.minimum(1,r/np.percentile(r,92))
-            q=dict(k=l['id'],t=round(t,3),d=round(d,3),x=l['texto'],a=[round(float(z),2) for z in r]); q.update({'sub':l['sub']} if 'sub' in l else {}); L.append(q); t+=d
+            q=dict(k=l['id'],t=round(t,3),d=round(d,3),x=l['texto'],a=[round(float(z),2) for z in r]); q.update({'sub':l['sub']} if 'sub' in l else {}); q.update({'c':[[round(t+c[0],3),round(c[1],3),c[2]] for c in l['_c']]} if '_c' in l else {}); L.append(q); t+=d
         t+=p.get('cola',.4); s=dict(n=p['n'],a=round(a,3),b=round(t,3),sitio=p['sitio']); s.update({'suby':p['suby']} if 'suby' in p else {}); S.append(s)
     TL=dict(S=S,L=L,T=round(t,3)); json.dump(TL,open(f'{ep}/tl.json','w'),ensure_ascii=False); return TL
 def mezcla(G,TL,sal):
-    import sonido as s; N=int(SR*TL['T']); M,F,O=np.zeros(N),np.zeros(N),np.zeros(N); LT={l['k']:l['t'] for l in TL['L']}; w=lambda d:np.arange(int(d*SR))/SR
+    import sonido as s; N=int(SR*TL['T']); M,F,O=np.zeros(N),np.zeros(N),np.zeros(N); LT={l['k']+(f'.{i}' if i else ''):c[0] for l in TL['L'] for i,c in enumerate(l.get('c') or [[l['t']]])}; w=lambda d:np.arange(int(d*SR))/SR
     def ef(k,t,d=1.5,g=1.):
         if k=='alarma': x=w(d); s.add(F,(np.sin(2*np.pi*2350*x)+.7*np.sin(2*np.pi*3130*x)+.4*np.sin(2*np.pi*5210*x))*(.35+.65*np.abs(np.sin(np.pi*24*x))**.5)*s.env(len(x),.01,.12)*.22,t,g)
         elif k=='caida': x=w(d); s.add(F,np.sin(2*np.pi*np.cumsum(1500-1050*(x/d))/SR)*s.env(len(x),.03,.05)*(1+.2*np.sin(2*np.pi*9*x)),t,.17*g)
@@ -40,7 +51,7 @@ def mezcla(G,TL,sal):
             s.musica(M,m[0],a+(m[1] if len(m)>1 else 0),a+m[2] if len(m)>2 and m[2] else b)
         for e in p.get('efectos',[]):
             t=e[1]
-            if isinstance(t,str): z=re.match(r'(\w+?)([+-][\d.]+)?$',t); t=LT[z[1]]+float(z[2] or 0)
+            if isinstance(t,str): z=re.match(r'(\w+(?:\.\d)?)([+-][\d.]+)?$',t); t=LT[z[1]]+float(z[2] or 0)
             else: t+=a
             ef(e[0],t,*e[2:])
         for l in p.get('lineas',[]): y=lee(l['_f']); s.add(O,y/np.sqrt((y**2)[abs(y)>.02].mean())*.16,LT[l['id']])
@@ -54,7 +65,7 @@ if __name__=='__main__':
     if not os.path.isdir('node_modules'): sh('npm','ci','--no-audit','--no-fund','--silent')
     G=json.load(open(ep+'/guion.json')); voces(G,tmp); TL=tiempos(G,ep); print('duracion',TL['T'],[(s['n'],round(s['a'],1)) for s in TL['S']])
     if modo=='voces': sys.exit()
-    sh('npx','esbuild',ep+'/planos.js','--bundle','--loader:.json=json','--log-level=error',f'--outfile={tmp}/b.js')
+    sh('npx','esbuild',ep+'/planos.js','--bundle','--loader:.json=json','--loader:.jpg=dataurl','--log-level=error',f'--outfile={tmp}/b.js')
     if modo=='fotos':
         T=sys.argv[3:] or [f"{s['a']+(s['b']-s['a'])*k:.2f}" for s in TL['S'] for k in(.15,.8)]; [os.remove(f) for f in glob.glob(tmp+'/f_*.jpg')]; c=8
         sh('node','rend.mjs',tmp,'fotos',*T); sh('ffmpeg','-v','error','-y','-framerate','1','-i',tmp+'/f_%03d.jpg','-vf',f'scale=240:-1,tile={c}x{-(-len(T)//c)}','-frames:v','1','/tmp/fotos3d.jpg'); print('/tmp/fotos3d.jpg',T)

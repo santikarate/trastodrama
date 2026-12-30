@@ -1,0 +1,516 @@
+{
+ "titulo": "Suecia",
+ "voces": {
+  "n": {
+   "sid": 4,
+   "vel": 1.15,
+   "tono": 1
+  },
+  "g": {
+   "sid": 9,
+   "vel": 1,
+   "tono": 0.95
+  },
+  "l": {
+   "sid": 5,
+   "vel": 1,
+   "tono": 1.0
+  },
+  "m": {
+   "sid": 2,
+   "vel": 1,
+   "tono": 1.0
+  }
+ },
+ "planos": [
+  {
+   "n": "gancho",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n01",
+     "espera": 0.06,
+     "texto": "Este señor está a punto de meterse en el carril contrario.",
+     "trozos": [
+      [
+       "Este señor está a punto de meterse en el carril contrario.",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "cola": 0.28,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ],
+    [
+     "motor",
+     0.1,
+     2.6
+    ]
+   ]
+  },
+  {
+   "n": "orden",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n02",
+     "espera": 0.06,
+     "texto": "Por orden del gobierno.",
+     "trozos": [
+      [
+       "Por orden del gobierno.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.45,
+   "musica": "comica",
+   "efectos": [
+    [
+     "toc",
+     0.95
+    ],
+    [
+     "golpe_alto",
+     "n02+.1"
+    ]
+   ]
+  },
+  {
+   "n": "lars",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n03",
+     "espera": 0.06,
+     "texto": "Suecia, 1967. Lars lleva veinte años conduciendo por la izquierda.",
+     "trozos": [
+      [
+       "Suecia, 1967.",
+       1.0,
+       0.22,
+       "Suecia, 1967."
+      ],
+      [
+       "Lars lleva veinte años conduciendo por la izquierda.",
+       1.28
+      ]
+     ]
+    }
+   ],
+   "cola": 0.2,
+   "musica": "comica",
+   "efectos": [
+    [
+     "ding",
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": "voto",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n04",
+     "espera": 0.06,
+     "texto": "Un día preguntan al país si quiere pasarse a la derecha. El ochenta y tres por ciento dice que no.",
+     "trozos": [
+      [
+       "Un día preguntan al país si quiere pasarse a la derecha.",
+       1.28,
+       0.3
+      ],
+      [
+       "El ochenta y tres por ciento dice que no.",
+       1.05,
+       0,
+       "El 83 % dice que no."
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "musica": "comica",
+   "efectos": [
+    [
+     "golpe_alto",
+     "n04.1+.05"
+    ]
+   ]
+  },
+  {
+   "n": "gobierno",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n05",
+     "espera": 0.06,
+     "texto": "El gobierno contestó:",
+     "trozos": [
+      [
+       "El gobierno contestó:",
+       1.15
+      ]
+     ]
+    },
+    {
+     "id": "g01",
+     "espera": 0.25,
+     "texto": "Gracias por participar.",
+     "trozos": [
+      [
+       "Gracias por participar.",
+       0.88
+      ]
+     ]
+    },
+    {
+     "id": "n06",
+     "espera": 0.4,
+     "texto": "Y lo cambió igual.",
+     "trozos": [
+      [
+       "Y lo cambió igual.",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "efectos": [
+    [
+     "toc",
+     "n06+.1"
+    ],
+    [
+     "golpe",
+     "n06+.15"
+    ]
+   ]
+  },
+  {
+   "n": "logo",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n07",
+     "espera": 0.06,
+     "texto": "Lo anunciaron en la tele. En los cartones de leche. Y en los calzoncillos.",
+     "trozos": [
+      [
+       "Lo anunciaron en la tele. En los cartones de leche.",
+       1.25,
+       0.4
+      ],
+      [
+       "Y en los calzoncillos.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.3,
+   "musica": "comica",
+   "efectos": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "ding",
+     1.3
+    ],
+    [
+     "golpe_alto",
+     "n07.1"
+    ]
+   ]
+  },
+  {
+   "n": "aqui",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "l01",
+     "espera": 0.2,
+     "texto": "¿Aquí también?",
+     "trozos": [
+      [
+       "¿Aquí también?",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.4,
+   "musica": "comica"
+  },
+  {
+   "n": "quietos",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n08",
+     "espera": 0.06,
+     "texto": "A las cinco menos diez de la madrugada, todo el país se para.",
+     "trozos": [
+      [
+       "A las cinco menos diez de la madrugada,",
+       1.12,
+       0.15
+      ],
+      [
+       "todo el país se para.",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "cola": 0.75,
+   "musica": "misterio",
+   "efectos": [
+    [
+     "tictac",
+     "n08.1+.6",
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": "cinco",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n09",
+     "espera": 0.06,
+     "texto": "Y a las cinco... ¡todos al otro lado!",
+     "trozos": [
+      [
+       "Y a las cinco...",
+       0.95,
+       0.45
+      ],
+      [
+       "¡todos al otro lado!",
+       1.25
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "musica": "accion",
+   "efectos": [
+    [
+     "timbre",
+     0
+    ],
+    [
+     "motor",
+     "n09.1",
+     1.6
+    ]
+   ]
+  },
+  {
+   "n": "morir",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "l02",
+     "espera": 0.25,
+     "texto": "Vamos a morir todos.",
+     "trozos": [
+      [
+       "Vamos a morir todos.",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "cola": 0.7,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "n": "menos",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n10",
+     "espera": 0.06,
+     "texto": "Pues ese lunes hubo menos accidentes que un lunes normal.",
+     "trozos": [
+      [
+       "Pues ese lunes hubo menos accidentes que un lunes normal.",
+       1.18
+      ]
+     ]
+    }
+   ],
+   "cola": 0.3,
+   "musica": "comica",
+   "efectos": [
+    [
+     "magia",
+     0
+    ],
+    [
+     "ding",
+     "n10+1.4"
+    ]
+   ]
+  },
+  {
+   "n": "miedo",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n11",
+     "espera": 0.06,
+     "texto": "Iban todos tan asustados... que no corría nadie.",
+     "trozos": [
+      [
+       "Iban todos tan asustados...",
+       1.05,
+       0.3
+      ],
+      [
+       "que no corría nadie.",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.7,
+   "musica": "comica",
+   "efectos": [
+    [
+     "boton",
+     "n11.1+.9"
+    ],
+    [
+     "boton",
+     "n11.1+1.3"
+    ]
+   ]
+  },
+  {
+   "n": "cama",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n12",
+     "espera": 0.06,
+     "texto": "Esa noche, Lars se metió en la cama.",
+     "trozos": [
+      [
+       "Esa noche, Lars se metió en la cama.",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "cola": 0.45,
+   "musica": "noche",
+   "efectos": [
+    [
+     "plof",
+     "n12+1.5"
+    ]
+   ]
+  },
+  {
+   "n": "lado",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "m01",
+     "espera": 0.15,
+     "texto": "Lars... ¿qué haces en mi lado?",
+     "trozos": [
+      [
+       "Lars...",
+       0.85,
+       0.45
+      ],
+      [
+       "¿qué haces en mi lado?",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "cola": 0.5,
+   "efectos": [
+    [
+     "golpe_alto",
+     0.02
+    ]
+   ]
+  },
+  {
+   "n": "gob",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "l03",
+     "espera": 0.3,
+     "texto": "Lo ha dicho el gobierno.",
+     "trozos": [
+      [
+       "Lo ha dicho el gobierno.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.55,
+   "musica": "comica"
+  },
+  {
+   "n": "patada",
+   "sitio": "x",
+   "lineas": [],
+   "cola": 1.5,
+   "efectos": [
+    [
+     "barrido",
+     0.12
+    ],
+    [
+     "patada",
+     0.3
+    ],
+    [
+     "plof",
+     0.85
+    ]
+   ]
+  },
+  {
+   "n": "fin",
+   "sitio": "x",
+   "lineas": [],
+   "cola": 2.4,
+   "musica": "comica",
+   "efectos": [
+    [
+     "arpegio",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

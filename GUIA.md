@@ -131,3 +131,6 @@ Vídeos largos: GitHub no admite ficheros de más de 100 MB. Se parten con `spli
 Fallo visto el 27-12-2026: Metricool no subió El infiltrado 2 a YouTube ("Quota exceeded... Video Uploads per minute", límite de Metricool, no del vídeo); en TikTok sí salió. Se subió con este publicador (`infiltrado_02`). Después de cada hora de publicación mira el estado de YouTube en `getScheduledPosts`; si pone ERROR y no está en el canal, ponlo en `publicaciones.json` con el mismo título.
 
 Antes de cada vídeo nuevo mira en `publicado.json` que el anterior salió en las dos redes, y avisa al dueño si no, o si `caduca` de Instagram queda a menos de 14 días. Las claves están en los secrets de GitHub: no las pidas ni las escribas en ningún archivo.
+
+## Raromundi en 2D (motor3d/episodios/suecia2d y cobaya)
+Estilo aprobado por el dueño el 30-12-2026 (*Suecia*): recortes de papel en 2D, un personaje que vive el dato, un chiste que se ve en cada plano y un remate final. Se hace desde `motor3d/` con `python3 hacer.py cobaya voces|fotos|video SALIDA`; copia la carpeta de un episodio para empezar otro. En `guion.json`, `trozos` = [[texto, velocidad, pausa], ...] da el ritmo variable. `fin.jpg` es la tarjeta «Sígueme»; en YouTube se usa la «Suscríbete» (`fin_yt.jpg`, en `cobaya`).
