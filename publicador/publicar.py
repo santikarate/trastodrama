@@ -182,6 +182,26 @@ def yt_publicar(p, canal, cuando):
     return d["id"]
 
 
+def yt_mover(p, canal, cuando, video):
+    """Cambia la hora de un video ya subido y todavia privado. Entrada de la cola con "mover": true y la fecha nueva."""
+    cab, _ = yt_entrar(canal)
+    items = pedir("GET", YT + "/videos", headers=cab, params={"part": "status", "id": video}).json().get("items", [])
+    if not items:
+        raise Fallo("no encuentro el video en YouTube")
+    st = items[0]["status"]
+    if st.get("privacyStatus") != "private":
+        return "ya publicado"
+    nuevo = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                "containsSyntheticMedia") if k in st}
+    if cuando - ahora() > timedelta(minutes=2):
+        nuevo["privacyStatus"] = "private"
+        nuevo["publishAt"] = cuando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    else:
+        nuevo["privacyStatus"] = "public"
+    d = pedir("PUT", YT + "/videos", headers=cab, params={"part": "status"}, json={"id": video, "status": nuevo}).json()
+    return d["status"].get("publishAt") or d["status"]["privacyStatus"]
+
+
 def yt_miniatura(p, canal, video):
     """YouTube solo la acepta si el canal esta verificado por telefono (youtube.com/verify). Si no, se reintenta en cada vuelta."""
     cab, _ = yt_entrar(canal)
@@ -351,6 +371,19 @@ def main():
         except Fallo as e:
             ok = False
             print(f"{p['id']}: fallo en youtube: {e}")
+
+    # Videos ya subidos a los que se les cambia la hora
+    for p in cola:
+        reg = hecho["videos"].get(p["id"], {})
+        if p.get("mover") and reg.get("youtube") and reg.get("movido") != p["fecha"]:
+            try:
+                r = yt_mover(p, p["_canal"], p["_cuando"], reg["youtube"])
+                reg["movido"] = p["fecha"]
+                guardar(hecho)
+                print(f"{p['id']}: hora cambiada en YouTube, {r}")
+            except Fallo as e:
+                ok = False
+                print(f"{p['id']}: no se ha podido cambiar la hora en YouTube: {e}")
 
     # Miniaturas propias: aparte, para que un fallo aqui no estropee una subida
     for p in cola:

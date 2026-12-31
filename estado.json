@@ -46,7 +46,7 @@
    "serie": "El infiltrado",
    "capitulo": 3,
    "archivo": "videos/infiltrado_03.mp4",
-   "fecha": "2027-01-01 18:00"
+   "fecha": "2027-01-01 18:30"
   },
   {
    "serie": "El calcetín perdido",
@@ -95,7 +95,7 @@
    "serie": "El mando",
    "capitulo": 1,
    "archivo": "videos/mando_01.mp4",
-   "fecha": "2026-12-31 18:00",
+   "fecha": "2026-12-31 18:30",
    "apertura": "personaje"
   },
   {
@@ -123,7 +123,7 @@
    "serie": "Suelto: La quinta vez",
    "capitulo": 0,
    "archivo": "videos/suelto_nevera.mp4",
-   "fecha": "2026-12-31 20:30",
+   "fecha": "2026-12-31 16:00",
    "apertura": "personaje"
   },
   {
@@ -137,7 +137,7 @@
    "serie": "Suelto: El táper que no volvió",
    "capitulo": 0,
    "archivo": "videos/suelto_taper.mp4",
-   "fecha": "2027-01-01 13:00",
+   "fecha": "2027-01-01 16:00",
    "apertura": "personaje"
   }
  ],

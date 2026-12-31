@@ -220,7 +220,7 @@
  {
   "id": "infiltrado_03",
   "canal": "trastodrama",
-  "fecha": "2027-01-01T18:00",
+  "fecha": "2027-01-01T18:30",
   "youtube": {
    "archivo": "videos/infiltrado_03.mp4",
    "titulo": "El secreto del Jefe Brócoli 🥦🍒 El infiltrado, capítulo 3 (FIN)",
@@ -232,7 +232,8 @@
     "animación",
     "humor"
    ]
-  }
+  },
+  "mover": true
  },
  {
   "id": "calcetin_03",
@@ -291,7 +292,7 @@
  {
   "id": "mando_01",
   "canal": "trastodrama",
-  "fecha": "2026-12-31T18:00",
+  "fecha": "2026-12-31T18:30",
   "youtube": {
    "archivo": "videos/mando_01.mp4",
    "titulo": "El mando se esconde en el sofá... y no está solo 📺🛋️ El mando, capítulo 1",
@@ -303,7 +304,8 @@
     "animación",
     "humor"
    ]
-  }
+  },
+  "mover": true
  },
  {
   "id": "mando_02",
@@ -377,7 +379,7 @@
  {
   "id": "suelto_nevera",
   "canal": "trastodrama",
-  "fecha": "2026-12-31T20:30",
+  "fecha": "2026-12-31T16:00",
   "youtube": {
    "archivo": "videos/suelto_nevera.mp4",
    "titulo": "Lo que pasa cuando cierras la nevera 🥚😱",
@@ -390,7 +392,8 @@
     "animación",
     "humor"
    ]
-  }
+  },
+  "mover": true
  },
  {
   "id": "suelto_croqueta",
@@ -413,7 +416,7 @@
  {
   "id": "suelto_taper",
   "canal": "trastodrama",
-  "fecha": "2027-01-01T13:00",
+  "fecha": "2027-01-01T16:00",
   "youtube": {
    "archivo": "videos/suelto_taper.mp4",
    "titulo": "El táper volvió a casa... con otra tapa 😳",
@@ -426,6 +429,7 @@
     "animación",
     "humor"
    ]
-  }
+  },
+  "mover": true
  }
 ]
