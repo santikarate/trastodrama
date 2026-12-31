@@ -35,6 +35,7 @@ Vale para las series nuevas y también para lo que queda de las que ya estaban e
 2. **La voz cambia de ritmo en cada frase.** Nunca el mismo `"vel"` en todo el capítulo. En cada línea: `"vel"` 1.15 a 1.3 cuando alguien grita, se exalta o enumera; 0.8 a 0.95 en el giro y en el remate; `"espera"` 0.3 a 0.9 antes de la frase graciosa, para que haya silencio de verdad. Un plano mudo de reacción también vale.
 3. **Final abierto que enganche**: una pregunta de la historia (quién, por qué, de quién es), no «¿qué pasará mañana?». El último capítulo cierra con un remate gracioso, nunca con una explicación.
 4. Planos cortos: cambia de plano en cada réplica importante.
+5. **Primero que se entienda, después el ritmo** (el dueño, 31-12-2026: «es muy rápido y no se entiende nada»; el vídeo repetía la misma acción «y no sabemos de qué va»). Una sola idea por vídeo. La premisa, quién es quién y qué quiere cada uno, queda clara en las dos primeras frases. Una acción cada vez y una pausa después de cada dato o chiste. Cada escena aporta algo nuevo: no se repite el mismo gag. Si para entender la gracia hay que deducir algo que no se ha dicho ni visto, se dice, se enseña o se quita.
 Útil en `trasto.py`: `rotulo_desde` retrasa un rótulo, `rotulo_col` le da color, `hasta` y `entra` cambian un personaje por otra versión suya (por ejemplo `mando` por `mando_s`) en mitad del plano.
 
 **Duración:** 35 a 43 s en las microseries y 30 a 40 s en los sueltos. *El despertador* (52 s) se ve menos entero que los de 38 a 43: si algo se puede quitar, se quita.
