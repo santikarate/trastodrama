@@ -49,7 +49,7 @@ Personajes: **El mando** `mando` (`mando_f` chulo, `mando_s` asustado, `mando_d`
 ## Suelto: El despertador (publicado el 27-12-2026)
 Un despertador salva a Paco trescientas veces y Paco lo tira por la ventana. Lo cambia por un móvil que siempre le dice «Cinco minutitos más, guapo». Llega tarde lunes, martes y miércoles, y el jueves lo despiden. El móvil le anuncia el alquiler, sale también por la ventana y cae en el mismo seto, donde el despertador le devuelve la frase. Cerrado: no continúa. Es el modelo de gancho y de estilo 3D (`motor3d/episodios/despertador`).
 
-## Sueltos de enero de 2027 (hechos el 30-12-2026)
+## Sueltos de fin de año y enero de 2027 (hechos el 30-12-2026)
 - *La de la vergüenza* (6-1): la última croqueta se cree intocable hasta que alguien dice «a medias». Acaban partiendo la miga; a la aceituna ni la miran.
-- *La quinta vez* (8-1): huevo, leche y yogur intentan gustar a quien abre la nevera cada dos minutos. Llega una pizza y dura cuatro minutos. El yogur lleva desde octubre.
-- *El táper que no volvió* (10-1): vuelve a los tres años con otra tapa; la suya está con el film transparente, que se pega a cualquiera.
+- *La quinta vez* (31-12): huevo, leche y yogur intentan gustar a quien abre la nevera cada dos minutos. Llega una pizza y dura cuatro minutos. El yogur lleva desde octubre.
+- *El táper que no volvió* (1-1): vuelve a los tres años con otra tapa; la suya está con el film transparente, que se pega a cualquiera.
