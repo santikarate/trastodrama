@@ -1,0 +1,514 @@
+{
+ "titulo": "La guerra más educada del mundo",
+ "voces": {
+  "n": {
+   "sid": 4,
+   "vel": 1.15,
+   "tono": 1
+  },
+  "c": {
+   "sid": 5,
+   "vel": 1,
+   "tono": 1.0
+  },
+  "d": {
+   "sid": 9,
+   "vel": 1,
+   "tono": 0.95
+  }
+ },
+ "planos": [
+  {
+   "n": "gancho",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n01",
+     "espera": 0.08,
+     "texto": "Dos países estuvieron casi cuarenta años en guerra... por esta piedra.",
+     "trozos": [
+      [
+       "Dos países estuvieron casi cuarenta años en guerra...",
+       1.24,
+       0.3
+      ],
+      [
+       "por esta piedra.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ],
+    [
+     "trueno",
+     0.1
+    ],
+    [
+     "toc",
+     "n01.1+.1"
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "n": "arma",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n02",
+     "espera": 0.45,
+     "texto": "Y esta era el arma.",
+     "trozos": [
+      [
+       "Y esta era el arma.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.45,
+   "efectos": [
+    [
+     "caida",
+     0,
+     0.35
+    ],
+    [
+     "golpe_alto",
+     0.36
+    ]
+   ],
+   "musica": "silencio"
+  },
+  {
+   "n": "canada",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n03",
+     "espera": 0.08,
+     "texto": "1984. Llega Canadá y planta su bandera.",
+     "trozos": [
+      [
+       "1984.",
+       1.0,
+       0.2
+      ],
+      [
+       "Llega Canadá y planta su bandera.",
+       1.25
+      ]
+     ]
+    },
+    {
+     "id": "c01",
+     "espera": 0.2,
+     "texto": "Esto es nuestro. Y os dejo un whisky.",
+     "trozos": [
+      [
+       "Esto es nuestro.",
+       1.0,
+       0.3
+      ],
+      [
+       "Y os dejo un whisky.",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "efectos": [
+    [
+     "plof",
+     "n03.1+1.2"
+    ],
+    [
+     "ding",
+     "c01.1+.2"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "danes",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n04",
+     "espera": 0.08,
+     "texto": "Luego llega Dinamarca. Y cambia la bandera.",
+     "trozos": [
+      [
+       "Luego llega Dinamarca. Y cambia la bandera.",
+       1.25
+      ]
+     ]
+    }
+   ],
+   "cola": 0.25,
+   "efectos": [
+    [
+     "barrido",
+     "n04+1.3"
+    ],
+    [
+     "plof",
+     "n04+1.9"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "trago",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "d01",
+     "espera": 0.75,
+     "texto": "Uy. Qué rico.",
+     "trozos": [
+      [
+       "Uy.",
+       0.95,
+       0.3
+      ],
+      [
+       "Qué rico.",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "efectos": [
+    [
+     "glup",
+     0.05
+    ],
+    [
+     "glup",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": "nota",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n05",
+     "espera": 0.08,
+     "texto": "Deja otra botella. Y una nota.",
+     "trozos": [
+      [
+       "Deja otra botella. Y una nota.",
+       1.2
+      ]
+     ]
+    },
+    {
+     "id": "d02",
+     "espera": 0.25,
+     "texto": "Bienvenidos a la isla danesa.",
+     "trozos": [
+      [
+       "Bienvenidos a la isla danesa.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.45,
+   "efectos": [
+    [
+     "plof",
+     "n05+.5"
+    ],
+    [
+     "toc",
+     "n05+1.5"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "turnos",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n06",
+     "espera": 0.08,
+     "texto": "Y vuelve Canadá. Y vuelve Dinamarca. Y vuelve Canadá.",
+     "trozos": [
+      [
+       "Y vuelve Canadá.",
+       1.2,
+       0.12
+      ],
+      [
+       "Y vuelve Dinamarca.",
+       1.3,
+       0.08
+      ],
+      [
+       "Y vuelve Canadá.",
+       1.4
+      ]
+     ]
+    }
+   ],
+   "cola": 0.3,
+   "efectos": [
+    [
+     "plof",
+     "n06+.5"
+    ],
+    [
+     "plof",
+     "n06.1+.5"
+    ],
+    [
+     "plof",
+     "n06.2+.5"
+    ]
+   ],
+   "musica": "accion"
+  },
+  {
+   "n": "anos",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n07",
+     "espera": 0.08,
+     "texto": "Y así... hasta que se hicieron mayores.",
+     "trozos": [
+      [
+       "Y así...",
+       0.95,
+       0.45
+      ],
+      [
+       "hasta que se hicieron mayores.",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "cola": 0.5,
+   "efectos": [
+    [
+     "tictac",
+     0.1,
+     2.1
+    ]
+   ],
+   "musica": "triste"
+  },
+  {
+   "n": "duelo",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "c02",
+     "espera": 0.08,
+     "texto": "¡Esta isla es...!",
+     "trozos": [
+      [
+       "¡Esta isla es...!",
+       1.1
+      ]
+     ]
+    },
+    {
+     "id": "d03",
+     "espera": 0.12,
+     "texto": "¡No! ¡Es...!",
+     "trozos": [
+      [
+       "¡No! ¡Es...!",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "cola": 0.75,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "n": "olvido",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "c03",
+     "espera": 0.08,
+     "texto": "¿Tú te acuerdas de qué discutíamos?",
+     "trozos": [
+      [
+       "¿Tú te acuerdas de qué discutíamos?",
+       1.05
+      ]
+     ]
+    },
+    {
+     "id": "d04",
+     "espera": 0.35,
+     "texto": "Ni idea. ¿Abro otra?",
+     "trozos": [
+      [
+       "Ni idea.",
+       0.95,
+       0.35
+      ],
+      [
+       "¿Abro otra?",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "cola": 0.45,
+   "efectos": [
+    [
+     "ding",
+     "d04.1+.6"
+    ]
+   ],
+   "musica": "silencio"
+  },
+  {
+   "n": "raya",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n08",
+     "espera": 0.08,
+     "texto": "En 2022 lo firmaron: media isla para cada uno.",
+     "trozos": [
+      [
+       "En 2022 lo firmaron:",
+       1.2,
+       0.2
+      ],
+      [
+       "media isla para cada uno.",
+       1.02
+      ]
+     ]
+    }
+   ],
+   "cola": 0.4,
+   "efectos": [
+    [
+     "barrido",
+     "n08.1"
+    ],
+    [
+     "arpegio",
+     "n08.1+.8"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "problema",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n09",
+     "espera": 0.08,
+     "texto": "Solo quedaba un problema.",
+     "trozos": [
+      [
+       "Solo quedaba un problema.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.8,
+   "efectos": [
+    [
+     "golpe_mas",
+     "n09+1.2"
+    ]
+   ],
+   "musica": "silencio"
+  },
+  {
+   "n": "botella",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "c04",
+     "espera": 0.15,
+     "texto": "Esta botella... es de Canadá.",
+     "trozos": [
+      [
+       "Esta botella...",
+       0.95,
+       0.35
+      ],
+      [
+       "es de Canadá.",
+       1.05
+      ]
+     ]
+    },
+    {
+     "id": "d05",
+     "espera": 0.45,
+     "texto": "Bienvenido a la botella danesa.",
+     "trozos": [
+      [
+       "Bienvenido a la botella danesa.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 1.0,
+   "efectos": [
+    [
+     "plof",
+     "c04.1+.2"
+    ],
+    [
+     "plof",
+     "d05-.2"
+    ],
+    [
+     "golpe_alto",
+     "d05+1.7"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "fin",
+   "sitio": "x",
+   "lineas": [],
+   "cola": 2.4,
+   "efectos": [
+    [
+     "arpegio",
+     0.1
+    ]
+   ],
+   "musica": "comica"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "titulo": "El mundial de llevar a tu mujer a cuestas",
+ "voces": {
+  "n": {
+   "sid": 4,
+   "vel": 1.15,
+   "tono": 1
+  },
+  "p": {
+   "sid": 5,
+   "vel": 1,
+   "tono": 1.0
+  },
+  "w": {
+   "sid": 2,
+   "vel": 1,
+   "tono": 1.0
+  },
+  "h": {
+   "sid": 9,
+   "vel": 1,
+   "tono": 0.95
+  }
+ },
+ "planos": [
+  {
+   "n": "gancho",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n01",
+     "espera": 0.08,
+     "texto": "Este señor está a punto de ganar un mundial... con la mujer del vecino.",
+     "trozos": [
+      [
+       "Este señor está a punto de ganar un mundial...",
+       1.24,
+       0.35
+      ],
+      [
+       "con la mujer del vecino.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.2,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ],
+    [
+     "golpe_alto",
+     "n01.1"
+    ]
+   ],
+   "musica": "accion"
+  },
+  {
+   "n": "persigue",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "p01",
+     "espera": 0.05,
+     "texto": "¡Oye! ¡Que esa es la mía!",
+     "trozos": [
+      [
+       "¡Oye! ¡Que esa es la mía!",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "efectos": [
+    [
+     "barrido",
+     0
+    ]
+   ]
+  },
+  {
+   "n": "mundial",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n02",
+     "espera": 0.08,
+     "texto": "Es el mundial de llevar a tu mujer a cuestas. En Finlandia. Doscientos cincuenta y tres metros. Con charco.",
+     "trozos": [
+      [
+       "Es el mundial de llevar a tu mujer a cuestas. En Finlandia.",
+       1.25,
+       0.25
+      ],
+      [
+       "Doscientos cincuenta y tres metros.",
+       1.2,
+       0.2
+      ],
+      [
+       "Con charco.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.4,
+   "efectos": [
+    [
+     "ding",
+     0.05
+    ],
+    [
+     "plof",
+     "n02.2+.2"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "normas",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n03",
+     "espera": 0.08,
+     "texto": "Y el reglamento lo dice claro: puede ser la tuya... o la de otro.",
+     "trozos": [
+      [
+       "Y el reglamento lo dice claro: puede ser la tuya...",
+       1.22,
+       0.45
+      ],
+      [
+       "o la de otro.",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "cola": 0.6,
+   "efectos": [
+    [
+     "toc",
+     "n03+2.2"
+    ],
+    [
+     "golpe_alto",
+     "n03.1+.1"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "premio",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n04",
+     "espera": 0.08,
+     "texto": "El premio: su peso en cerveza.",
+     "trozos": [
+      [
+       "El premio:",
+       1.05,
+       0.25
+      ],
+      [
+       "su peso en cerveza.",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.5,
+   "efectos": [
+    [
+     "plof",
+     "n04.1"
+    ],
+    [
+     "ding",
+     "n04.1+.8"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "tarta",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "p02",
+     "espera": 0.15,
+     "texto": "¿Otro trocito, cariño?",
+     "trozos": [
+      [
+       "¿Otro trocito, cariño?",
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "w01",
+     "espera": 0.25,
+     "texto": "Ay... qué detallista.",
+     "trozos": [
+      [
+       "Ay... qué detallista.",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "cola": 0.55,
+   "efectos": [
+    [
+     "ding",
+     "w01+1.1"
+    ]
+   ],
+   "musica": "suave"
+  },
+  {
+   "n": "carrera",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "w02",
+     "espera": 0.35,
+     "texto": "¿Vamos ganando?",
+     "trozos": [
+      [
+       "¿Vamos ganando?",
+       1.1
+      ]
+     ]
+    },
+    {
+     "id": "p03",
+     "espera": 0.12,
+     "texto": "¡Tú no mires!",
+     "trozos": [
+      [
+       "¡Tú no mires!",
+       1.2
+      ]
+     ]
+    },
+    {
+     "id": "w03",
+     "espera": 0.2,
+     "texto": "¡Si solo te veo el culo!",
+     "trozos": [
+      [
+       "¡Si solo te veo el culo!",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "cola": 0.3,
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "musica": "accion"
+  },
+  {
+   "n": "charco",
+   "sitio": "x",
+   "lineas": [],
+   "cola": 1.0,
+   "efectos": [
+    [
+     "caida",
+     0,
+     0.4
+    ],
+    [
+     "golpe_mas",
+     0.42
+    ],
+    [
+     "lluvia",
+     0.45
+    ]
+   ]
+  },
+  {
+   "n": "multa",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n05",
+     "espera": 0.08,
+     "texto": "Si se te cae, no hay penalización.",
+     "trozos": [
+      [
+       "Si se te cae, no hay penalización.",
+       1.2
+      ]
+     ]
+    },
+    {
+     "id": "w04",
+     "espera": 0.6,
+     "texto": "Sí que la hay.",
+     "trozos": [
+      [
+       "Sí que la hay.",
+       0.86
+      ]
+     ]
+    }
+   ],
+   "cola": 0.7,
+   "efectos": [
+    [
+     "golpe_alto",
+     "w04+.8"
+    ]
+   ],
+   "musica": "silencio"
+  },
+  {
+   "n": "vecino",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "h01",
+     "espera": 0.4,
+     "texto": "¿La llevo yo?",
+     "trozos": [
+      [
+       "¿La llevo yo?",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.55,
+   "efectos": [
+    [
+     "timbre",
+     0
+    ],
+    [
+     "arpegio",
+     "h01+.6"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "gana",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "n06",
+     "espera": 0.08,
+     "texto": "Y así ganó el vecino. Con la de otro.",
+     "trozos": [
+      [
+       "Y así ganó el vecino.",
+       1.1,
+       0.35
+      ],
+      [
+       "Con la de otro.",
+       0.92
+      ]
+     ]
+    }
+   ],
+   "cola": 0.5,
+   "efectos": [
+    [
+     "arpegio",
+     0.05
+    ],
+    [
+     "golpe_alto",
+     "n06.1+.2"
+    ]
+   ],
+   "musica": "accion"
+  },
+  {
+   "n": "cerveza",
+   "sitio": "x",
+   "lineas": [
+    {
+     "id": "p04",
+     "espera": 0.2,
+     "texto": "¿Y mi cerveza?",
+     "trozos": [
+      [
+       "¿Y mi cerveza?",
+       0.95
+      ]
+     ]
+    },
+    {
+     "id": "w05",
+     "espera": 0.3,
+     "texto": "¡Gracias por la tarta!",
+     "trozos": [
+      [
+       "¡Gracias por la tarta!",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "cola": 1.0,
+   "efectos": [
+    [
+     "ding",
+     "w05+.9"
+    ]
+   ],
+   "musica": "comica"
+  },
+  {
+   "n": "fin",
+   "sitio": "x",
+   "lineas": [],
+   "cola": 2.4,
+   "efectos": [
+    [
+     "arpegio",
+     0.1
+    ]
+   ],
+   "musica": "comica"
+  }
+ ]
+}
