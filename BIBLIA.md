@@ -61,3 +61,12 @@ Frutas que viven como personas. Drama de telenovela: infidelidades, secretos, tr
 - **2, El gemelo:** el jardinero estaba en Benidorm; Sandía es hijo del hermano gemelo; el único hijo de verdad es el notario.
 - **3, La suegra:** la madre del notario es la suegra; están todos vivos y en la caja está el dinero.
 - **4, La caja (FIN):** la desentierran y solo está la factura del entierro. La casa es del notario: «Soy hijo único.»
+
+## La cena (4 capítulos; el 1 hecho el 1-1-2027, pendiente de que el dueño lo vea; sin programar)
+Verduras que viven como personas, en un restaurante. Cada capítulo promete algo al principio, dicho por un personaje, y lo cumple al final (petición del dueño; nada de rótulos que lo anuncien).
+- **Personajes:** la abuela (`berenjena`, `_r` contenta, `_s` susto), su hija (`zanahoria`, `_s`), el yerno (`patata`, `_s`), el nieto (`rabano`), el novio (`pepino`). Objetos `campana`, `tapa_c`, `plato_f`. Fondo `restaurante`. Guion: `motor/episodios/cena.py`.
+- **1, El postre:** «Alguien de esta mesa me está robando. En el postre digo quién.» Confiesan: el yerno vendió su coche, la hija alquila su habitación por horas, el nieto empeñó sus dientes. Hablaba del flan. Entra el novio y la hija: «¡¿Tú?!» A: es su ex. B: es su jefe.
+- Previsto: 2, de qué lo conoce; 3, la abuela ya lo sabía; 4 (FIN), llega la cuenta y la abuela se ha ido sin pagar.
+
+## Suelto: El GPS (hecho el 1-1-2027, pendiente de que el dueño lo vea; sin programar)
+Paco no hace caso al GPS porque «sabe un atajo». El GPS lo deja perderse, le hace decir «tenías razón» y lo lleva a casa de su ex: «Yo también sé un atajo.» En 3D, como *El despertador* (`motor3d/episodios/gps`), porque el dueño pidió algo de ese tipo.

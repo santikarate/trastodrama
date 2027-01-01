@@ -1,0 +1,649 @@
+{
+ "serie": "La cena",
+ "titulo": "Capítulo 1: El postre",
+ "gancho": "¿Quién me roba?",
+ "escenas": [
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "berenjena",
+     "x": 540,
+     "y": 830,
+     "escala": 0.62,
+     "pose": "senala_d",
+     "gestos": [
+      [
+       1.5,
+       "jarra"
+      ]
+     ]
+    },
+    {
+     "id": "patata_s",
+     "x": 190,
+     "y": 1300,
+     "escala": 0.38,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "rabano",
+     "x": 540,
+     "y": 1330,
+     "escala": 0.36,
+     "pose": "reposo"
+    },
+    {
+     "id": "zanahoria_s",
+     "x": 890,
+     "y": 1300,
+     "escala": 0.38,
+     "mira": "izq",
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "berenjena",
+     "texto": "Alguien de esta mesa me está robando.",
+     "vel": 1.02
+    },
+    {
+     "quien": "berenjena",
+     "texto": "En el postre digo quién.",
+     "vel": 0.92,
+     "espera": 0.3
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "titulo": true,
+   "camara": "acerca"
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "patata_s",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "pose": "nervios",
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "patata_s",
+     "texto": "¿Y... cuánto falta para el postre?",
+     "vel": 1.0,
+     "espera": 0.2
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "glup",
+     0.05
+    ]
+   ]
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "patata_s",
+     "x": 275,
+     "y": 1150,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "mano_pecho",
+     "salta": 0.1
+    },
+    {
+     "id": "berenjena",
+     "x": 800,
+     "y": 1130,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "patata_s",
+     "texto": "¡Vale, suegra! ¡Le vendí el coche!",
+     "vel": 1.22,
+     "espera": 0.1
+    },
+    {
+     "quien": "berenjena",
+     "texto": "¿Qué coche?",
+     "vel": 0.92,
+     "espera": 0.5
+    }
+   ],
+   "musica": "accion",
+   "efectos": [
+    [
+     "golpe",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.45,
+   "actores": [
+    {
+     "id": "zanahoria",
+     "x": 275,
+     "y": 1150,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "nervios"
+    },
+    {
+     "id": "berenjena",
+     "x": 800,
+     "y": 1130,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "zanahoria",
+     "texto": "Mamá... yo alquilo tu habitación.",
+     "vel": 1.05,
+     "espera": 0.1
+    },
+    {
+     "quien": "berenjena",
+     "texto": "¡Si duermo ahí!",
+     "vel": 1.12,
+     "espera": 0.25
+    },
+    {
+     "quien": "zanahoria",
+     "texto": "Por horas.",
+     "vel": 0.85,
+     "espera": 0.5
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "rabano",
+     "x": 275,
+     "y": 1180,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "mano_pecho"
+    },
+    {
+     "id": "berenjena_s",
+     "x": 800,
+     "y": 1130,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "cara"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "rabano",
+     "texto": "Abuela, yo empeñé tus dientes.",
+     "vel": 1.08,
+     "espera": 0.1
+    },
+    {
+     "quien": "berenjena_s",
+     "texto": "¿Y estos de quién son?",
+     "vel": 1.05,
+     "espera": 0.45
+    },
+    {
+     "quien": "rabano",
+     "texto": "Del abuelo.",
+     "vel": 0.85,
+     "espera": 0.5
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "berenjena",
+     "x": 540,
+     "y": 1010,
+     "escala": 0.66,
+     "pose": "jarra"
+    },
+    {
+     "id": "campana",
+     "x": 540,
+     "y": 1560,
+     "escala": 0.74,
+     "delante": true,
+     "mueve": [
+      [
+       0,
+       1700,
+       1560
+      ],
+      [
+       0.35,
+       500,
+       1560
+      ],
+      [
+       0.5,
+       540,
+       1560
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "berenjena",
+     "texto": "El postre.",
+     "vel": 0.85,
+     "espera": 0.8
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "barrido",
+     0
+    ],
+    [
+     "toc",
+     0.4
+    ]
+   ],
+   "camara": "acerca"
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "berenjena",
+     "x": 540,
+     "y": 1010,
+     "escala": 0.66,
+     "pose": "jarra"
+    },
+    {
+     "id": "plato_f",
+     "x": 540,
+     "y": 1560,
+     "escala": 0.74,
+     "delante": true
+    },
+    {
+     "id": "tapa_c",
+     "x": 540,
+     "y": 1560,
+     "escala": 0.74,
+     "mueve": [
+      [
+       0,
+       540,
+       1560
+      ],
+      [
+       0.35,
+       540,
+       1560
+      ],
+      [
+       0.75,
+       540,
+       -400
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "berenjena",
+     "texto": "¿Lo veis? Me estaban robando el flan.",
+     "vel": 0.95,
+     "espera": 0.95
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "magia",
+     0.4
+    ],
+    [
+     "golpe",
+     0.8
+    ]
+   ]
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0,
+   "despues": 0,
+   "actores": [
+    {
+     "id": "patata_s",
+     "x": 195,
+     "y": 1200,
+     "escala": 0.43,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "zanahoria_s",
+     "x": 885,
+     "y": 1180,
+     "escala": 0.43,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "rabano",
+     "x": 540,
+     "y": 1190,
+     "escala": 0.44,
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [],
+   "musica": null,
+   "efectos": [
+    [
+     "glup",
+     0.35
+    ]
+   ],
+   "min": 1.0
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "berenjena_r",
+     "x": 540,
+     "y": 1120,
+     "escala": 0.78,
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "berenjena_r",
+     "texto": "Y ahora, os presento a mi novio.",
+     "vel": 0.98,
+     "espera": 0.1
+    }
+   ],
+   "musica": "boda",
+   "efectos": [
+    [
+     "timbre",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.15,
+   "actores": [
+    {
+     "id": "pepino",
+     "x": 540,
+     "y": 1090,
+     "escala": 0.8,
+     "pose": "mano_pecho",
+     "mueve": [
+      [
+       0,
+       1700,
+       1090
+      ],
+      [
+       0.28,
+       500,
+       1090
+      ],
+      [
+       0.42,
+       540,
+       1090
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pepino",
+     "texto": "Buenas noches, familia.",
+     "vel": 0.88,
+     "espera": 0.6
+    }
+   ],
+   "musica": "boda",
+   "efectos": [
+    [
+     "portazo",
+     0
+    ],
+    [
+     "magia",
+     0.4
+    ]
+   ],
+   "camara": "acerca"
+  },
+  {
+   "fondo": "restaurante",
+   "bx": 0.5,
+   "bz": 1.08,
+   "by": 0.48,
+   "blur": 7,
+   "encimera": 1500,
+   "color_encimera": [
+    128,
+    160,
+    196
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "zanahoria_s",
+     "x": 275,
+     "y": 1150,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "cara"
+    },
+    {
+     "id": "pepino",
+     "x": 800,
+     "y": 1100,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "zanahoria_s",
+     "texto": "¡¿Tú?!",
+     "vel": 1.1,
+     "espera": 0.35
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "trueno",
+     0.3
+    ]
+   ],
+   "camara": "golpe",
+   "sacude": 10
+  }
+ ],
+ "cartela": {
+  "pregunta": "¿De qué lo conoce la hija?",
+  "etiquetas": [
+   "A: ES SU EX",
+   "B: ES SU JEFE"
+  ],
+  "actores": [
+   {
+    "id": "pepino",
+    "fondo": "restaurante",
+    "pose": "mano_pecho",
+    "escala": 0.54
+   },
+   {
+    "id": "zanahoria_s",
+    "fondo": "restaurante",
+    "pose": "cara",
+    "escala": 0.52
+   }
+  ],
+  "dura": 2
+ }
+}

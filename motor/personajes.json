@@ -1000,5 +1000,138 @@
   },
   "vaiven": 0,
   "ancho": 1.0
+ },
+ "berenjena": {
+  "voz": {
+   "sid": 0,
+   "tono": 0.97,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.55
+  ]
+ },
+ "berenjena_s": {
+  "voz": {
+   "sid": 0,
+   "tono": 0.97,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.55
+  ],
+  "piel": "berenjena"
+ },
+ "berenjena_r": {
+  "voz": {
+   "sid": 0,
+   "tono": 0.97,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.55
+  ],
+  "piel": "berenjena"
+ },
+ "zanahoria": {
+  "voz": {
+   "sid": 2,
+   "tono": 1.06,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.82,
+   -0.3
+  ]
+ },
+ "zanahoria_s": {
+  "voz": {
+   "sid": 2,
+   "tono": 1.06,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.82,
+   -0.3
+  ],
+  "piel": "zanahoria"
+ },
+ "patata": {
+  "voz": {
+   "sid": 6,
+   "tono": 1.0,
+   "vel": 1.02,
+   "fx": ""
+  },
+  "brazos": [
+   1.02,
+   -0.5
+  ]
+ },
+ "patata_s": {
+  "voz": {
+   "sid": 6,
+   "tono": 1.0,
+   "vel": 1.02,
+   "fx": ""
+  },
+  "brazos": [
+   1.02,
+   -0.5
+  ],
+  "piel": "patata"
+ },
+ "rabano": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.14,
+   "vel": 1.05,
+   "fx": ""
+  },
+  "brazos": [
+   0.88,
+   -0.35
+  ]
+ },
+ "pepino": {
+  "voz": {
+   "sid": 3,
+   "tono": 0.95,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.35
+  ]
+ },
+ "campana": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "plato_f": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "tapa_c": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
  }
 }

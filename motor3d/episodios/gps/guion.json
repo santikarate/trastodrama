@@ -1,0 +1,417 @@
+{
+ "titulo": "El GPS",
+ "voces": {
+  "n": {
+   "sid": 4,
+   "vel": 1.02,
+   "tono": 1
+  },
+  "g": {
+   "sid": 2,
+   "vel": 1.0,
+   "tono": 1.04
+  },
+  "y": {
+   "sid": 5,
+   "vel": 1.05,
+   "tono": 1.0
+  },
+  "e": {
+   "sid": 0,
+   "vel": 1.0,
+   "tono": 1.1
+  }
+ },
+ "planos": [
+  {
+   "n": "gancho",
+   "sitio": "propio",
+   "suby": 1640,
+   "lineas": [
+    {
+     "id": "n1",
+     "espera": 0.1,
+     "texto": "Un GPS aguantó diez años sin que le hicieran caso.",
+     "trozos": [
+      [
+       "Un GPS aguantó diez años sin que le hicieran caso.",
+       1.05,
+       0.25
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "espera": 0.0,
+     "texto": "Anoche se vengó.",
+     "trozos": [
+      [
+       "Anoche se vengó.",
+       0.88,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.3,
+   "musica": "tension",
+   "efectos": [
+    [
+     "motor",
+     0,
+     3
+    ],
+    [
+     "golpe",
+     "n2"
+    ]
+   ]
+  },
+  {
+   "n": "avisa",
+   "sitio": "propio",
+   "suby": 1640,
+   "lineas": [
+    {
+     "id": "g1",
+     "espera": 0.05,
+     "texto": "En cien metros, gire a la derecha.",
+     "trozos": [
+      [
+       "En cien metros, gire a la derecha.",
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "y1",
+     "espera": 0.25,
+     "texto": "Calla. Yo sé un atajo.",
+     "trozos": [
+      [
+       "Calla. Yo sé un atajo.",
+       1.12,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.1,
+   "musica": "comica",
+   "efectos": [
+    [
+     "boton",
+     0
+    ]
+   ]
+  },
+  {
+   "n": "cruce",
+   "sitio": "propio",
+   "suby": 1500,
+   "lineas": [
+    {
+     "id": "g2",
+     "espera": 0.5,
+     "texto": "¡A la derecha!",
+     "trozos": [
+      [
+       "¡A la derecha!",
+       1.18,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.9,
+   "musica": "comica",
+   "efectos": [
+    [
+     "motor",
+     0,
+     2
+    ],
+    [
+     "barrido",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": "callate",
+   "sitio": "propio",
+   "suby": 1640,
+   "lineas": [
+    {
+     "id": "y2",
+     "espera": 0.05,
+     "texto": "¡Que me sé el camino!",
+     "trozos": [
+      [
+       "¡Que me sé el camino!",
+       1.2,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "g3",
+     "espera": 0.45,
+     "texto": "Pues muy bien.",
+     "trozos": [
+      [
+       "Pues muy bien.",
+       0.85,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.55,
+   "efectos": [
+    [
+     "golpe",
+     "y2"
+    ],
+    [
+     "apagon",
+     "g3+1.0"
+    ]
+   ]
+  },
+  {
+   "n": "campo",
+   "sitio": "propio",
+   "lineas": [],
+   "cola": 1.9,
+   "musica": "noche",
+   "efectos": [
+    [
+     "motor",
+     0,
+     1.8
+    ],
+    [
+     "plof",
+     0.5
+    ],
+    [
+     "plof",
+     1.1
+    ]
+   ]
+  },
+  {
+   "n": "borde",
+   "sitio": "propio",
+   "suby": 1560,
+   "lineas": [
+    {
+     "id": "y3",
+     "espera": 0.55,
+     "texto": "¿Dónde estamos?",
+     "trozos": [
+      [
+       "¿Dónde estamos?",
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "g4",
+     "espera": 0.5,
+     "texto": "En tu atajo.",
+     "trozos": [
+      [
+       "En tu atajo.",
+       0.85,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.55,
+   "musica": "tension",
+   "efectos": [
+    [
+     "barrido",
+     0
+    ],
+    [
+     "golpe_alto",
+     0.2
+    ]
+   ]
+  },
+  {
+   "n": "razon",
+   "sitio": "propio",
+   "suby": 1640,
+   "lineas": [
+    {
+     "id": "y4",
+     "espera": 0.1,
+     "texto": "Vale... tenías razón.",
+     "trozos": [
+      [
+       "Vale... tenías razón.",
+       0.92,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "g5",
+     "espera": 0.4,
+     "texto": "Repítelo, que lo grabo.",
+     "trozos": [
+      [
+       "Repítelo, que lo grabo.",
+       1.02,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "y5",
+     "espera": 0.3,
+     "texto": "¡Tenías razón!",
+     "trozos": [
+      [
+       "¡Tenías razón!",
+       1.22,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.25,
+   "musica": "comica",
+   "efectos": [
+    [
+     "ding",
+     "g5+1.3"
+    ]
+   ]
+  },
+  {
+   "n": "llega",
+   "sitio": "propio",
+   "suby": 1560,
+   "lineas": [
+    {
+     "id": "g6",
+     "espera": 0.25,
+     "texto": "Ha llegado a su destino.",
+     "trozos": [
+      [
+       "Ha llegado a su destino.",
+       0.98,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.2,
+   "musica": "suave",
+   "efectos": [
+    [
+     "motor",
+     0,
+     1.5
+    ],
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "n": "puerta",
+   "sitio": "propio",
+   "suby": 1560,
+   "lineas": [
+    {
+     "id": "e1",
+     "espera": 0.55,
+     "texto": "¿Paco?",
+     "trozos": [
+      [
+       "¿Paco?",
+       0.92,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.35,
+   "musica": "suave",
+   "efectos": [
+    [
+     "timbre",
+     0
+    ],
+    [
+     "portazo",
+     0.35
+    ]
+   ]
+  },
+  {
+   "n": "ex",
+   "sitio": "propio",
+   "suby": 1640,
+   "lineas": [
+    {
+     "id": "y6",
+     "espera": 0.1,
+     "texto": "¡Esta es la casa de mi ex!",
+     "trozos": [
+      [
+       "¡Esta es la casa de mi ex!",
+       1.15,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 0.25,
+   "musica": "tension",
+   "efectos": [
+    [
+     "trueno",
+     0
+    ]
+   ]
+  },
+  {
+   "n": "fin",
+   "sitio": "propio",
+   "suby": 1300,
+   "lineas": [
+    {
+     "id": "g7",
+     "espera": 0.35,
+     "texto": "Yo también sé un atajo.",
+     "trozos": [
+      [
+       "Yo también sé un atajo.",
+       0.88,
+       0
+      ]
+     ]
+    }
+   ],
+   "cola": 2.1,
+   "musica": "comica",
+   "efectos": [
+    [
+     "arpegio",
+     "g7+1.5"
+    ]
+   ]
+  }
+ ]
+}

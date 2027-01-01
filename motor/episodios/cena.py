@@ -1,0 +1,20 @@
+# genera cena_01:  python3 cena.py
+import json,os
+RE=dict(fondo='restaurante',bx=.5,bz=1.08,by=.48,blur=7,encimera=1500,color_encimera=[128,160,196])
+S=[]
+def guardar(n,E): json.dump(E,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'cena_%02d.json'%n),'w'),ensure_ascii=False,indent=1); S.clear()
+def a(id,x,y=1150,e=.62,**k): return dict(id=id,x=x,y=y,escala=e,**k)
+def l(q,t,v=1,e=0,**k): return dict(quien=q,texto=t,vel=v,**({'espera':e} if e else {}),**k)
+def esc(ac,li,an=.1,de=.2,mu='comica',ef=(),**k): S.append(dict(RE,antes=an,despues=de,actores=ac,lineas=li,musica=mu,efectos=[list(x) for x in ef],**k))
+esc([a('berenjena',540,830,.62,pose='senala_d',gestos=[[1.5,'jarra']]),a('patata_s',190,1300,.38,mira='der',pose='reposo'),a('rabano',540,1330,.36,pose='reposo'),a('zanahoria_s',890,1300,.38,mira='izq',pose='reposo')],[l('berenjena','Alguien de esta mesa me está robando.',1.02),l('berenjena','En el postre digo quién.',.92,.3)],mu='tension',ef=[('golpe',0)],titulo=True,camara='acerca',de=.25)
+esc([a('patata_s',540,1130,.80,pose='nervios',tiembla=3)],[l('patata_s','¿Y... cuánto falta para el postre?',1.0,.2)],ef=[('glup',.05)],de=.25)
+esc([a('patata_s',275,1150,.56,mira='der',pose='mano_pecho',salta=.1),a('berenjena',800,1130,.56,mira='izq',pose='jarra')],[l('patata_s','¡Vale, suegra! ¡Le vendí el coche!',1.22,.1),l('berenjena','¿Qué coche?',.92,.5)],mu='accion',ef=[('golpe',.1)],de=.45)
+esc([a('zanahoria',275,1150,.56,mira='der',pose='nervios'),a('berenjena',800,1130,.56,mira='izq',pose='jarra')],[l('zanahoria','Mamá... yo alquilo tu habitación.',1.05,.1),l('berenjena','¡Si duermo ahí!',1.12,.25),l('zanahoria','Por horas.',.85,.5)],ef=[],de=.45)
+esc([a('rabano',275,1180,.54,mira='der',pose='mano_pecho'),a('berenjena_s',800,1130,.56,mira='izq',pose='cara')],[l('rabano','Abuela, yo empeñé tus dientes.',1.08,.1),l('berenjena_s','¿Y estos de quién son?',1.05,.45),l('rabano','Del abuelo.',.85,.5)],de=.5)
+esc([a('berenjena',540,1010,.66,pose='jarra'),a('campana',540,1560,.74,delante=True,mueve=[[0,1700,1560],[.35,500,1560],[.5,540,1560]])],[l('berenjena','El postre.',.85,.8)],mu='tension',ef=[('barrido',0),('toc',.4)],de=.35,camara='acerca')
+esc([a('berenjena',540,1010,.66,pose='jarra'),a('plato_f',540,1560,.74,delante=True),a('tapa_c',540,1560,.74,mueve=[[0,540,1560],[.35,540,1560],[.75,540,-400]])],[l('berenjena','¿Lo veis? Me estaban robando el flan.',.95,.95)],mu='tension',ef=[('magia',.4),('golpe',.8)],de=.35)
+esc([a('patata_s',195,1200,.43,mira='der',pose='reposo'),a('zanahoria_s',885,1180,.43,mira='izq',pose='reposo'),a('rabano',540,1190,.44,pose='reposo')],[],mu=None,ef=[('glup',.35)],an=0,de=0,min=1.0)
+esc([a('berenjena_r',540,1120,.78,pose='mano_pecho')],[l('berenjena_r','Y ahora, os presento a mi novio.',.98,.1)],mu='boda',ef=[('timbre',0)],de=.15)
+esc([a('pepino',540,1090,.80,pose='mano_pecho',mueve=[[0,1700,1090],[.28,500,1090],[.42,540,1090]])],[l('pepino','Buenas noches, familia.',.88,.6)],mu='boda',ef=[('portazo',0),('magia',.4)],de=.15,camara='acerca')
+esc([a('zanahoria_s',275,1150,.56,mira='der',pose='cara'),a('pepino',800,1100,.56,mira='izq',pose='mano_pecho')],[l('zanahoria_s','¡¿Tú?!',1.1,.35)],mu='tension',ef=[('trueno',.3)],de=.5,camara='golpe',sacude=10)
+guardar(1,dict(serie='La cena',titulo='Capítulo 1: El postre',gancho='¿Quién me roba?',escenas=list(S) or S,cartela=dict(pregunta='¿De qué lo conoce la hija?',etiquetas=['A: ES SU EX','B: ES SU JEFE'],actores=[dict(id='pepino',fondo='restaurante',pose='mano_pecho',escala=.54),dict(id='zanahoria_s',fondo='restaurante',pose='cara',escala=.52)],dura=2)))
