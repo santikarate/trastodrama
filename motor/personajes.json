@@ -748,5 +748,151 @@
    "fx": ""
   },
   "ancho": 1.2
+ },
+ "pera": {
+  "voz": {
+   "sid": 2,
+   "tono": 0.97,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.55
+  ]
+ },
+ "pera_n": {
+  "voz": {
+   "sid": 2,
+   "tono": 0.97,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.55
+  ],
+  "piel": "pera"
+ },
+ "perajoven": {
+  "voz": {
+   "sid": 2,
+   "tono": 1.08,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.55
+  ],
+  "piel": "pera"
+ },
+ "kiwi": {
+  "voz": {
+   "sid": 3,
+   "tono": 1.02,
+   "vel": 1.05,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.45
+  ]
+ },
+ "kiwi_s": {
+  "voz": {
+   "sid": 3,
+   "tono": 1.02,
+   "vel": 1.05,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.45
+  ],
+  "piel": "kiwi"
+ },
+ "jardinero": {
+  "voz": {
+   "sid": 6,
+   "tono": 0.97,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.45
+  ],
+  "piel": "kiwi"
+ },
+ "uva": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.08,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.5
+  ]
+ },
+ "uva_s": {
+  "voz": {
+   "sid": 8,
+   "tono": 1.08,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.5
+  ],
+  "piel": "uva"
+ },
+ "sandia": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.0,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.45
+  ]
+ },
+ "sandia_s": {
+  "voz": {
+   "sid": 5,
+   "tono": 1.0,
+   "vel": 1.0,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.45
+  ],
+  "piel": "sandia"
+ },
+ "papa": {
+  "voz": {
+   "sid": 9,
+   "tono": 0.9,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.45
+  ],
+  "piel": "sandia"
+ },
+ "sombrero": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 0.9
  }
 }
