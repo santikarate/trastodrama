@@ -51,7 +51,7 @@
   {
    "serie": "El calcetín perdido",
    "capitulo": 3,
-   "archivo": "videos/calcetin_03.mp4",
+   "archivo": "videos/calcetin_03_r.mp4",
    "fecha": "2027-01-02 18:00"
   },
   {
@@ -63,7 +63,7 @@
   {
    "serie": "Suelto: El cargador",
    "capitulo": 0,
-   "archivo": "videos/suelto_cargador.mp4",
+   "archivo": "videos/suelto_cargador_r.mp4",
    "fecha": "2027-01-04 10:00"
   },
   {
@@ -101,14 +101,14 @@
   {
    "serie": "El mando",
    "capitulo": 2,
-   "archivo": "videos/mando_02.mp4",
+   "archivo": "videos/mando_02_r.mp4",
    "fecha": "2027-01-03 18:00",
    "apertura": "personaje"
   },
   {
    "serie": "El mando",
    "capitulo": 3,
-   "archivo": "videos/mando_03.mp4",
+   "archivo": "videos/mando_03_r.mp4",
    "fecha": "2027-01-05 18:00",
    "apertura": "personaje"
   },

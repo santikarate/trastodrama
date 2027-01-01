@@ -1,0 +1,548 @@
+{
+ "serie": "El calcetín perdido",
+ "titulo": "Capítulo 3: El rey Rayo",
+ "gancho": "¿Por qué no vuelve?",
+ "escenas": [
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 262,
+     "y": 1150,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "mano_pecho",
+     "gestos": [
+      [
+       1.2,
+       "tu_d"
+      ]
+     ]
+    },
+    {
+     "id": "sock_rey",
+     "x": 812,
+     "y": 1150,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡Hermano! ¡Te fuiste de casa sin decir nada!",
+     "vel": 1.15
+    }
+   ],
+   "titulo": true,
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_rey",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "gestos": [
+      [
+       0.2,
+       "habla1"
+      ],
+      [
+       1.5,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_rey",
+     "texto": "Y no pienso volver.",
+     "vel": 0.9
+    },
+    {
+     "quien": "sock_rey",
+     "texto": "Allí me pisan. Aquí me aplauden.",
+     "vel": 1.05,
+     "espera": 0.25
+    }
+   ],
+   "bx": 0.5,
+   "musica": "boda"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 262,
+     "y": 1150,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "mano_pecho",
+     "gestos": [
+      [
+       1.6,
+       "reposo"
+      ]
+     ]
+    },
+    {
+     "id": "sock_rey",
+     "x": 812,
+     "y": 1150,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "jarra",
+     "gestos": [
+      [
+       2.0,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡Pero somos una pareja!",
+     "vel": 1.15
+    },
+    {
+     "quien": "sock_rey",
+     "texto": "Una pareja que huele a pies.",
+     "vel": 0.9,
+     "espera": 0.3
+    }
+   ],
+   "musica": "comica"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 300,
+     "y": 1150,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "nervios",
+     "tiembla": 3,
+     "mueve": [
+      [
+       0,
+       -250,
+       1150
+      ],
+      [
+       0.35,
+       420,
+       1150
+      ]
+     ]
+    },
+    {
+     "id": "sock_rey",
+     "x": 760,
+     "y": 1150,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "susto",
+     "mueve": [
+      [
+       0,
+       700,
+       1150
+      ],
+      [
+       0.35,
+       700,
+       1150
+      ],
+      [
+       0.55,
+       850,
+       1150
+      ],
+      [
+       1.0,
+       740,
+       1150
+      ],
+      [
+       1.4,
+       830,
+       1150
+      ]
+     ],
+     "tiembla": 3
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¡Pues te llevo a rastras!",
+     "vel": 1.25,
+     "espera": 0.3
+    },
+    {
+     "quien": "sock_rey",
+     "texto": "¡Guardias! ¡Guardias!",
+     "vel": 1.3,
+     "espera": 0.1
+    }
+   ],
+   "musica": "accion",
+   "camara": "golpe",
+   "sacude": 10,
+   "efectos": [
+    [
+     "barrido",
+     0
+    ],
+    [
+     "patada",
+     0.38
+    ]
+   ]
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "jarra",
+     "desde": 1500,
+     "tarda": 0.5
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "Solo estoy yo.",
+     "vel": 0.9,
+     "espera": 0.6
+    }
+   ],
+   "bx": 0.6,
+   "musica": "comica",
+   "efectos": [
+    [
+     "plof",
+     0.5
+    ]
+   ]
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.4,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.2,
+       "mano_pecho"
+      ],
+      [
+       2.0,
+       "nervios"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "Si vuelvo sin ti... me tiran a la basura.",
+     "vel": 0.92
+    }
+   ],
+   "bx": 0.35,
+   "musica": "triste"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_rey",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.8,
+     "pose": "susto"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_rey",
+     "texto": "¡¿A la basura?!",
+     "vel": 1.15
+    }
+   ],
+   "bx": 0.5,
+   "camara": "golpe",
+   "efectos": [
+    [
+     "suspiro",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "jarra",
+     "gestos": [
+      [
+       1.3,
+       "plan"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "Es la ley de arriba. Calcetín solo, calcetín fuera.",
+     "vel": 0.95
+    }
+   ],
+   "bx": 0.6,
+   "musica": "triste"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.7,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 185,
+     "y": 1370,
+     "escala": 0.4,
+     "suelo": 1615,
+     "mira": "der",
+     "pose": "nervios",
+     "boca": "O"
+    },
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1370,
+     "escala": 0.4,
+     "suelo": 1615,
+     "pose": "arriba"
+    },
+    {
+     "id": "sock_rey",
+     "x": 890,
+     "y": 1370,
+     "escala": 0.4,
+     "suelo": 1615,
+     "mira": "izq",
+     "pose": "nervios",
+     "boca": "O"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "¡La puerta se va a cerrar!",
+     "vel": 1.2
+    }
+   ],
+   "blur": 0,
+   "bz": 1.0,
+   "by": 0.5,
+   "camara": "quieta",
+   "sacude": 9,
+   "sacude_todo": true,
+   "efectos": [
+    [
+     "timbre",
+     0.05
+    ],
+    [
+     "timbre",
+     0.75
+    ],
+    [
+     "patada",
+     0.4
+    ]
+   ],
+   "musica": "accion"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.25,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "gestos": [
+      [
+       0.15,
+       "abre"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¿Y cuándo se vuelve a abrir?",
+     "vel": 1.15
+    }
+   ],
+   "bx": 0.35,
+   "musica": "accion",
+   "sacude": 4,
+   "sacude_todo": true
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.45,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "sock_verde",
+     "x": 540,
+     "y": 1070,
+     "escala": 0.86,
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.8,
+       "mano_pecho"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock_verde",
+     "texto": "Para ti... nunca más.",
+     "vel": 0.85
+    }
+   ],
+   "bx": 0.6,
+   "camara": "golpe",
+   "efectos": [
+    [
+     "golpe_mas",
+     0
+    ]
+   ],
+   "musica": "tension"
+  },
+  {
+   "fondo": "calcetilandia",
+   "antes": 0.35,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "sock",
+     "x": 262,
+     "y": 1150,
+     "escala": 0.62,
+     "mira": "der",
+     "pose": "nervios",
+     "gestos": [
+      [
+       0.8,
+       "tu_d"
+      ]
+     ]
+    },
+    {
+     "id": "sock_rey",
+     "x": 812,
+     "y": 1150,
+     "escala": 0.6,
+     "mira": "izq",
+     "pose": "nervios",
+     "gestos": [
+      [
+       1.7,
+       "cara"
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sock",
+     "texto": "¿Vienes conmigo... o te quedas de rey?",
+     "vel": 1.0
+    }
+   ],
+   "musica": "accion",
+   "sacude": 4,
+   "sacude_todo": true
+  }
+ ],
+ "cartela": {
+  "etiquetas": [
+   "A: VUELVE",
+   "B: SE QUEDA"
+  ],
+  "pregunta": "¿Qué hará Rayo?",
+  "actores": [
+   {
+    "id": "sock",
+    "fondo": "calcetilandia",
+    "pose": "nervios",
+    "escala": 0.68
+   },
+   {
+    "id": "sock_rey",
+    "fondo": "calcetilandia",
+    "pose": "cara",
+    "escala": 0.45
+   }
+  ],
+  "dura": 2
+ }
+}

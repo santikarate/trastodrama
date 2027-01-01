@@ -49,7 +49,7 @@ Cuatro cambios para todo vídeo nuevo, también los de Raromundi. Los ya program
 **Duración:** 35 a 43 s en las microseries y 30 a 40 s en los sueltos. *El despertador* (52 s) se ve menos entero que los de 38 a 43: si algo se puede quitar, se quita.
 **Lo que se queda de *El despertador*:** cámara que se mueve, planos generales para situar y primeros planos para reaccionar, subtítulos cortos y, en los sueltos, una frase que toque la vida del que mira y una última imagen que enlace con la primera. En las microseries manda el voto final.
 **Para aprender:** apunta en `estado.json`, en cada vídeo nuevo, `"apertura": "narrador"` o `"personaje"`. Con pocos vídeos esto son pistas, no reglas demostradas.
-Las series ya empezadas conservan personajes, diseño y motor. Lo ya programado no se rehace.
+Las series ya empezadas conservan personajes, diseño y motor. Lo programado desde el 2 de enero de 2027 se está sustituyendo por versiones adaptadas (archivos terminados en `_r`); eso lo hace el hilo «analizar cuentas», no la tarea diaria.
 
 **Qué motor:** todo con `motor/trasto.py` y su estilo de caras grandes, también los sueltos nuevos (el dueño rechazó el 30-12-2026 dos vídeos hechos con `motor3d`). Modelo de suelto: `suelto_nevera.json`, `suelto_croqueta.json` y `suelto_taper.json`, de 34 a 38 s, generados con `motor/episodios/sueltos3.py`.
 
