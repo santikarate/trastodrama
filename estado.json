@@ -139,6 +139,34 @@
    "archivo": "videos/suelto_taper.mp4",
    "fecha": "2027-01-01 16:00",
    "apertura": "personaje"
+  },
+  {
+   "serie": "La herencia",
+   "capitulo": 1,
+   "archivo": "videos/herencia_01.mp4",
+   "fecha": "2027-01-08 18:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "La herencia",
+   "capitulo": 2,
+   "archivo": "videos/herencia_02.mp4",
+   "fecha": "2027-01-10 18:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "La herencia",
+   "capitulo": 3,
+   "archivo": "videos/herencia_03.mp4",
+   "fecha": "2027-01-12 18:00",
+   "apertura": "personaje"
+  },
+  {
+   "serie": "La herencia",
+   "capitulo": 4,
+   "archivo": "videos/herencia_04.mp4",
+   "fecha": "2027-01-14 18:00",
+   "apertura": "personaje"
   }
  ],
  "orden_siguiente": [
@@ -147,7 +175,7 @@
   "Amor Maduro 6 (FIN)",
   "Serie nueva, capítulo 1 (ideas en BIBLIA.md; con el estilo nuevo)"
  ],
- "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Sueltos extra: 3 o 4 por semana a las 13:00; los hace otro hilo, no la tarea diaria (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): hecha entera y programada (31-12, 3-1, 5-1 y 7-1 a las 18:00). La tarea diaria hace los días libres con orden_siguiente. Los capítulos que quedan de El calcetín perdido y Amor Maduro llevan ya el estilo nuevo de GUIA.md (apartado «Estilo de todos los capítulos nuevos»).",
+ "notas": "Al acabar una serie, empieza otra de las ideas de BIBLIA.md o una nueva. No todo ha de ser amor ni fruta. Sueltos extra: 3 o 4 por semana a las 13:00; los hace otro hilo, no la tarea diaria (ver GUIA.md). \"votos\": el dueño dice qué opción ha ganado, por ejemplo {\"Amor Maduro 4\": \"A\"}. El calcetín perdido 4 no puede salir antes del 3-1-2027: el capítulo 3 sale el 2-1-2027 a las 18:00. Serie El mando (4 capítulos): hecha entera y programada (31-12, 3-1, 5-1 y 7-1 a las 18:00). La tarea diaria hace los días libres con orden_siguiente. Los capítulos que quedan de El calcetín perdido y Amor Maduro llevan ya el estilo nuevo de GUIA.md (apartado «Estilo de todos los capítulos nuevos»). Serie La herencia (4 capítulos): hecha entera y programada (8, 10, 12 y 14 de enero a las 18:00); la tarea diaria no la toca.",
  "publicacion": "mixta",
  "sueltos_pendientes": [],
  "votos": {}

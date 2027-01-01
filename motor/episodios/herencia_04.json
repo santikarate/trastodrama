@@ -1,0 +1,576 @@
+{
+ "serie": "La herencia",
+ "titulo": "Capítulo 4: La caja",
+ "gancho": "¡A por el dinero!",
+ "escenas": [
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "uva",
+     "x": 275,
+     "y": 1190,
+     "escala": 0.52,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "kiwi",
+     "x": 800,
+     "y": 1190,
+     "escala": 0.52,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "pala",
+     "x": 540,
+     "y": 1230,
+     "escala": 0.62,
+     "mueve": [
+      [
+       0,
+       540,
+       1230
+      ],
+      [
+       0.3,
+       540,
+       1330
+      ],
+      [
+       0.6,
+       540,
+       1200
+      ],
+      [
+       0.9,
+       540,
+       1330
+      ],
+      [
+       1.2,
+       540,
+       1200
+      ],
+      [
+       1.5,
+       540,
+       1330
+      ],
+      [
+       1.8,
+       540,
+       1230
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "kiwi",
+     "texto": "¡Cava más rápido, que viene mamá!",
+     "vel": 1.2
+    },
+    {
+     "quien": "pera",
+     "texto": "Ya estoy aquí.",
+     "vel": 0.88,
+     "espera": 0.4
+    }
+   ],
+   "musica": "noche",
+   "efectos": [
+    [
+     "plof",
+     0.3
+    ],
+    [
+     "plof",
+     0.9
+    ],
+    [
+     "plof",
+     1.5
+    ]
+   ],
+   "titulo": true
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "pera",
+     "x": 265,
+     "y": 1150,
+     "escala": 0.54,
+     "mira": "der",
+     "pose": "jarra"
+    },
+    {
+     "id": "jardinero",
+     "x": 800,
+     "y": 1190,
+     "escala": 0.54,
+     "mira": "izq",
+     "pose": "mano_pecho",
+     "mueve": [
+      [
+       0,
+       1500,
+       1190
+      ],
+      [
+       0.25,
+       780,
+       1190
+      ],
+      [
+       0.38,
+       800,
+       1190
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pera",
+     "texto": "¿Y tú qué haces aquí?",
+     "vel": 1.05,
+     "espera": 0.2
+    },
+    {
+     "quien": "jardinero",
+     "texto": "Soy el único que sabe cavar.",
+     "vel": 0.95,
+     "espera": 0.25
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "sandia",
+     "x": 190,
+     "y": 900,
+     "escala": 0.4,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "pera",
+     "x": 890,
+     "y": 880,
+     "escala": 0.42,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "uva",
+     "x": 540,
+     "y": 870,
+     "escala": 0.4,
+     "pose": "reposo"
+    },
+    {
+     "id": "ataud",
+     "x": 540,
+     "y": 1330,
+     "escala": 0.74,
+     "mueve": [
+      [
+       0,
+       540,
+       2300
+      ],
+      [
+       0.45,
+       540,
+       1260
+      ],
+      [
+       0.6,
+       540,
+       1330
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sandia",
+     "texto": "¡Es mía!",
+     "vel": 1.2,
+     "espera": 0.5
+    },
+    {
+     "quien": "uva",
+     "texto": "¡Es mía!",
+     "vel": 1.2
+    },
+    {
+     "quien": "pera",
+     "texto": "¡Era mi marido!",
+     "vel": 1.15
+    }
+   ],
+   "musica": "accion",
+   "efectos": [
+    [
+     "plof",
+     0.4
+    ],
+    [
+     "golpe",
+     0.5
+    ]
+   ],
+   "sacude": 6
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "uva_s",
+     "x": 190,
+     "y": 800,
+     "escala": 0.38,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "sandia_s",
+     "x": 890,
+     "y": 800,
+     "escala": 0.38,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "kiwi_s",
+     "x": 540,
+     "y": 770,
+     "escala": 0.4,
+     "pose": "reposo"
+    },
+    {
+     "id": "ataud_ab",
+     "x": 540,
+     "y": 1330,
+     "escala": 0.74
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "kiwi_s",
+     "texto": "¿Y el dinero?",
+     "vel": 1.0,
+     "espera": 0.6
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "toc",
+     0.05
+    ]
+   ],
+   "camara": "acerca"
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.6,
+   "actores": [
+    {
+     "id": "factura",
+     "x": 540,
+     "y": 800,
+     "escala": 0.92,
+     "mueve": [
+      [
+       0,
+       540,
+       2300
+      ],
+      [
+       0.35,
+       540,
+       750
+      ],
+      [
+       0.5,
+       540,
+       800
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "uva",
+     "texto": "Entierro de lujo. Total... todo.",
+     "vel": 0.95,
+     "espera": 0.5
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "golpe",
+     2.3
+    ]
+   ]
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "papa",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.78,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "papa",
+     "texto": "Quería ver quién cavaba.",
+     "vel": 0.95,
+     "espera": 0.45
+    },
+    {
+     "quien": "papa",
+     "texto": "Todos.",
+     "vel": 0.8,
+     "espera": 0.6
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "trueno",
+     0
+    ]
+   ],
+   "flash": true
+  },
+  {
+   "fondo": "cementerio",
+   "bx": 0.5,
+   "bz": 1.05,
+   "by": 0.48,
+   "blur": 4,
+   "antes": 0.1,
+   "despues": 0.25,
+   "actores": [
+    {
+     "id": "sandia",
+     "x": 265,
+     "y": 1170,
+     "escala": 0.52,
+     "mira": "der",
+     "pose": "mano_pecho"
+    },
+    {
+     "id": "papa_r",
+     "x": 800,
+     "y": 1160,
+     "escala": 0.54,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "sandia",
+     "texto": "¿Y la casa?",
+     "vel": 1.05,
+     "espera": 0.1
+    },
+    {
+     "quien": "papa_r",
+     "texto": "Con su dueño.",
+     "vel": 0.88,
+     "espera": 0.35
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.15,
+   "by": 0.47,
+   "bx": 0.45,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 275,
+     "y": 1120,
+     "escala": 0.58,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "suegra",
+     "x": 800,
+     "y": 1150,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "suegra",
+     "texto": "¿Otro café, hijo?",
+     "vel": 0.95,
+     "espera": 0.3
+    },
+    {
+     "quien": "pine",
+     "texto": "Gracias, mamá.",
+     "vel": 0.95,
+     "espera": 0.2
+    }
+   ],
+   "musica": "boda",
+   "efectos": [
+    [
+     "timbre",
+     3.0
+    ]
+   ],
+   "rotulo": "MIENTRAS TANTO",
+   "rotulo_t": 92,
+   "rotulo_y": 330
+  },
+  {
+   "fondo": "door",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 6,
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "kiwi",
+     "x": 195,
+     "y": 1210,
+     "escala": 0.43,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "sandia",
+     "x": 885,
+     "y": 1200,
+     "escala": 0.43,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "uva",
+     "x": 540,
+     "y": 1180,
+     "escala": 0.46,
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "uva",
+     "texto": "Hola... hermano.",
+     "vel": 0.95,
+     "espera": 0.35
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "salon",
+   "bz": 1.15,
+   "by": 0.47,
+   "bx": 0.45,
+   "blur": 5,
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 540,
+     "y": 1110,
+     "escala": 0.8,
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "Lo siento. Soy hijo único.",
+     "vel": 0.9,
+     "espera": 0.5
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "portazo",
+     2.9
+    ]
+   ],
+   "camara": "acerca"
+  }
+ ],
+ "cartela": {
+  "sobre": true,
+  "texto": "FIN",
+  "pregunta": "Mándaselo a quien\nheredaría contigo",
+  "dura": 2
+ }
+}

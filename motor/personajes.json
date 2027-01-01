@@ -894,5 +894,111 @@
   },
   "vaiven": 0,
   "ancho": 0.9
+ },
+ "gemelo": {
+  "voz": {
+   "sid": 9,
+   "tono": 1.02,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.45
+  ],
+  "piel": "sandia"
+ },
+ "padrino": {
+  "voz": {
+   "sid": 7,
+   "tono": 0.9,
+   "vel": 0.92,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.5
+  ],
+  "piel": "uva"
+ },
+ "suegra": {
+  "voz": {
+   "sid": 0,
+   "tono": 1.02,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   0.95,
+   -0.6
+  ],
+  "piel": "pera"
+ },
+ "jardinero_s": {
+  "voz": {
+   "sid": 6,
+   "tono": 0.97,
+   "vel": 0.95,
+   "fx": ""
+  },
+  "brazos": [
+   0.92,
+   -0.45
+  ],
+  "piel": "kiwi"
+ },
+ "pine_s": {
+  "voz": {
+   "sid": 7,
+   "tono": 0.95,
+   "vel": 0.88,
+   "fx": ""
+  },
+  "brazos": [
+   0.8,
+   -0.62
+  ],
+  "piel": "pine"
+ },
+ "papa_r": {
+  "voz": {
+   "sid": 9,
+   "tono": 0.9,
+   "vel": 0.9,
+   "fx": ""
+  },
+  "brazos": [
+   1.0,
+   -0.45
+  ],
+  "piel": "sandia"
+ },
+ "ataud": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "ataud_ab": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "factura": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
+ },
+ "pala": {
+  "voz": {
+   "sid": 9
+  },
+  "vaiven": 0,
+  "ancho": 1.0
  }
 }

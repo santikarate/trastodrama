@@ -1,0 +1,528 @@
+{
+ "serie": "La herencia",
+ "titulo": "Capítulo 3: La suegra",
+ "gancho": "¿Con quién?",
+ "escenas": [
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "pera",
+     "x": 275,
+     "y": 1130,
+     "escala": 0.58,
+     "mira": "der",
+     "pose": "senala_d"
+    },
+    {
+     "id": "papa",
+     "x": 800,
+     "y": 1160,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pera",
+     "texto": "¡¿Me has engañado con otra?!",
+     "vel": 1.2
+    },
+    {
+     "quien": "papa",
+     "texto": "¿Y tú? Con tres.",
+     "vel": 0.92,
+     "espera": 0.35
+    }
+   ],
+   "musica": "accion",
+   "efectos": [
+    [
+     "golpe",
+     0
+    ]
+   ],
+   "titulo": true,
+   "camara": "golpe"
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "pera",
+     "x": 540,
+     "y": 1120,
+     "escala": 0.78,
+     "pose": "jarra"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pera",
+     "texto": "Pero los míos no eran de la familia.",
+     "vel": 1.0,
+     "espera": 0.25
+    }
+   ],
+   "musica": "comica",
+   "efectos": []
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "gemelo",
+     "x": 540,
+     "y": 1150,
+     "escala": 0.74,
+     "pose": "mano_pecho",
+     "mueve": [
+      [
+       0,
+       540,
+       2200
+      ],
+      [
+       0.3,
+       540,
+       1090
+      ],
+      [
+       0.45,
+       540,
+       1150
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "gemelo",
+     "texto": "Bueno...",
+     "vel": 0.85,
+     "espera": 0.6
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "plof",
+     0.1
+    ]
+   ]
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 275,
+     "y": 1120,
+     "escala": 0.58,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "papa",
+     "x": 800,
+     "y": 1160,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "nervios"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "¿Quién es mi madre?",
+     "vel": 1.0,
+     "espera": 0.1
+    },
+    {
+     "quien": "papa",
+     "texto": "Mi suegra.",
+     "vel": 0.85,
+     "espera": 0.6
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "trueno",
+     2.0
+    ]
+   ]
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.4,
+   "actores": [
+    {
+     "id": "pera_n",
+     "x": 275,
+     "y": 1130,
+     "escala": 0.56,
+     "mira": "der",
+     "pose": "mano_pecho",
+     "tiembla": 3
+    },
+    {
+     "id": "suegra",
+     "x": 800,
+     "y": 1150,
+     "escala": 0.56,
+     "mira": "izq",
+     "pose": "mano_pecho",
+     "mueve": [
+      [
+       0,
+       1500,
+       1150
+      ],
+      [
+       0.3,
+       780,
+       1150
+      ],
+      [
+       0.42,
+       800,
+       1150
+      ]
+     ]
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pera_n",
+     "texto": "¡¿Mamá?!",
+     "vel": 1.15,
+     "espera": 0.45
+    },
+    {
+     "quien": "suegra",
+     "texto": "Ay, hija. Lo nuestro viene de familia.",
+     "vel": 0.92,
+     "espera": 0.35
+    }
+   ],
+   "musica": "comica",
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ]
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.35,
+   "actores": [
+    {
+     "id": "jardinero",
+     "x": 195,
+     "y": 1210,
+     "escala": 0.44,
+     "mira": "der",
+     "pose": "reposo"
+    },
+    {
+     "id": "gemelo",
+     "x": 885,
+     "y": 1190,
+     "escala": 0.43,
+     "mira": "izq",
+     "pose": "reposo"
+    },
+    {
+     "id": "padrino",
+     "x": 540,
+     "y": 1170,
+     "escala": 0.46,
+     "pose": "reposo"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "padrino",
+     "texto": "Yo venía los martes.",
+     "vel": 1.0,
+     "espera": 0.3
+    },
+    {
+     "quien": "jardinero",
+     "texto": "Yo, los jueves.",
+     "vel": 1.0,
+     "espera": 0.15
+    },
+    {
+     "quien": "gemelo",
+     "texto": "Yo, cuando mi hermano viajaba.",
+     "vel": 0.95,
+     "espera": 0.25
+    }
+   ],
+   "musica": "comica",
+   "efectos": [],
+   "rotulo": "LOS TRES AMANTES",
+   "rotulo_t": 92,
+   "rotulo_y": 330
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.2,
+   "actores": [
+    {
+     "id": "kiwi",
+     "x": 540,
+     "y": 1150,
+     "escala": 0.76,
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "kiwi",
+     "texto": "Un momento. Si están todos vivos... ¿qué hay en la caja?",
+     "vel": 1.02,
+     "espera": 0.1
+    }
+   ],
+   "musica": "tension",
+   "efectos": [],
+   "camara": "acerca"
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.5,
+   "actores": [
+    {
+     "id": "papa_r",
+     "x": 540,
+     "y": 1130,
+     "escala": 0.78,
+     "pose": "mano_pecho"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "papa_r",
+     "texto": "El dinero.",
+     "vel": 0.82,
+     "espera": 0.6
+    }
+   ],
+   "musica": "tension",
+   "efectos": [
+    [
+     "magia",
+     0.5
+    ]
+   ]
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0,
+   "despues": 0.0,
+   "actores": [
+    {
+     "id": "kiwi",
+     "x": 540,
+     "y": 1150,
+     "escala": 0.74,
+     "pose": "reposo",
+     "mueve": [
+      [
+       0,
+       540,
+       1150
+      ],
+      [
+       0.55,
+       540,
+       1150
+      ],
+      [
+       0.85,
+       1700,
+       1150
+      ]
+     ]
+    }
+   ],
+   "lineas": [],
+   "musica": "accion",
+   "efectos": [
+    [
+     "barrido",
+     0.5
+    ]
+   ],
+   "min": 0.9
+  },
+  {
+   "fondo": "office",
+   "bx": 0.5,
+   "bz": 1.1,
+   "by": 0.47,
+   "blur": 8,
+   "encimera": 1500,
+   "color_encimera": [
+    34,
+    48,
+    88
+   ],
+   "antes": 0.1,
+   "despues": 0.3,
+   "actores": [
+    {
+     "id": "pine",
+     "x": 540,
+     "y": 1100,
+     "escala": 0.66,
+     "pose": "abre"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": "pine",
+     "texto": "¿Dónde va todo el mundo?",
+     "vel": 1.05,
+     "espera": 0.1
+    }
+   ],
+   "musica": "accion",
+   "efectos": [
+    [
+     "portazo",
+     0
+    ]
+   ]
+  }
+ ],
+ "cartela": {
+  "pregunta": "¿Quién llega antes al dinero?",
+  "etiquetas": [
+   "A: LOS HIJOS",
+   "B: LOS AMANTES"
+  ],
+  "actores": [
+   {
+    "id": "kiwi",
+    "fondo": "cementerio",
+    "pose": "jarra",
+    "escala": 0.56
+   },
+   {
+    "id": "jardinero",
+    "fondo": "cementerio",
+    "pose": "jarra",
+    "escala": 0.52
+   }
+  ],
+  "dura": 2
+ }
+}

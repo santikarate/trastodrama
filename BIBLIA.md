@@ -54,8 +54,10 @@ Un despertador salva a Paco trescientas veces y Paco lo tira por la ventana. Lo 
 - *La quinta vez* (31-12): huevo, leche y yogur intentan gustar a quien abre la nevera cada dos minutos. Llega una pizza y dura cuatro minutos. El yogur lleva desde octubre.
 - *El táper que no volvió* (1-1): vuelve a los tres años con otra tapa; la suya está con el film transparente, que se pega a cualquiera.
 
-## La herencia (serie nueva, PENDIENTE de aprobación: no programar ni continuar desde la tarea diaria)
-Frutas que viven como personas. Drama de telenovela: infidelidades, secretos, traiciones; nada sexual en pantalla. La hace el hilo «analizar cuentas».
-- **Personajes:** Doña Pera, la viuda (`pera`, `pera_n` nerviosa, `perajoven` en recuerdos); hijos: Kiwi (`kiwi`, `kiwi_s` susto), Uva (`uva`, `uva_s`), Sandía (`sandia`, `sandia_s`); Don Sandía, el padre (`papa`); el jardinero (`jardinero`); notario `pine`; objeto `sombrero`. Fondos `office` y `jardin`. Guion en `motor/episodios/herencia.py`.
-- **1, El testamento (hecho):** «Le dejo la casa a mi único hijo.» Son tres. Kiwi es del jardinero, Uva del padrino. Entra el padre, vivo. ¿A quién han enterrado? Él lleva el sombrero del jardinero: «De vacaciones.»
-- **2 a 4 (propuesta):** aparece el jardinero vivo y el hijo «clavadito» resulta ser del hermano gemelo del padre; padrino, jardinero y gemelo se encuentran en la misma mesa, no falta nadie, y el padre confiesa que en la caja está el dinero; final: la desentierran de noche y solo está la factura del entierro.
+## La herencia (4 capítulos, hecha y programada: 8, 10, 12 y 14-1-2027 a las 18:00)
+Frutas que viven como personas. Drama de telenovela: infidelidades, secretos, traiciones; nada sexual en pantalla. Aprobada por el dueño el 1-1-2027; según cómo funcione, se decide si las siguientes series van así.
+- **Personajes:** Doña Pera, la viuda (`pera`, `pera_n`, `perajoven`); hijos Kiwi, Uva y Sandía (`kiwi`, `uva`, `sandia`, con `_s` asustados); Don Sandía, el padre (`papa`, `papa_r` risueño); jardinero, gemelo, padrino, suegra; notario `pine`. Objetos `sombrero`, `ataud`, `ataud_ab`, `factura`, `pala`. Fondos `office`, `jardin`, `cementerio`, `salon`. Guion: `motor/episodios/herencia.py`.
+- **1, El testamento:** «Le dejo la casa a mi único hijo.» Son tres. Kiwi es del jardinero, Uva del padrino. Entra el padre, vivo.
+- **2, El gemelo:** el jardinero estaba en Benidorm; Sandía es hijo del hermano gemelo; el único hijo de verdad es el notario.
+- **3, La suegra:** la madre del notario es la suegra; están todos vivos y en la caja está el dinero.
+- **4, La caja (FIN):** la desentierran y solo está la factura del entierro. La casa es del notario: «Soy hijo único.»
