@@ -69,7 +69,7 @@
   {
    "serie": "Suelto: La vela celosa",
    "capitulo": 0,
-   "archivo": "videos/suelto_vela_celosa.mp4",
+   "archivo": "videos/suelto_vela_celosa_r.mp4",
    "fecha": "2027-01-11 10:00"
   },
   {
@@ -115,7 +115,7 @@
   {
    "serie": "El mando",
    "capitulo": 4,
-   "archivo": "videos/mando_04.mp4",
+   "archivo": "videos/mando_04_r.mp4",
    "fecha": "2027-01-07 18:00",
    "apertura": "personaje"
   },
@@ -129,7 +129,7 @@
   {
    "serie": "Suelto: La de la vergüenza",
    "capitulo": 0,
-   "archivo": "videos/suelto_croqueta.mp4",
+   "archivo": "videos/suelto_croqueta_r.mp4",
    "fecha": "2027-01-06 13:00",
    "apertura": "personaje"
   },
