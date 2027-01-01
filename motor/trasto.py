@@ -252,13 +252,13 @@ class Episodio:
         if e.get('funde'): a=min(1,max(0,(u-d+.35)/.35)); fr=cv2.convertScaleAbs(fr,alpha=1-a) if a else fr
         return fr
     def cartela(s,f,t):
-        C=s.E['cartela']; u=t-s.fin; out=[]
+        C=s.E['cartela']; u=t-s.fin; out=[]; z=min(1,C.get('dura',4.2)/(3.6 if C.get('sobre') else 4.2))  # cartela corta: todo entra antes
         if C.get('sobre'):   # final sobre la ultima escena, sin cartela partida
             fr=s.escena(s.E['escenas'][-1],f,t); k=lambda a:eout((u-a)/.3)
-            for a,x,sz,y in((.3,C.get('texto','FIN'),130,125),(.9,C.get('pregunta'),62,240)):
+            for a,x,sz,y in((.3*z,C.get('texto','FIN'),130,125),(.9*z,C.get('pregunta'),62,240)):
                 for j,z_ in enumerate((x or '').split('\n')):
                     if z_ and u>a: fr=over(fr,rotulo(z_,sz,(255,214,60) if sz>100 else (255,255,255),11),W/2,y+j*78,.8+.2*k(a),min(1,(u-a)/.25))
-            if u>1.6: fr=over(fr,etiqueta(C.get('seguir','Síguenos para saber más'),(225,20,70)),W/2,1500,(.7+.3*k(1.6))*(1+.02*math.sin(u*6)))
+            if u>1.6*z: fr=over(fr,etiqueta(C.get('seguir','Síguenos para saber más'),(225,20,70)),W/2,1500,(.7+.3*k(1.6*z))*(1+.02*math.sin(u*6)))
             return fr
         for k,ac in enumerate(C['actores']):
             ac.setdefault('_f',k*2.); ac.setdefault('_g',0); ac.setdefault('_k',[(0,ac.get('pose','reposo'))]); b=(t+k*1.7)%3.4
@@ -266,12 +266,12 @@ class Episodio:
         fr=out[0]
         if len(out)>1:
             y=lambda x:960+(x-540)*.12; M=np.zeros((H,W),'u1'); cv2.fillPoly(M,[np.array([[0,int(y(0))],[W,int(y(W))],[W,H],[0,H]])],255); fr=cv2.copyTo(out[1],M,fr); cv2.line(fr,(0,int(y(0))),(W,int(y(W))),(255,255,255),14,cv2.LINE_AA)
-        r=min(1,.01+eout((u-.7)/.25)); cs=((214,120,10),(150,10,45)); et=C.get('etiquetas')
+        r=min(1,.01+eout((u-.7*z)/.25)); cs=((214,120,10),(150,10,45)); et=C.get('etiquetas')
         if et: a,b=etiqueta(et[0],cs[0]),etiqueta(et[1],cs[1]); fr=over(fr,a,a.shape[1]/2+30,215,r); fr=over(fr,b,W-b.shape[1]/2-30,1800,r)
         if C.get('pregunta'): fr=over(fr,rotulo(C['pregunta'],66,(255,255,255),11),W/2,1095,r)
-        if u>1.4: fr=over(fr,rotulo(C.get('texto','CONTINUARÁ...'),108),W/2,985,.7+.3*eout((u-1.4)/.25))
+        if u>1.4*z: fr=over(fr,rotulo(C.get('texto','CONTINUARÁ...'),108),W/2,985,.7+.3*eout((u-1.4*z)/.25))
         sg=C.get('seguir','Síguenos para saber más')
-        if sg and u>1.8: q=etiqueta(sg,(225,20,70)); fr=over(fr,q,W/2,1215,(.7+.3*eout((u-1.8)/.25))*(1+.025*math.sin(u*7)))
+        if sg and u>1.8*z: q=etiqueta(sg,(225,20,70)); fr=over(fr,q,W/2,1215,(.7+.3*eout((u-1.8*z)/.25))*(1+.025*math.sin(u*7)))
         a=max(0,1-u*6); return cv2.addWeighted(fr,1-a,np.full_like(fr,255),a,0) if a else fr
     def cuadro(s,f):
         t=f/FPS

@@ -85,7 +85,7 @@ def mezcla(ep,salida):
     if ep.E.get('cartela',{}).get('musica')=='suave':
         for i,z in enumerate((60,64,67,72,76,79,84)): add(M,piano(z,2.6),ep.fin+i*.16,.2)
         [add(M,strings(z,ep.T-ep.fin,.5,1.2,1500),ep.fin,.06) for z in(48,55,60,64)]
-    else: golpe(M,ep.fin,(45,57,60,64,69),1.,1.2); golpe(M,ep.fin+.7,(44,56,60,63,68),1.,1.2); golpe(M,ep.fin+1.4,AC['fin'],2.5,1.4)
+    else: z=min(1,ep.E.get('cartela',{}).get('dura',4.2)/4.2); golpe(M,ep.fin,(45,57,60,64,69),1.,1.2); golpe(M,ep.fin+.7*z,(44,56,60,63,68),1.,1.2); golpe(M,ep.fin+1.4*z,AC['fin'],2.5,1.4)
     n=int(1.4*SR); ir=rng.standard_normal((2,n))*np.exp(-np.arange(n)/SR*4.6); ir/=np.sqrt((ir**2).sum(1,keepdims=True)); L=N+n; cv=lambda x,h:np.fft.irfft(np.fft.rfft(x,L)*np.fft.rfft(h,L),L)[:N]
     duck=1/(1+np.clip(lp(abs(V),4)*3,0,1)*2.4); o=np.array([V*1.3+.07*cv(V,ir[c])+(M*.8+.35*cv(M,ir[c]))*duck*.56+FX*.55+.18*cv(FX,ir[c]) for c in(0,1)]).T
     o=np.tanh(o*1.1); o[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))[:,None]
